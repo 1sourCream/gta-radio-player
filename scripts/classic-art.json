@@ -1,0 +1,73 @@
+{
+ "_about": "Extra slideshow art for GTA, GTA London and GTA 2 that is not on GTA Wiki at full size. scripts/fetch-classic-art.mjs downloads each file, crops it to `crop` ([x, y, w, h] in source pixels) and enlarges pixel-art screenshots by the whole factor `nearest` with nearest-neighbour scaling, writing .cache/classic-art/<id>.png for scripts/build-loadscreens.mjs.",
+ "gta1-asc-ad": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA1%2Fgta1_asc_ad.tif",
+  "title": "ASC Games \"It's a crime\" line-up advert (DMA Design press material, GTA1/gta1_asc_ad.tif)",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "crop": [220, 0, 4680, 3120]
+ },
+ "gta1-sa13": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA1%2FEPK%2FSCREENS%2FSA13.TGA",
+  "title": "San Andreas bridge screenshot, 640x480 (DMA Design press kit, GTA1/EPK/SCREENS/SA13.TGA), enlarged 3x nearest-neighbour",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "nearest": 3
+ },
+ "gta1-ects-poster": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA1%2FECTS%2097%2FGTA%2FPOSTER.TIF",
+  "title": "ECTS 1997 poster render (DMA Design press material, GTA1/ECTS 97/GTA/POSTER.TIF)",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material"
+ },
+ "gta1-pcgameparade": {
+  "url": "https://static.wikia.nocookie.net/gtawiki/images/8/86/ConceptRender-GTA1-PCGamerParadeMagazine1996.jpg/revision/latest?cb=20240223120136",
+  "title": "Golden Gate render from the cover of PC Game Parade no. 57 (November 1997), cropped clear of the cover text",
+  "credit": "GTA Wiki, uploaded by Tornendo: https://gta.fandom.com/wiki/File:ConceptRender-GTA1-PCGamerParadeMagazine1996.jpg",
+  "crop": [0, 1000, 2500, 940]
+ },
+ "gta1-image18": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA1%2FEPK%2FSCREENS%2FIMAGE18.BMP",
+  "title": "\"Busted!\" screenshot, 800x600 (DMA Design press kit, GTA1/EPK/SCREENS/IMAGE18.BMP), enlarged 2x nearest-neighbour",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "nearest": 2
+ },
+ "london-se-front": {
+  "url": "https://archive.org/download/gran-theft-auto-london-special-edition-1-front/Gran%20Theft%20Auto%20London%20Special%20Edition%20%281%29%20Front.jpg",
+  "title": "GTA London Special Edition PAL PlayStation front cover scan, cropped clear of the PlayStation bars",
+  "credit": "Scan by jerry88pl on the Internet Archive: https://archive.org/details/gran-theft-auto-london-special-edition-1-front",
+  "crop": [560, 0, 2366, 2490]
+ },
+ "london-se-map": {
+  "url": "https://archive.org/download/gran-theft-auto-london-special-edition-1-front/Gran%20Theft%20Auto%20London%20Special%20Edition%20%284%29%20map.jpg",
+  "title": "London 1969 map from the GTA London Special Edition PAL PlayStation release, scan cropped to the map",
+  "credit": "Scan by jerry88pl on the Internet Archive: https://archive.org/details/gran-theft-auto-london-special-edition-1-front",
+  "crop": [190, 196, 2696, 2690]
+ },
+ "london-se-poster": {
+  "url": "https://archive.org/download/gran-theft-auto-london-special-edition-1-front/Gran%20Theft%20Auto%20London%20Special%20Edition%20%284%29%20poster.jpg",
+  "title": "\"Don't mess.\" poster from the GTA London Special Edition PAL PlayStation release, scan",
+  "credit": "Scan by jerry88pl on the Internet Archive: https://archive.org/details/gran-theft-auto-london-special-edition-1-front",
+  "crop": [20, 10, 3010, 4310]
+ },
+ "gta2-assassin": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA2%2FEPK%2FGTA2%20film%20shots%2FAssassin.tif",
+  "title": "Still from the GTA 2 live-action film, \"Assassin\" (DMA Design press kit, GTA2/EPK/GTA2 film shots/Assassin.tif), cropped inside the film border",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "crop": [176, 106, 1634, 1314]
+ },
+ "gta2-redneck2": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA2%2FEPK%2FGTA2%20film%20shots%2FRedneck2.tif",
+  "title": "Still from the GTA 2 live-action film, Rednecks (DMA Design press kit, GTA2/EPK/GTA2 film shots/Redneck2.tif), cropped inside the film border",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "crop": [80, 110, 1640, 1304]
+ },
+ "gta2-yakuza2": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA2%2FEPK%2FGTA2%20film%20shots%2FYakuza2.tif",
+  "title": "Still from the GTA 2 live-action film, Yakuza (DMA Design press kit, GTA2/EPK/GTA2 film shots/Yakuza2.tif)",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material",
+  "crop": [10, 10, 1730, 1408]
+ },
+ "gta2-keyart-b": {
+  "url": "https://archive.org/download/dma_press_material/dma_press_material.zip/GTA2%2FEPK%2FLogos%20and%20Key%20Art%2FGTA2b.psd",
+  "title": "\"Coming Fall 1999\" key art (DMA Design press kit, GTA2/EPK/Logos and Key Art/GTA2b.psd)",
+  "credit": "DMA Design press material, uploaded to the Internet Archive by the Video Game History Foundation (gamehistory.org): https://archive.org/details/dma_press_material"
+ }
+}

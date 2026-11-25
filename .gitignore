@@ -1,0 +1,27 @@
+node_modules
+dist
+.cache
+*.log
+
+# Audio is never committed: put your own files in public/audio/ (see README).
+public/audio/
+*.mp3
+*.ogg
+*.m4a
+*.wav
+*.zip
+*.mp4
+
+.vercel
+.env*
+!.env.example
+*.local
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+coverage/
+test-results/
+playwright-report/
+.idea/
+.kiro/

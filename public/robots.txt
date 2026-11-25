@@ -1,0 +1,6 @@
+# GTA Radio: every page is open to crawlers.
+User-agent: *
+Allow: /
+Disallow: /?debug
+
+Sitemap: https://gtamusic.fun/sitemap.xml

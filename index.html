@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <style>
+      /* Until the stylesheet arrives the page stays black and blank, so the unstyled logo never
+         flashes on a refresh. style.css sets --ready to 1. */
+      html { background: #000; color-scheme: dark; }
+      body { margin: 0; opacity: var(--ready, 0); }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="application-name" content="GTA Radio" />
+    <meta name="apple-mobile-web-app-title" content="GTA Radio" />
+    <!--seo:head--><!--/seo:head-->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="/brand/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" as="image" href="/brand/logo-480.webp" type="image/webp" />
+    <!-- Inter (latin, variable 400-600), served from this site: no request to Google. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin />
+  </head>
+  <body>
+    <div id="bg" class="bg" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <canvas id="static" class="static" aria-hidden="true"></canvas>
+
+    <main class="hud" id="hud">
+      <header class="brand"><img src="/brand/logo-480.webp" alt="gta music" width="480" height="346" draggable="false" /></header>
+      <div class="corner">
+        <button type="button" class="legal-link" id="guide-link" aria-haspopup="dialog" aria-controls="guide">stations</button>
+        <span class="corner-dot" aria-hidden="true"></span>
+        <button type="button" class="legal-link" id="legal-link" aria-haspopup="dialog">legal</button>
+        <span class="corner-dot" aria-hidden="true"></span>
+        <a class="credit" href="https://x.com/0xshrikar" target="_blank" rel="noopener">made by <span>shrikar</span></a>
+      </div>
+
+      <section class="now" id="now" aria-live="polite">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="now-station" id="now-station">Press any key to tune in</span>
+        <span class="now-sep" aria-hidden="true"></span>
+        <span class="now-song" id="now-song"></span>
+      </section>
+
+      <nav class="games" id="games" aria-label="Games"></nav>
+
+      <div class="hint" id="hint"><span>hold</span><kbd>Q</kbd><span>for radio</span></div>
+      <div class="notice" id="notice" role="status" hidden><span id="notice-text"></span><a id="notice-open" class="notice-open" hidden></a></div>
+
+      <div class="volume" id="volume" role="slider" tabindex="0" aria-label="Volume" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-valuetext="100%" hidden>
+        <div class="volume-track"><div class="volume-fill" id="volume-fill"></div></div>
+      </div>
+    </main>
+
+    <div class="legal" id="legal" hidden>
+      <div class="legal-card" role="dialog" aria-modal="true" aria-labelledby="legal-title" aria-describedby="legal-text">
+        <h2 class="legal-title" id="legal-title">Unofficial fan project</h2>
+        <p class="legal-text" id="legal-text"></p>
+        <div class="legal-more" id="legal-more" hidden>
+          <h3>Credits</h3>
+          <p>No audio is included: station recordings come from files the person running this copy provides. Logos and artwork from <a href="https://gta.fandom.com" target="_blank" rel="noopener">GTA Wiki on Fandom</a> and Rockstar Games; fan-made logos are marked in the <a href="/logos/CREDITS.md" target="_blank" rel="noopener">logo credits</a>.</p>
+          <h3>Privacy</h3>
+          <p>No personal data is collected and there are no analytics or cookies. Your last station and volume are kept in this browser only.</p>
+        </div>
+        <button type="button" class="legal-ok" id="legal-ok">Got it</button>
+      </div>
+    </div>
+
+    <div class="wheel" id="wheel" role="listbox" aria-label="Radio stations" aria-hidden="true">
+      <div class="wheel-ring" id="wheel-ring"></div>
+      <div class="wheel-center">
+        <div class="wheel-name" id="wheel-name"></div>
+        <div class="wheel-sub" id="wheel-sub"></div>
+      </div>
+    </div>
+
+    <!-- Station guide: this page's text and links, in the HTML for crawlers; the "stations"
+         link opens it. Written per URL at build time (vite.config.ts, src/seo/guide.ts). -->
+    <div class="guide" id="guide" hidden>
+      <article class="guide-card" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+        <button type="button" class="guide-close" id="guide-close" aria-label="Close">&times;</button>
+        <div class="guide-body" id="guide-body"><!--seo:guide--><!--/seo:guide--></div>
+      </article>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

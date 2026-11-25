@@ -1,0 +1,7314 @@
+{
+  "gta1/n-ct-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Da Shootaz — Grand Theft Auto"
+      },
+      {
+        "t": 154,
+        "title": "Slumpussy — This Life"
+      },
+      {
+        "t": 327,
+        "title": "CCC Featuring Robert DeNegro — Blow Your Console"
+      }
+    ]
+  },
+  "gta1/radio-76-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Ghetto Fingers — On The Move"
+      },
+      {
+        "t": 195,
+        "title": "Ashtar — Aori"
+      },
+      {
+        "t": 396,
+        "title": "Stylus Exodus — Pootang Shebang"
+      }
+    ]
+  },
+  "gta1/head-radio": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Reality Bubble — Days Like These"
+      },
+      {
+        "t": 170,
+        "title": "Meme Traders — Automatic Transmission"
+      },
+      {
+        "t": 400,
+        "title": "Ohjaamo — Complications"
+      }
+    ]
+  },
+  "gta1/its-unleashed-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Stikki Fingers — 4 Letter Love"
+      },
+      {
+        "t": 218,
+        "title": "The Hounds — Let It Out"
+      },
+      {
+        "t": 456,
+        "title": "Bleeding Stump — Just Do It"
+      }
+    ]
+  },
+  "gta1/the-fergus-buckner-show-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Sideways Hank O'Malley & The Alabama Bottle Boys — The Ballad of Chapped-Lips Calhoun"
+      }
+    ]
+  },
+  "gta1/brooklyn-underground-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Retrograde — Benzoate"
+      },
+      {
+        "t": 192,
+        "title": "Government Listening Post — E104"
+      },
+      {
+        "t": 309,
+        "title": "Trancefer — Figiwhiz"
+      }
+    ]
+  },
+  "london/bush-sounds": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "The Upsetters — Return of Django"
+      },
+      {
+        "t": 136,
+        "title": "The Upsetters — Dollar in the Teeth"
+      }
+    ]
+  },
+  "london/heavy-heavy-monster-sound": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Harry J All Stars — The Liquidator"
+      },
+      {
+        "t": 166,
+        "title": "Symarip — Skinhead Moonstomp"
+      }
+    ]
+  },
+  "london/sound-of-soho": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Francesco De Masi & Alessandro Alessandroni — Tema di Londra M. 1"
+      },
+      {
+        "t": 152,
+        "title": "Riz Ortolani — Latin Quarter"
+      }
+    ]
+  },
+  "london/westminster-wireless": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Piero Umiliani & Gian Franco Reverberi — Le Malizie Di Venere - Seq. 3"
+      },
+      {
+        "t": 89,
+        "title": "Piero Umiliani & Gian Franco Reverberi — Le Malizie Di Venere - Seq. 4"
+      },
+      {
+        "t": 245,
+        "title": "Piero Umiliani & Gian Franco Reverberi — Le Malizie Di Venere - Seq. 6"
+      }
+    ]
+  },
+  "london/blow-upradio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Riz Ortolani — Beat Fuga Shake"
+      }
+    ]
+  },
+  "london/gta-pomp": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Rockstar Games — GTA Pomp"
+      }
+    ]
+  },
+  "london/gta-spy-theme": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Rockstar Games — Spy Theme"
+      }
+    ]
+  },
+  "london/austin-allegro-chase": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Rockstar Games — Austin Allegro Chase"
+      }
+    ]
+  },
+  "gta2/osmosis-fm": {
+    "tracks": [
+      {
+        "t": 17,
+        "title": "Davidson — All I Wanna Do"
+      },
+      {
+        "t": 135,
+        "title": "Pussywillows — Real Love"
+      },
+      {
+        "t": 368,
+        "title": "Anna — Do It On Your Own"
+      },
+      {
+        "t": 597,
+        "title": "Track 7 — I Wanna Phunk"
+      }
+    ]
+  },
+  "gta2/king-130-7": {
+    "tracks": [
+      {
+        "t": 74,
+        "title": "Bula Matari — Taxi Drivers"
+      },
+      {
+        "t": 193,
+        "title": "Testing — My Tiny World"
+      },
+      {
+        "t": 339,
+        "title": "Stikki Fingerz — Holdin' It Out For You"
+      },
+      {
+        "t": 593,
+        "title": "Sterlin — Standing On My Own"
+      }
+    ]
+  },
+  "gta2/kgbh": {
+    "tracks": [
+      {
+        "t": 75,
+        "title": "Cow Tastes Good — Surf City"
+      },
+      {
+        "t": 301,
+        "title": "Spangly Feet — Dazed & Confuzed"
+      },
+      {
+        "t": 595,
+        "title": "Future Loop — Garage Acid"
+      }
+    ]
+  },
+  "gta2/heavenly-radio": {
+    "tracks": [
+      {
+        "t": 81,
+        "title": "Rev. Rooney & The Rocksta Choir — God Bless All The Universe"
+      },
+      {
+        "t": 416,
+        "title": "Sterlin — Standing On My Own"
+      },
+      {
+        "t": 570,
+        "title": "Zoneboys — Amazing Grace"
+      }
+    ]
+  },
+  "gta3/k-jah": {
+    "tracks": [
+      {
+        "t": 16,
+        "title": "Scientist — Dance of the Vampires"
+      },
+      {
+        "t": 241,
+        "title": "Scientist — Your Teeth in My Neck"
+      },
+      {
+        "t": 519,
+        "title": "Scientist — The Corpse Rises"
+      },
+      {
+        "t": 727,
+        "title": "Scientist — The Mummy’s Shroud"
+      },
+      {
+        "t": 993,
+        "title": "Scientist — Plague of Zombies"
+      }
+    ]
+  },
+  "gta3/lips-106": {
+    "tracks": [
+      {
+        "t": 74,
+        "title": "Fatamarse — Bump to the Music"
+      },
+      {
+        "t": 333,
+        "title": "April’s In Paris — Feels Like I Just Can’t Take No More"
+      },
+      {
+        "t": 530,
+        "title": "Lucy — Forever"
+      },
+      {
+        "t": 708,
+        "title": "Boyz 2 Girls — Pray It Goes OK?"
+      },
+      {
+        "t": 938,
+        "title": "Da Shootaz — Grand Theft Auto"
+      },
+      {
+        "t": 1061,
+        "title": "Funky Bjs — Rubber Tip"
+      },
+      {
+        "t": 1207,
+        "title": "Marydancin — Wash Him Off"
+      }
+    ]
+  },
+  "gta3/game-fm": {
+    "tracks": [
+      {
+        "t": 3,
+        "title": "Reef — Scary Movies (Instrumental)"
+      },
+      {
+        "t": 31,
+        "title": "Royce Da 5’9\" — We’re Live (Danger)"
+      },
+      {
+        "t": 162,
+        "title": "Nature — Nature Freestyle"
+      },
+      {
+        "t": 228,
+        "title": "JoJo Pellegrino — JoJo Pellegrino Freestyle"
+      },
+      {
+        "t": 314,
+        "title": "Royce Da 5’9\" & Pretty Ugly — Spit Game"
+      },
+      {
+        "t": 455,
+        "title": "Royce Da 5’9\" — I’m the King"
+      },
+      {
+        "t": 645,
+        "title": "Rush — Instrumental Bed 1"
+      },
+      {
+        "t": 697,
+        "title": "Black Rob — By a Stranger"
+      },
+      {
+        "t": 771,
+        "title": "Agallah & Sean Price — Rising to the Top"
+      },
+      {
+        "t": 916,
+        "title": "Rush — Instrumental Bed 2"
+      }
+    ]
+  },
+  "gta3/msx-fm": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Calyx — Quagmire"
+      },
+      {
+        "t": 171,
+        "title": "Rascal & Klone — Get Wild"
+      },
+      {
+        "t": 354,
+        "title": "Ryme Tyme — Judgement Day"
+      },
+      {
+        "t": 482,
+        "title": "Hex — Force"
+      },
+      {
+        "t": 568,
+        "title": "Omni Trio — First Contact"
+      },
+      {
+        "t": 651,
+        "title": "Aquasky — Spectre"
+      },
+      {
+        "t": 759,
+        "title": "Rascal & Klone — Winner Takes All"
+      },
+      {
+        "t": 1048,
+        "title": "Ryme Tyme — T Minus"
+      },
+      {
+        "t": 1093,
+        "title": "nCode — Spasm"
+      },
+      {
+        "t": 1274,
+        "title": "D. Kay — Monolith"
+      },
+      {
+        "t": 1392,
+        "title": "Dom & Ryme Tyme — Iceberg"
+      }
+    ]
+  },
+  "gta3/chatterbox-fm": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Intro"
+      },
+      {
+        "t": 5,
+        "title": "Roadkill Expert"
+      },
+      {
+        "t": 60,
+        "title": "\"Dormatron\" Advert"
+      },
+      {
+        "t": 120,
+        "title": "Maibatsu Monstrosity [Marketing Manager] Advert"
+      },
+      {
+        "t": 134,
+        "title": "Woman Doubts Lazlow's Name is Real"
+      },
+      {
+        "t": 165,
+        "title": "Gardener"
+      },
+      {
+        "t": 192,
+        "title": "Concerned Mother"
+      },
+      {
+        "t": 246,
+        "title": "\"Announcement\" From Donald Love"
+      },
+      {
+        "t": 251,
+        "title": "Paranoid Guy"
+      },
+      {
+        "t": 321,
+        "title": "\"Equanox\" Advert"
+      },
+      {
+        "t": 364,
+        "title": "\"Liberty City Survivor\" Advert"
+      },
+      {
+        "t": 408,
+        "title": "Shout-out"
+      },
+      {
+        "t": 418,
+        "title": "Another Lunatic"
+      },
+      {
+        "t": 426,
+        "title": "Short Guy"
+      },
+      {
+        "t": 466,
+        "title": "Gun Advocate"
+      },
+      {
+        "t": 513,
+        "title": "Guy Complaining About Taxes"
+      },
+      {
+        "t": 535,
+        "title": "Freddy Needs a Nanny"
+      },
+      {
+        "t": 608,
+        "title": "Math Freak"
+      },
+      {
+        "t": 648,
+        "title": "\"The House Of Tomorrow\" Advert"
+      },
+      {
+        "t": 710,
+        "title": "Guest — Fernando Martinez"
+      },
+      {
+        "t": 1258,
+        "title": "\"Pets Overnight\" Advert"
+      },
+      {
+        "t": 1273,
+        "title": "\"Announcement\" From Donald Love"
+      },
+      {
+        "t": 1291,
+        "title": "Pest Control Guy"
+      },
+      {
+        "t": 1349,
+        "title": "Killer Bees"
+      },
+      {
+        "t": 1385,
+        "title": "C.R.A.P"
+      },
+      {
+        "t": 1458,
+        "title": "\"Rakin and Ponzer\" Advert"
+      },
+      {
+        "t": 1498,
+        "title": "International Puppetry Festival"
+      },
+      {
+        "t": 1565,
+        "title": "Medieval Millennium Fair"
+      },
+      {
+        "t": 1648,
+        "title": "Naturist"
+      },
+      {
+        "t": 1786,
+        "title": "\"Announcement\" From Donald Love"
+      },
+      {
+        "t": 1840,
+        "title": "Shut Down the Schools"
+      },
+      {
+        "t": 1993,
+        "title": "\"Maibatsu Monstrosity [Soccer Mom]\" Advert"
+      },
+      {
+        "t": 2043,
+        "title": "\"Pets Overnight\" Advert"
+      },
+      {
+        "t": 2063,
+        "title": "Woman Who Loves the Internet"
+      },
+      {
+        "t": 2133,
+        "title": "Maria"
+      },
+      {
+        "t": 2237,
+        "title": "Activist"
+      },
+      {
+        "t": 2366,
+        "title": "Chatterbox Fan"
+      },
+      {
+        "t": 2421,
+        "title": "\"Eris Running Shoes\" Advert"
+      },
+      {
+        "t": 2462,
+        "title": "\"Pets Overnight\" Advert"
+      },
+      {
+        "t": 2483,
+        "title": "Guest — Reed Tucker"
+      },
+      {
+        "t": 2811,
+        "title": "Another Paranoid Guy"
+      },
+      {
+        "t": 2878,
+        "title": "\"Announcement\" From Donald Love"
+      },
+      {
+        "t": 2897,
+        "title": "All-American Man"
+      },
+      {
+        "t": 3010,
+        "title": "\"Fernando's New Beginnings\" Advert"
+      },
+      {
+        "t": 3071,
+        "title": "\"Pets Overnight\" Advert"
+      },
+      {
+        "t": 3101,
+        "title": "Lady Complaining about Manners"
+      },
+      {
+        "t": 3197,
+        "title": "The Nanny Guy"
+      },
+      {
+        "t": 3207,
+        "title": "War Veteran"
+      },
+      {
+        "t": 3290,
+        "title": "Tony the Mafia Guy"
+      },
+      {
+        "t": 3393,
+        "title": "\"Pogo The Monkey\" Advert"
+      }
+    ]
+  },
+  "vc/wildstyle": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Trouble Funk — Pump Me Up"
+      },
+      {
+        "t": 275,
+        "title": "Davy DMX — One for the Treble (Vocal Mix)"
+      },
+      {
+        "t": 528,
+        "title": "Cybotron — Clear"
+      },
+      {
+        "t": 703,
+        "title": "Hashim — Al-Naafiysh (The Soul) (B-Side)"
+      },
+      {
+        "t": 975,
+        "title": "Herbie Hancock — Rockit"
+      },
+      {
+        "t": 1130,
+        "title": "Afrika Bambaataa and The Soul Sonic Force — Looking for the Perfect Beat"
+      },
+      {
+        "t": 1538,
+        "title": "2 Live Crew — Get It Girl"
+      },
+      {
+        "t": 1771,
+        "title": "Run-D.M.C. — Rock Box"
+      },
+      {
+        "t": 2035,
+        "title": "Mantronix — Bassline (Club Version)"
+      },
+      {
+        "t": 2257,
+        "title": "Tyrone Brunson — The Smurf"
+      },
+      {
+        "t": 2497,
+        "title": "Whodini — Magic’s Wand"
+      },
+      {
+        "t": 2813,
+        "title": "Zapp & Roger — More Bounce to the Ounce"
+      },
+      {
+        "t": 3105,
+        "title": "Grandmaster Flash & The Furious Five — The Message"
+      },
+      {
+        "t": 3479,
+        "title": "Kurtis Blow — The Breaks"
+      },
+      {
+        "t": 3760,
+        "title": "Man Parrish — Hip Hop, Be Bop (Don't Stop) (The Unauthorized Acid House Remix)"
+      }
+    ]
+  },
+  "vc/k-chat": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Interview Love Fist"
+      },
+      {
+        "t": 202,
+        "title": "Love Fist band dynamic"
+      },
+      {
+        "t": 475,
+        "title": "Commercial break 1"
+      },
+      {
+        "t": 576,
+        "title": "Love Fist discusses music"
+      },
+      {
+        "t": 764,
+        "title": "Contest and sign off"
+      },
+      {
+        "t": 845,
+        "title": "Commercial break 2"
+      },
+      {
+        "t": 985,
+        "title": "Michaela Carapadis interview"
+      },
+      {
+        "t": 1325,
+        "title": "Commercial break 3"
+      },
+      {
+        "t": 1437,
+        "title": "Michaela phone calls"
+      },
+      {
+        "t": 1648,
+        "title": "Commercial break 4"
+      },
+      {
+        "t": 1764,
+        "title": "Mr.Zoo interview"
+      },
+      {
+        "t": 2163,
+        "title": "Commercial break 5"
+      },
+      {
+        "t": 2282,
+        "title": "Mr.Zoo calls and ending"
+      },
+      {
+        "t": 2638,
+        "title": "Commercial break 6"
+      },
+      {
+        "t": 2751,
+        "title": "Gethsemanee Starhawk Moonmaker interview"
+      },
+      {
+        "t": 3032,
+        "title": "Commercial break 7"
+      },
+      {
+        "t": 3132,
+        "title": "Gethsemanee phone calls"
+      },
+      {
+        "t": 3425,
+        "title": "Commercial break 8"
+      },
+      {
+        "t": 3562,
+        "title": "BJ Smith interview"
+      },
+      {
+        "t": 3701,
+        "title": "BJ Smith phone calls"
+      },
+      {
+        "t": 3955,
+        "title": "Commercial break 9"
+      },
+      {
+        "t": 4038,
+        "title": "BJ Smith signs off"
+      },
+      {
+        "t": 4317,
+        "title": "Commercial break 10"
+      },
+      {
+        "t": 4451,
+        "title": "Claude Maginot interview"
+      },
+      {
+        "t": 4824,
+        "title": "Commercial break 11"
+      },
+      {
+        "t": 4945,
+        "title": "Claude phone calls"
+      },
+      {
+        "t": 5142,
+        "title": "Commercial break 12"
+      },
+      {
+        "t": 5283,
+        "title": "Thor interview"
+      },
+      {
+        "t": 5535,
+        "title": "Commercial break 13"
+      },
+      {
+        "t": 5832,
+        "title": "Thor phone calls"
+      },
+      {
+        "t": 6110,
+        "title": "Commercial break 14"
+      },
+      {
+        "t": 6234,
+        "title": "Show ends"
+      }
+    ]
+  },
+  "vc/fever-105": {
+    "tracks": [
+      {
+        "t": 4,
+        "title": "The Whispers — And the Beat Goes On"
+      },
+      {
+        "t": 271,
+        "title": "Fat Larry's Band — Act Like You Know"
+      },
+      {
+        "t": 560,
+        "title": "Oliver Cheatham — Get Down Saturday Night"
+      },
+      {
+        "t": 962,
+        "title": "Pointer Sisters — Automatic"
+      },
+      {
+        "t": 1240,
+        "title": "René & Angela — I'll Be Good"
+      },
+      {
+        "t": 1486,
+        "title": "Mary Jane Girls — All Night Long"
+      },
+      {
+        "t": 1821,
+        "title": "Rick James — Ghetto Life"
+      },
+      {
+        "t": 2079,
+        "title": "Michael Jackson — Wanna Be Startin' Somethin'"
+      },
+      {
+        "t": 2437,
+        "title": "Evelyn \"Champagne\" King — Shame"
+      },
+      {
+        "t": 2746,
+        "title": "Teena Marie — Behind the Groove"
+      },
+      {
+        "t": 2953,
+        "title": "Mtume — Juicy Fruit"
+      },
+      {
+        "t": 3225,
+        "title": "Kool & the Gang — Summer Madness"
+      },
+      {
+        "t": 3538,
+        "title": "Indeep — Last Night a D.J. Saved My Life"
+      }
+    ]
+  },
+  "vc/v-rock": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Twisted Sister — I Wanna Rock"
+      },
+      {
+        "t": 186,
+        "title": "Mötley Crüe — Too Young to Fall in Love"
+      },
+      {
+        "t": 617,
+        "title": "The Cult — She Sells Sanctuary"
+      },
+      {
+        "t": 1042,
+        "title": "Love Fist — Dangerous Bastard"
+      },
+      {
+        "t": 1282,
+        "title": "Iron Maiden — 2 Minutes to Midnight"
+      },
+      {
+        "t": 1744,
+        "title": "Loverboy — Working for the Weekend"
+      },
+      {
+        "t": 2018,
+        "title": "Alcatrazz — God Blessed Video"
+      },
+      {
+        "t": 2230,
+        "title": "Tesla — Cumin' Atcha Live"
+      },
+      {
+        "t": 2450,
+        "title": "Autograph — Turn Up the Radio"
+      },
+      {
+        "t": 2714,
+        "title": "Megadeth — Peace Sells"
+      },
+      {
+        "t": 3007,
+        "title": "Anthrax — Madhouse"
+      },
+      {
+        "t": 3250,
+        "title": "Slayer — Raining Blood"
+      },
+      {
+        "t": 3451,
+        "title": "Judas Priest — You've Got Another Thing Comin'"
+      },
+      {
+        "t": 3719,
+        "title": "Love Fist — Fist Fury"
+      },
+      {
+        "t": 3912,
+        "title": "David Lee Roth — Yankee Rose"
+      }
+    ]
+  },
+  "vc/vcpr": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Panelists introduced"
+      },
+      {
+        "t": 107,
+        "title": "Nudity Debate"
+      },
+      {
+        "t": 192,
+        "title": "Pastor's apocalypse plan"
+      },
+      {
+        "t": 280,
+        "title": "Family and selfishness"
+      },
+      {
+        "t": 438,
+        "title": "Monogamy and Nature"
+      },
+      {
+        "t": 538,
+        "title": "Family roles and culture"
+      },
+      {
+        "t": 636,
+        "title": "Gambling and morality"
+      },
+      {
+        "t": 755,
+        "title": "Radio station fundraising"
+      },
+      {
+        "t": 855,
+        "title": "Public behavior standards"
+      },
+      {
+        "t": 961,
+        "title": "Personal freedom debate"
+      },
+      {
+        "t": 1055,
+        "title": "Political and social views"
+      },
+      {
+        "t": 1152,
+        "title": "intervention and politics"
+      },
+      {
+        "t": 1253,
+        "title": "Nudism and community"
+      },
+      {
+        "t": 1363,
+        "title": "More fundraising"
+      },
+      {
+        "t": 1432,
+        "title": "History and thanksgiving"
+      },
+      {
+        "t": 1534,
+        "title": "family and education"
+      },
+      {
+        "t": 1667,
+        "title": "decency in public"
+      },
+      {
+        "t": 1756,
+        "title": "Immorality and culture"
+      },
+      {
+        "t": 1851,
+        "title": "conflict in the studio"
+      },
+      {
+        "t": 1956,
+        "title": "Final fundraising appeal"
+      },
+      {
+        "t": 2049,
+        "title": "Positive thinking debate"
+      },
+      {
+        "t": 2155,
+        "title": "Success and appearences"
+      },
+      {
+        "t": 2252,
+        "title": "Happiness vs pessimism"
+      },
+      {
+        "t": 2391,
+        "title": "Success mindset"
+      },
+      {
+        "t": 2476,
+        "title": "Motivation vs reality"
+      },
+      {
+        "t": 2641,
+        "title": "Darkness and depression"
+      },
+      {
+        "t": 2740,
+        "title": "Spiritualism beliefs"
+      },
+      {
+        "t": 2816,
+        "title": "Funding and priorities"
+      },
+      {
+        "t": 2932,
+        "title": "Panel conflict escalated"
+      },
+      {
+        "t": 3031,
+        "title": "Conflict resolution"
+      },
+      {
+        "t": 3136,
+        "title": "Closing and fundraising"
+      },
+      {
+        "t": 3287,
+        "title": "Public safety discussion"
+      },
+      {
+        "t": 3407,
+        "title": "Government job performance"
+      },
+      {
+        "t": 3527,
+        "title": "Panelists' background"
+      },
+      {
+        "t": 3656,
+        "title": "Crime and immigration"
+      },
+      {
+        "t": 3780,
+        "title": "Political solutions"
+      },
+      {
+        "t": 3888,
+        "title": "Florida secession plan"
+      },
+      {
+        "t": 4010,
+        "title": "Economic development"
+      },
+      {
+        "t": 4124,
+        "title": "Environmental concerns"
+      },
+      {
+        "t": 4233,
+        "title": "Final station fundraising"
+      },
+      {
+        "t": 4337,
+        "title": "Gun control debate"
+      },
+      {
+        "t": 4467,
+        "title": "Unemployment and crime"
+      },
+      {
+        "t": 4567,
+        "title": "Urban sprawl"
+      },
+      {
+        "t": 4688,
+        "title": "Class and identity"
+      },
+      {
+        "t": 4811,
+        "title": "Progress and regulation"
+      },
+      {
+        "t": 4920,
+        "title": "Political debate"
+      },
+      {
+        "t": 5013,
+        "title": "panel closing remarks"
+      },
+      {
+        "t": 5122,
+        "title": "station fundraising"
+      },
+      {
+        "t": 5217,
+        "title": "introduction to technology"
+      },
+      {
+        "t": 5326,
+        "title": "host introduction"
+      },
+      {
+        "t": 5419,
+        "title": "labor and technology"
+      },
+      {
+        "t": 5519,
+        "title": "Robotic's future"
+      },
+      {
+        "t": 5616,
+        "title": "Technology vs society"
+      },
+      {
+        "t": 5714,
+        "title": "media influence"
+      },
+      {
+        "t": 5816,
+        "title": "Collectivism debate"
+      },
+      {
+        "t": 5913,
+        "title": "Religion and technology"
+      },
+      {
+        "t": 6013,
+        "title": "Funding problems"
+      },
+      {
+        "t": 6120,
+        "title": "Unexpected conclusion"
+      }
+    ]
+  },
+  "vc/radio-espantoso": {
+    "tracks": [
+      {
+        "t": 1,
+        "title": "Cachao — A Gozar Con Mi Combo"
+      },
+      {
+        "t": 338,
+        "title": "Alpha Banditos — The Bull Is Wrong"
+      },
+      {
+        "t": 555,
+        "title": "Tres Apenas Como Eso — Yo Te Mire"
+      },
+      {
+        "t": 873,
+        "title": "Deodato — Latin Flute"
+      },
+      {
+        "t": 1108,
+        "title": "Mongo Santamaria — Mama Papa Tu"
+      },
+      {
+        "t": 1402,
+        "title": "Mongo Santamaria — Me and You Baby (Picao y Tostao)"
+      },
+      {
+        "t": 1668,
+        "title": "Machito and his Afro-Cuban Orchestra — Mambo Mucho Mambo"
+      },
+      {
+        "t": 1846,
+        "title": "Unaesta — La Vida Es Una Lenteja"
+      },
+      {
+        "t": 2155,
+        "title": "Lonnie Liston Smith — Expansions"
+      },
+      {
+        "t": 2370,
+        "title": "Irakere — Añunga Ñunga"
+      },
+      {
+        "t": 2724,
+        "title": "Deodato — Super Strut"
+      },
+      {
+        "t": 3120,
+        "title": "Xavier Cugat and his Orchestra — Jamay"
+      },
+      {
+        "t": 3288,
+        "title": "Benny More — Maracaibo Oriental"
+      },
+      {
+        "t": 3535,
+        "title": "Tito Puente — Mambo Gozon"
+      }
+    ]
+  },
+  "vc/emotion-98-3": {
+    "tracks": [
+      {
+        "t": 8,
+        "title": "Foreigner — Waiting for a Girl Like You"
+      },
+      {
+        "t": 329,
+        "title": "Kate Bush — Wow"
+      },
+      {
+        "t": 623,
+        "title": "Squeeze — Tempted"
+      },
+      {
+        "t": 847,
+        "title": "REO Speedwagon — Keep on Loving You"
+      },
+      {
+        "t": 1041,
+        "title": "Cutting Crew — (I Just) Died in Your Arms"
+      },
+      {
+        "t": 1300,
+        "title": "Roxy Music — More Than This"
+      },
+      {
+        "t": 1680,
+        "title": "Toto — Africa"
+      },
+      {
+        "t": 1931,
+        "title": "Mr. Mister — Broken Wings"
+      },
+      {
+        "t": 2219,
+        "title": "John Waite — Missing You"
+      },
+      {
+        "t": 2519,
+        "title": "Jan Hammer — Crockett's Theme"
+      },
+      {
+        "t": 2776,
+        "title": "Night Ranger — Sister Christian"
+      },
+      {
+        "t": 3177,
+        "title": "Luther Vandross — Never Too Much"
+      }
+    ]
+  },
+  "vc/wave-103": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Frankie Goes to Hollywood — Two Tribes"
+      },
+      {
+        "t": 282,
+        "title": "Sigue Sigue Sputnik — Love Missile F1-11"
+      },
+      {
+        "t": 492,
+        "title": "Gary Numan — Cars"
+      },
+      {
+        "t": 686,
+        "title": "The Human League — (Keep Feeling) Fascination"
+      },
+      {
+        "t": 1017,
+        "title": "Blondie — Atomic"
+      },
+      {
+        "t": 1249,
+        "title": "Nena — 99 Luftballons"
+      },
+      {
+        "t": 1445,
+        "title": "Kim Wilde — Kids in America"
+      },
+      {
+        "t": 1641,
+        "title": "Tears for Fears — Pale Shelter"
+      },
+      {
+        "t": 1942,
+        "title": "Corey Hart — Sunglasses at Night"
+      },
+      {
+        "t": 2161,
+        "title": "ABC — Poison Arrow"
+      },
+      {
+        "t": 2369,
+        "title": "A Flock of Seagulls — I Ran (So Far Away)"
+      },
+      {
+        "t": 2699,
+        "title": "The Psychedelic Furs — Love My Way"
+      },
+      {
+        "t": 2892,
+        "title": "Animotion — Obsession"
+      },
+      {
+        "t": 3188,
+        "title": "Spandau Ballet — Gold"
+      },
+      {
+        "t": 3418,
+        "title": "Thomas Dolby — Hyperactive!"
+      }
+    ]
+  },
+  "sa/playback-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Slick Rick — Children's Story"
+      },
+      {
+        "t": 306,
+        "title": "Gang Starr — B.Y.S."
+      },
+      {
+        "t": 506,
+        "title": "Public Enemy — Rebel Without a Pause"
+      },
+      {
+        "t": 732,
+        "title": "Brand Nubian — Brand Nubian"
+      },
+      {
+        "t": 994,
+        "title": "Biz Markie — Vapors"
+      },
+      {
+        "t": 1225,
+        "title": "Ultramagnetic MCs — Critical Beatdown"
+      },
+      {
+        "t": 1483,
+        "title": "Masta Ace — Me and the Biz"
+      },
+      {
+        "t": 1707,
+        "title": "Kool G Rap & DJ Polo — Road to the Riches"
+      },
+      {
+        "t": 1929,
+        "title": "Big Daddy Kane — Warm It Up, Kane"
+      },
+      {
+        "t": 2180,
+        "title": "Rob Base and DJ E-Z Rock — It Takes Two"
+      },
+      {
+        "t": 2456,
+        "title": "Spoonie Gee — The Godfather"
+      },
+      {
+        "t": 2662,
+        "title": "Eric B. & Rakim — I Know You Got Soul"
+      }
+    ]
+  },
+  "sa/k-rose": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Whitey Shafer — All My Ex's Live in Texas"
+      },
+      {
+        "t": 252,
+        "title": "The Desert Rose Band — One Step Forward"
+      },
+      {
+        "t": 439,
+        "title": "The Statler Brothers — New York City"
+      },
+      {
+        "t": 646,
+        "title": "Merle Haggard — Always Wanting You"
+      },
+      {
+        "t": 829,
+        "title": "Eddie Rabbitt — I Love a Rainy Night"
+      },
+      {
+        "t": 995,
+        "title": "Jerry Reed — Amos Moses"
+      },
+      {
+        "t": 1160,
+        "title": "Asleep at the Wheel — The Letter That Johnny Walker Read"
+      },
+      {
+        "t": 1343,
+        "title": "Mickey Gilley — Make the World Go Away"
+      },
+      {
+        "t": 1609,
+        "title": "Willie Nelson — Crazy (1961 Demo)"
+      },
+      {
+        "t": 1844,
+        "title": "Patsy Cline — Three Cigarettes in an Ashtray"
+      },
+      {
+        "t": 1994,
+        "title": "Conway Twitty and Loretta Lynn — Louisiana Woman, Mississippi Man"
+      },
+      {
+        "t": 2145,
+        "title": "Ed Bruce — Mammas Don't Let Your Babies Grow Up to Be Cowboys"
+      },
+      {
+        "t": 2333,
+        "title": "Hank Williams — Hey, Good Lookin'"
+      },
+      {
+        "t": 2589,
+        "title": "Juice Newton — Queen of Hearts"
+      },
+      {
+        "t": 2795,
+        "title": "The Statler Brothers — Bed of Rose's"
+      }
+    ]
+  },
+  "sa/k-dst": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "K-DST Intro"
+      },
+      {
+        "t": 9,
+        "title": "Grand Funk Railroad — Some Kind of Wonderful"
+      },
+      {
+        "t": 196,
+        "title": "Heart — Barracuda"
+      },
+      {
+        "t": 487,
+        "title": "Rod Stewart — Young Turks"
+      },
+      {
+        "t": 745,
+        "title": "Tom Petty — Runnin' Down a Dream"
+      },
+      {
+        "t": 1026,
+        "title": "Eddie Money — Two Tickets to Paradise"
+      },
+      {
+        "t": 1248,
+        "title": "Foghat — Slow Ride"
+      },
+      {
+        "t": 1437,
+        "title": "David Bowie — Somebody Up There Likes Me"
+      },
+      {
+        "t": 1723,
+        "title": "Toto — Hold the Line"
+      },
+      {
+        "t": 1944,
+        "title": "Billy Idol — White Wedding"
+      },
+      {
+        "t": 2165,
+        "title": "Kiss — Strutter"
+      },
+      {
+        "t": 2429,
+        "title": "Boston — Smokin'"
+      },
+      {
+        "t": 2653,
+        "title": "The Who — Eminence Front"
+      },
+      {
+        "t": 2946,
+        "title": "Lynyrd Skynyrd — Free Bird"
+      },
+      {
+        "t": 3292,
+        "title": "Joe Cocker — Woman to Woman"
+      },
+      {
+        "t": 3589,
+        "title": "Creedence Clearwater Revival — Green River"
+      },
+      {
+        "t": 3734,
+        "title": "Humble Pie — Get Down to It"
+      },
+      {
+        "t": 3930,
+        "title": "America — A Horse with No Name"
+      }
+    ]
+  },
+  "sa/bounce-fm": {
+    "tracks": [
+      {
+        "t": 11,
+        "title": "Ohio Players — Love Rollercoaster"
+      },
+      {
+        "t": 205,
+        "title": "Dazz Band — Let It Whip"
+      },
+      {
+        "t": 237,
+        "title": "Rick James — Cold Blooded"
+      },
+      {
+        "t": 415,
+        "title": "Maze — Twilight"
+      },
+      {
+        "t": 669,
+        "title": "MFSB feat. The Three Degrees — Love Is the Message (Love Groove Bonus)"
+      },
+      {
+        "t": 878,
+        "title": "Fatback Band — Yum Yum (Gimme Some)"
+      },
+      {
+        "t": 1126,
+        "title": "Johnny Harris — Odyssey (7\" Single)"
+      },
+      {
+        "t": 1411,
+        "title": "George Clinton — Loopzilla"
+      },
+      {
+        "t": 1635,
+        "title": "Zapp — I Can Make You Dance"
+      },
+      {
+        "t": 1860,
+        "title": "Cameo — Candy"
+      },
+      {
+        "t": 2090,
+        "title": "Ronnie Hudson and The Street People — West Coast Poplock"
+      },
+      {
+        "t": 2396,
+        "title": "The Isley Brothers — Between the Sheets"
+      },
+      {
+        "t": 2614,
+        "title": "Kool & the Gang — Hollywood Swinging"
+      },
+      {
+        "t": 2838,
+        "title": "Lakeside — Fantastic Voyage"
+      },
+      {
+        "t": 3083,
+        "title": "Ohio Players — Funky Worm"
+      },
+      {
+        "t": 3334,
+        "title": "Roy Ayers — Running Away"
+      },
+      {
+        "t": 3535,
+        "title": "The Gap Band — You Dropped a Bomb on Me"
+      }
+    ]
+  },
+  "sa/radio-los-santos": {
+    "tracks": [
+      {
+        "t": 22,
+        "title": "Kid Frost — La Raza"
+      },
+      {
+        "t": 25,
+        "title": "Da Lench Mob feat. Ice Cube — Guerillas in tha Mist"
+      },
+      {
+        "t": 230,
+        "title": "N.W.A — Alwayz into Somethin'"
+      },
+      {
+        "t": 474,
+        "title": "Ice Cube — It Was a Good Day"
+      },
+      {
+        "t": 685,
+        "title": "Dr. Dre feat. Snoop Dogg, RBX & Jewell — Fuck wit Dre Day (And Everybody's Celebratin')"
+      },
+      {
+        "t": 919,
+        "title": "N.W.A — Express Yourself"
+      },
+      {
+        "t": 1205,
+        "title": "Dr. Dre feat. Snoop Dogg — Deep Cover"
+      },
+      {
+        "t": 1457,
+        "title": "2Pac feat. Pogo — I Don't Give a Fuck"
+      },
+      {
+        "t": 1702,
+        "title": "Eazy-E — Eazy-Er Said Than Dunn"
+      },
+      {
+        "t": 1945,
+        "title": "Above the Law — Murder Rap"
+      },
+      {
+        "t": 2207,
+        "title": "Cypress Hill — How I Could Just Kill a Man"
+      },
+      {
+        "t": 2467,
+        "title": "The D.O.C. — It's Funky Enough"
+      },
+      {
+        "t": 2723,
+        "title": "Dr. Dre feat. Snoop Dogg — Nuthin' but a 'G' Thang"
+      },
+      {
+        "t": 2947,
+        "title": "Ice Cube (feat. Das EFX) — Check Yo Self (The Message Remix)"
+      },
+      {
+        "t": 3159,
+        "title": "Too $hort — The Ghetto"
+      },
+      {
+        "t": 3408,
+        "title": "Compton's Most Wanted — Hood Took Me Under"
+      }
+    ]
+  },
+  "sa/master-sounds-98-3": {
+    "tracks": [
+      {
+        "t": 15,
+        "title": "James Brown — The Payback"
+      },
+      {
+        "t": 261,
+        "title": "Harlem Underground Band — Smokin' Cheeba Cheeba"
+      },
+      {
+        "t": 541,
+        "title": "Charles Wright & The Watts 103rd Street Rhythm Band — Express Yourself"
+      },
+      {
+        "t": 769,
+        "title": "Booker T. & the MG's — Green Onions"
+      },
+      {
+        "t": 936,
+        "title": "Lyn Collins — Think (About It)"
+      },
+      {
+        "t": 1201,
+        "title": "James Brown — Funky President (People It's Bad)"
+      },
+      {
+        "t": 1446,
+        "title": "Bobby Byrd — I Know You Got Soul"
+      },
+      {
+        "t": 1688,
+        "title": "Bob James — Nautilus"
+      },
+      {
+        "t": 1914,
+        "title": "The JB's — The Grunt"
+      },
+      {
+        "t": 2107,
+        "title": "The Blackbyrds — Rock Creek Park"
+      },
+      {
+        "t": 2334,
+        "title": "Maceo & the Macks — Cross the Tracks (We Better Go Back)"
+      },
+      {
+        "t": 2541,
+        "title": "War — Low Rider"
+      },
+      {
+        "t": 2721,
+        "title": "The Chakachas — Jungle Fever"
+      },
+      {
+        "t": 2951,
+        "title": "Gloria Jones — Tainted Love"
+      },
+      {
+        "t": 3121,
+        "title": "Bobby Byrd — Hot Pants - I'm Coming, I'm Coming, I'm Coming"
+      },
+      {
+        "t": 3285,
+        "title": "Sir Joe Quarterman & Free Soul — (I Got) So Much Trouble In My Mind"
+      },
+      {
+        "t": 3530,
+        "title": "Lyn Collins — Rock Me Again & Again"
+      },
+      {
+        "t": 3730,
+        "title": "Maceo & the Macks — Soul Power '74"
+      }
+    ]
+  },
+  "sa/wctr": {
+    "tracks": [
+      {
+        "t": 11,
+        "title": "Area 53 01"
+      },
+      {
+        "t": 39,
+        "title": "Entertaining America 02"
+      },
+      {
+        "t": 156,
+        "title": "WCTR News 11"
+      },
+      {
+        "t": 201,
+        "title": "WCTR News 01"
+      },
+      {
+        "t": 341,
+        "title": "The Tight End Zone 01"
+      },
+      {
+        "t": 378,
+        "title": "WCTR News 06"
+      },
+      {
+        "t": 526,
+        "title": "Gardening with Maurice 03"
+      },
+      {
+        "t": 618,
+        "title": "Area 53 02"
+      },
+      {
+        "t": 716,
+        "title": "Entertaining America 01"
+      },
+      {
+        "t": 827,
+        "title": "The Wild Traveler 02"
+      },
+      {
+        "t": 1083,
+        "title": "WCTR News 02"
+      },
+      {
+        "t": 1190,
+        "title": "WCTR News 07"
+      },
+      {
+        "t": 1243,
+        "title": "Gardening with Maurice 01"
+      },
+      {
+        "t": 1331,
+        "title": "The Tight End Zone 02"
+      },
+      {
+        "t": 1458,
+        "title": "Lonely Hearts Show 01"
+      },
+      {
+        "t": 1663,
+        "title": "WCTR News 08"
+      },
+      {
+        "t": 1814,
+        "title": "I Say / You Say 01"
+      },
+      {
+        "t": 1856,
+        "title": "Area 53 03"
+      },
+      {
+        "t": 2107,
+        "title": "I Say / You Say 02"
+      },
+      {
+        "t": 2166,
+        "title": "WCTR News 03"
+      },
+      {
+        "t": 2390,
+        "title": "WCTR News 09"
+      },
+      {
+        "t": 2411,
+        "title": "The Wild Traveler 01"
+      },
+      {
+        "t": 2448,
+        "title": "Entertaining America 03"
+      },
+      {
+        "t": 2753,
+        "title": "WCTR News 04"
+      },
+      {
+        "t": 2883,
+        "title": "Gardening with Maurice 02"
+      },
+      {
+        "t": 2921,
+        "title": "WCTR News 10"
+      },
+      {
+        "t": 3015,
+        "title": "Lonely Hearts Show 03"
+      },
+      {
+        "t": 3147,
+        "title": "Lonely Hearts Show 02"
+      },
+      {
+        "t": 3347,
+        "title": "WCTR News 05"
+      },
+      {
+        "t": 3354,
+        "title": "Gardening with Maurice 04"
+      }
+    ]
+  },
+  "lcs/head-radio": {
+    "tracks": [
+      {
+        "t": 9,
+        "title": "Conor & Jay — Train"
+      },
+      {
+        "t": 244,
+        "title": "Cloud 19 — The One For Me"
+      },
+      {
+        "t": 475,
+        "title": "Purser — Feel The Pain"
+      },
+      {
+        "t": 722,
+        "title": "L. Marie + Raff — Free Yourself"
+      },
+      {
+        "t": 961,
+        "title": "15 Ways — Drive"
+      },
+      {
+        "t": 1191,
+        "title": "Rosco Stow — Welcome to the Real World"
+      },
+      {
+        "t": 1416,
+        "title": "Vanilla Smoothie — Keep Dreaming"
+      }
+    ]
+  },
+  "lcs/double-clef-fm": {
+    "tracks": [
+      {
+        "t": 8,
+        "title": "Wolfgang Amadeus Mozart — Così Fan Tutte: E amore un ladroncello"
+      },
+      {
+        "t": 253,
+        "title": "Giuseppe Verdi — Il Trovatore: Anvil Chorus"
+      },
+      {
+        "t": 495,
+        "title": "Wolfgang Amadeus Mozart — Le Nozze di Figaro: Overture"
+      },
+      {
+        "t": 823,
+        "title": "Giuseppe Verdi — Nabucco: Chorus of the Hebrew Slaves"
+      },
+      {
+        "t": 1168,
+        "title": "Giuseppe Verdi — Il Trovatore: Tacea la notte placida"
+      },
+      {
+        "t": 1408,
+        "title": "Ruggiero Leoncavallo — I Pagliacci: Vesti la giubba"
+      }
+    ]
+  },
+  "lcs/rise-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Moloko — Sing it Back (Boris Musical Mix)"
+      },
+      {
+        "t": 324,
+        "title": ".Ultra Naté — Free"
+      },
+      {
+        "t": 477,
+        "title": ".Happy Clappers — I Believe"
+      },
+      {
+        "t": 588,
+        "title": "Eddie Amador — House Music"
+      },
+      {
+        "t": 768,
+        "title": "De'Lacy — \"Hideaway\" (Deep Dish Vocal Remix)"
+      },
+      {
+        "t": 934,
+        "title": "Sneaker Pimps — \"Spin Spin Sugar\" (Armand's Dark Garage Mix)"
+      },
+      {
+        "t": 1297,
+        "title": ".Jaydee — Plastic Dreams"
+      },
+      {
+        "t": 1471,
+        "title": ".Ron Trent — Altered States"
+      },
+      {
+        "t": 1569,
+        "title": ".The Absolute — \"There Will Come A Day\" (Half Tab Dub)"
+      },
+      {
+        "t": 1988,
+        "title": ".Green Velvet — Flash"
+      },
+      {
+        "t": 2158,
+        "title": "Robert Armani — Circus Bells (Hardfloor Remix)"
+      },
+      {
+        "t": 2363,
+        "title": "Josh Wink — Higher State of Consciousness"
+      }
+    ]
+  },
+  "lcs/lips-106": {
+    "tracks": [
+      {
+        "t": 17,
+        "title": "Rudy LaFontaine — Funk in Time"
+      },
+      {
+        "t": 267,
+        "title": "Sawaar — Love is the Feeling"
+      },
+      {
+        "t": 450,
+        "title": "Sunshine Shine — Mine Until Monday"
+      },
+      {
+        "t": 725,
+        "title": "Credit Check — Get Down"
+      },
+      {
+        "t": 946,
+        "title": "Cool Timers — Tonight"
+      },
+      {
+        "t": 1188,
+        "title": "Nina Barry — Bassmatic"
+      },
+      {
+        "t": 1475,
+        "title": "The Jackstars — Into Something (Come on, Get Down)"
+      }
+    ]
+  },
+  "lcs/radio-del-mundo": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Ident"
+      },
+      {
+        "t": 13,
+        "title": "Ahmed Mneimneh — Aini Bet Ref"
+      },
+      {
+        "t": 253,
+        "title": "Ofra Haza — Im Nin'Alu"
+      },
+      {
+        "t": 445,
+        "title": "Commercial — PastMaster"
+      },
+      {
+        "t": 501,
+        "title": "Farid El Attrach — Hebeena Hebeena"
+      },
+      {
+        "t": 848,
+        "title": "Commercial — Old Horsey Bathtub Gin Still"
+      },
+      {
+        "t": 908,
+        "title": "Commercial — Pilgrim's Pantry"
+      },
+      {
+        "t": 971,
+        "title": "Natacha Atlas — Kidda"
+      },
+      {
+        "t": 1187,
+        "title": "Vijaya Anand — Neeve Nanna (Only You Were Mine)"
+      },
+      {
+        "t": 1444,
+        "title": "Samira Tewfik — Ballaa Tsoubou Hal Kahwa"
+      },
+      {
+        "t": 1629,
+        "title": "Asha Bhosle — Dum Maro Dum"
+      },
+      {
+        "t": 1814,
+        "title": "Ananda Shankar — Raghupati"
+      }
+    ]
+  },
+  "lcs/flashback-fm": {
+    "tracks": [
+      {
+        "t": 9,
+        "title": "Giorgio Moroder — I Wanna Rock You"
+      },
+      {
+        "t": 320,
+        "title": "Giorgio Moroder — E=MC²"
+      },
+      {
+        "t": 565,
+        "title": "Giorgio Moroder — From Here to Eternity"
+      },
+      {
+        "t": 872,
+        "title": "Giorgio Moroder — Chase"
+      },
+      {
+        "t": 1155,
+        "title": "Giorgio Moroder — First Hand Experience in Second Hand Love"
+      },
+      {
+        "t": 1418,
+        "title": "Giorgio Moroder — I'm Left, You're Right, She's Gone"
+      }
+    ]
+  },
+  "lcs/the-liberty-jam": {
+    "tracks": [
+      {
+        "t": 11,
+        "title": "Method Man — All I Need"
+      },
+      {
+        "t": 199,
+        "title": "Big Pun feat. Fat Joe — \"Twinz\" (Deep Cover '98)"
+      },
+      {
+        "t": 495,
+        "title": "DMX feat. DJ Clue, Drag-On, Jadakiss, Styles P. and Eve — Ruff Ryders Anthem"
+      },
+      {
+        "t": 725,
+        "title": "DMX feat. Sheek Louch — Get At Me Dog"
+      },
+      {
+        "t": 965,
+        "title": "Big Pun — Beware"
+      },
+      {
+        "t": 1175,
+        "title": "Redman feat. Method Man — Do What Ya Feel"
+      },
+      {
+        "t": 1425,
+        "title": "The L.O.X. — Chain Gang Freestyle"
+      },
+      {
+        "t": 1654,
+        "title": "Noreaga — N.O.R.E."
+      },
+      {
+        "t": 1845,
+        "title": "Mobb Deep — Shook Ones Pt.II"
+      },
+      {
+        "t": 2075,
+        "title": "The L.O.X. — Chest2Chest Freestyle"
+      },
+      {
+        "t": 2295,
+        "title": "Onyx feat. Big Pun and Noreaga — \"Shut 'em Down\" (Remix)"
+      },
+      {
+        "t": 2564,
+        "title": "Raekwon — Incarcerated Scarfaces"
+      }
+    ]
+  },
+  "lcs/lcfr": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Heartland Values with Nurse Bob"
+      },
+      {
+        "t": 655,
+        "title": "Electron Zone Radio"
+      },
+      {
+        "t": 1141,
+        "title": "Breathing World"
+      },
+      {
+        "t": 1745,
+        "title": "Coq O Vin"
+      },
+      {
+        "t": 2313,
+        "title": "Chatterbox"
+      }
+    ]
+  },
+  "vcs/flash-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Laura Branigan — Gloria"
+      },
+      {
+        "t": 246,
+        "title": "Rick Springfield — Human Touch"
+      },
+      {
+        "t": 481,
+        "title": "INXS — The One Thing"
+      },
+      {
+        "t": 677,
+        "title": "Philip Bailey & Phil Collins — Easy Lover"
+      },
+      {
+        "t": 958,
+        "title": "Scandal — The Warrior"
+      },
+      {
+        "t": 1168,
+        "title": "Alison Moyet — Love Resurrection"
+      },
+      {
+        "t": 1381,
+        "title": "The Alan Parsons Project — Games People Play"
+      },
+      {
+        "t": 1664,
+        "title": "Hall & Oates — Family Man"
+      },
+      {
+        "t": 1846,
+        "title": "Pat Benatar — Love Is a Battlefield"
+      },
+      {
+        "t": 2046,
+        "title": "Nik Kershaw — Wouldn't It Be Good"
+      },
+      {
+        "t": 2243,
+        "title": "Philip Oakey & Giorgio Moroder — Together in Electric Dreams"
+      },
+      {
+        "t": 2454,
+        "title": "Talk Talk — It's My Life (US Mix)"
+      },
+      {
+        "t": 2673,
+        "title": "Missing Persons — Destination Unknown"
+      },
+      {
+        "t": 2870,
+        "title": "Wang Chung — Don't Let Go"
+      },
+      {
+        "t": 3081,
+        "title": "Gino Vannelli — Appaloosa"
+      },
+      {
+        "t": 3250,
+        "title": "Genesis — Turn It on Again"
+      },
+      {
+        "t": 3474,
+        "title": "Blancmange — Living on the Ceiling"
+      },
+      {
+        "t": 3686,
+        "title": "Paul Young — Come Back and Stay"
+      }
+    ]
+  },
+  "vcs/v-rock": {
+    "tracks": [
+      {
+        "t": 11,
+        "title": "Dio — Holy Diver"
+      },
+      {
+        "t": 267,
+        "title": "Queensrÿche — Queen of the Reich"
+      },
+      {
+        "t": 592,
+        "title": "KISS — Lick It Up"
+      },
+      {
+        "t": 798,
+        "title": "Dokken — Breaking the Chains"
+      },
+      {
+        "t": 1088,
+        "title": "Autograph — All I'm Gonna Take"
+      },
+      {
+        "t": 1425,
+        "title": "Accept — Balls to the Wall"
+      },
+      {
+        "t": 1680,
+        "title": "Scorpions — Rock You Like a Hurricane"
+      },
+      {
+        "t": 1930,
+        "title": "Krokus — Long Stick Goes Boom"
+      },
+      {
+        "t": 2201,
+        "title": "Ted Nugent — Stranglehold"
+      },
+      {
+        "t": 2462,
+        "title": "Ratt — Round and Round"
+      },
+      {
+        "t": 2671,
+        "title": "Judas Priest — Electric Eye"
+      },
+      {
+        "t": 2971,
+        "title": "Mötley Crüe — Looks That Kill"
+      },
+      {
+        "t": 3312,
+        "title": "Quiet Riot — Metal Health"
+      }
+    ]
+  },
+  "vcs/vcfl": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Marvin Gaye — Sexual Healing"
+      },
+      {
+        "t": 201,
+        "title": "Earth, Wind & Fire — Fantasy"
+      },
+      {
+        "t": 447,
+        "title": "Hot Chocolate — It Started with a Kiss"
+      },
+      {
+        "t": 642,
+        "title": "Rick James & the Stone City Band — Mary Jane"
+      },
+      {
+        "t": 811,
+        "title": "Commodores — Nightshift"
+      },
+      {
+        "t": 984,
+        "title": "Wally Badarou — Mambo"
+      },
+      {
+        "t": 1162,
+        "title": "Barry White — It's Ecstasy When You Lay Down Next to Me"
+      },
+      {
+        "t": 1388,
+        "title": "Sylvia Striplin — You Can't Turn Me Away"
+      },
+      {
+        "t": 1393,
+        "title": "Roy Ayers Ubiquity — Everybody Loves the Sunshine"
+      },
+      {
+        "t": 1656,
+        "title": "Keni Burke — Risin' to the Top"
+      },
+      {
+        "t": 1882,
+        "title": "Teddy Pendergrass — Love T.K.O."
+      }
+    ]
+  },
+  "vcs/radio-espantoso": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Ray Barretto — Acid"
+      },
+      {
+        "t": 207,
+        "title": "Pete Rodríguez' band — I Like It Like That"
+      },
+      {
+        "t": 467,
+        "title": "Tito Puente — Oye Cómo Va (\"Listen How It Goes\")"
+      },
+      {
+        "t": 686,
+        "title": "Bobby Valentín — Mi Ritmo Es Bueno (\"My Rhythm Is Good\")"
+      },
+      {
+        "t": 852,
+        "title": "Celia Cruz & Johnny Pacheco — Químbara"
+      },
+      {
+        "t": 1060,
+        "title": "Héctor Lavoe — Mi Gente (\"My People\")"
+      },
+      {
+        "t": 1258,
+        "title": "Eddie Palmieri & Ismael Quintana — Revolt/La Libertad, Lógico (\"The Freedom, Logical\")"
+      },
+      {
+        "t": 1466,
+        "title": "Willie Colón & Héctor Lavoe — El Malo"
+      }
+    ]
+  },
+  "vcs/emotion-98-3": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "The Motels — Only The Lonely"
+      },
+      {
+        "t": 177,
+        "title": "10cc — I'm Not In Love"
+      },
+      {
+        "t": 488,
+        "title": "Quarterflash — Harden My Heart"
+      },
+      {
+        "t": 787,
+        "title": "Toto — Make Believe"
+      },
+      {
+        "t": 992,
+        "title": "Elkie Brooks — Fool (If You Think It's Over)"
+      },
+      {
+        "t": 1266,
+        "title": "The Passions — I'm in Love with a German Film Star"
+      },
+      {
+        "t": 1549,
+        "title": "Foreigner — I Want to Know What Love Is"
+      },
+      {
+        "t": 1780,
+        "title": "The Assembly — Never Never"
+      },
+      {
+        "t": 2059,
+        "title": "Pat Benatar — We Belong"
+      },
+      {
+        "t": 2295,
+        "title": "The Pretenders — Private Life"
+      },
+      {
+        "t": 2504,
+        "title": "Phil Collins — In the Air Tonight"
+      },
+      {
+        "t": 2794,
+        "title": "Roxy Music — Avalon"
+      },
+      {
+        "t": 3074,
+        "title": "Eddie Money — Baby Hold On"
+      },
+      {
+        "t": 3287,
+        "title": "Rainbow — Stone Cold"
+      },
+      {
+        "t": 3543,
+        "title": "Giuffria — Call To The Heart"
+      },
+      {
+        "t": 3772,
+        "title": "Art of Noise — Moments in Love"
+      },
+      {
+        "t": 3973,
+        "title": "Dan Hartman — I Can Dream About You"
+      }
+    ]
+  },
+  "vcs/wave-103": {
+    "tracks": [
+      {
+        "t": 10,
+        "title": "The Human League — Love Action (I Believe in Love)"
+      },
+      {
+        "t": 224,
+        "title": "Thompson Twins — Love on Your Side"
+      },
+      {
+        "t": 562,
+        "title": "Depeche Mode — Everything Counts"
+      },
+      {
+        "t": 805,
+        "title": "Blondie — Heart of Glass"
+      },
+      {
+        "t": 1043,
+        "title": "Frankie Goes to Hollywood — Relax"
+      },
+      {
+        "t": 1273,
+        "title": "ABC — (How to Be a) Millionaire"
+      },
+      {
+        "t": 1567,
+        "title": "New Order — Blue Monday"
+      },
+      {
+        "t": 1824,
+        "title": "Japan — Quiet Life"
+      },
+      {
+        "t": 2101,
+        "title": "Kajagoogoo — Too Shy (Midnight Mix)"
+      },
+      {
+        "t": 2317,
+        "title": "Heaven 17 — Penthouse and Pavement"
+      },
+      {
+        "t": 2537,
+        "title": "Berlin — Sex, (I'm A...)"
+      },
+      {
+        "t": 2797,
+        "title": "Howard Jones — Like to Get to Know You Well"
+      },
+      {
+        "t": 3001,
+        "title": "The Cure — A Forest"
+      },
+      {
+        "t": 3216,
+        "title": "A Flock of Seagulls — Space Age Love Song"
+      },
+      {
+        "t": 3439,
+        "title": "Yazoo — Don't Go"
+      }
+    ]
+  },
+  "vcs/fresh-105-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Afrika Bambaataa & Soulsonic Force — Renegades of Funk"
+      },
+      {
+        "t": 193,
+        "title": "Jonzun Crew — Pack Jam (Look Out for the OVC)"
+      },
+      {
+        "t": 345,
+        "title": "Run-D.M.C. — It's Like That"
+      },
+      {
+        "t": 520,
+        "title": "Planet Patrol — Play at Your Own Risk"
+      },
+      {
+        "t": 720,
+        "title": "Egyptian Lover — Egypt, Egypt"
+      },
+      {
+        "t": 909,
+        "title": "Art of Noise — Beat Box (Diversion One)"
+      },
+      {
+        "t": 1080,
+        "title": "Man Parrish — Boogie Down Bronx"
+      },
+      {
+        "t": 1228,
+        "title": "Rock Master Scott & the Dynamic Three — Request Line"
+      },
+      {
+        "t": 1421,
+        "title": "Midnight Star — Freak-a-Zoid"
+      },
+      {
+        "t": 1607,
+        "title": "Whodini — Freaks Come Out at Night"
+      }
+    ]
+  },
+  "vcs/vcpr": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Pressing Issues Panel"
+      },
+      {
+        "t": 832,
+        "title": "Show Funding Controversy"
+      },
+      {
+        "t": 1034,
+        "title": "Bait and Switch Radio Show"
+      },
+      {
+        "t": 1506,
+        "title": "Station Funding Pledge"
+      },
+      {
+        "t": 1531,
+        "title": "Boating and Wildlife Talk"
+      },
+      {
+        "t": 1887,
+        "title": "The Time Ranger Episode"
+      },
+      {
+        "t": 2425,
+        "title": "New World Order News"
+      },
+      {
+        "t": 2786,
+        "title": "Callers and Reports"
+      },
+      {
+        "t": 3176,
+        "title": "Moorehead Rides Again"
+      }
+    ]
+  },
+  "iv/liberty-rock-radio": {
+    "tracks": [
+      {
+        "t": 19,
+        "title": "Lynyrd Skynyrd — Saturday Night Special"
+      },
+      {
+        "t": 426,
+        "title": "Thin Lizzy — Jailbreak"
+      },
+      {
+        "t": 669,
+        "title": "Q Lazzarus — Goodbye Horses"
+      },
+      {
+        "t": 924,
+        "title": "Heart — Straight On"
+      },
+      {
+        "t": 1191,
+        "title": "Queen — One Vision"
+      },
+      {
+        "t": 1449,
+        "title": "Stevie Nicks — Edge of Seventeen"
+      },
+      {
+        "t": 1724,
+        "title": "Nazareth — Hair of the Dog"
+      },
+      {
+        "t": 2044,
+        "title": "Styx — Renegade"
+      },
+      {
+        "t": 2312,
+        "title": "The Sisters of Mercy — Dominion"
+      },
+      {
+        "t": 2655,
+        "title": "David Bowie — Fascination"
+      },
+      {
+        "t": 2893,
+        "title": "Bob Seger & The Silver Bullet Band — Her Strut"
+      },
+      {
+        "t": 3091,
+        "title": "The James Gang — Funk #49"
+      },
+      {
+        "t": 3365,
+        "title": "The Who — The Seeker"
+      },
+      {
+        "t": 3590,
+        "title": "Saxon — Wheels of Steel"
+      },
+      {
+        "t": 3962,
+        "title": "Alice Cooper — Go to Hell"
+      },
+      {
+        "t": 4185,
+        "title": "Electric Light Orchestra — Evil Woman"
+      },
+      {
+        "t": 4429,
+        "title": "The Black Crowes — Remedy"
+      },
+      {
+        "t": 4702,
+        "title": "Godley & Creme — Cry"
+      },
+      {
+        "t": 4898,
+        "title": "Genesis — Mama"
+      },
+      {
+        "t": 5305,
+        "title": "The Doobie Brothers — China Grove"
+      },
+      {
+        "t": 5475,
+        "title": "The Stooges — I Wanna Be Your Dog"
+      },
+      {
+        "t": 5544,
+        "title": "Jefferson Starship — Jane"
+      },
+      {
+        "t": 5847,
+        "title": "The Doors — Five to One"
+      },
+      {
+        "t": 6122,
+        "title": "Mötley Crüe — Wild Side"
+      },
+      {
+        "t": 6380,
+        "title": "Bon Jovi — Wanted Dead or Alive"
+      },
+      {
+        "t": 6698,
+        "title": "Rod Stewart — Every Picture Tells a Story"
+      },
+      {
+        "t": 7082,
+        "title": "Steve Marriott — Cocaine"
+      },
+      {
+        "t": 7292,
+        "title": "Iron Maiden — Run to the Hills"
+      },
+      {
+        "t": 7541,
+        "title": "The Edgar Winter Group — Free Ride"
+      },
+      {
+        "t": 7849,
+        "title": "R.E.M. — Turn You Inside-Out"
+      },
+      {
+        "t": 8053,
+        "title": "ZZ Top — Thug"
+      },
+      {
+        "t": 8350,
+        "title": "Hello — New York Groove"
+      },
+      {
+        "t": 8511,
+        "title": "The Smashing Pumpkins — 1979"
+      },
+      {
+        "t": 8861,
+        "title": "Deep Purple — Highway Star"
+      },
+      {
+        "t": 9185,
+        "title": "Aerosmith — Lord of the Thighs"
+      },
+      {
+        "t": 9413,
+        "title": "Joe Walsh — Rocky Mountain Way"
+      },
+      {
+        "t": 9727,
+        "title": "Foghat — Drivin' Wheel"
+      },
+      {
+        "t": 9972,
+        "title": "Elton John — Street Kids"
+      },
+      {
+        "t": 10229,
+        "title": "The Stooges — I Wanna Be Your Dog"
+      },
+      {
+        "t": 14872,
+        "title": "The Stooges — I Wanna Be Your Dog"
+      }
+    ]
+  },
+  "iv/radio-broker": {
+    "tracks": [
+      {
+        "t": 5,
+        "title": "!!! — Yadnus (Still Going to the Roadhouse mix)"
+      },
+      {
+        "t": 425,
+        "title": "Greenskeepers — Vagabond"
+      },
+      {
+        "t": 861,
+        "title": "Cheeseburger — Cocaine"
+      },
+      {
+        "t": 1048,
+        "title": "Teenager — Pony"
+      },
+      {
+        "t": 1264,
+        "title": "The Prairie Cartel — Homicide"
+      },
+      {
+        "t": 1505,
+        "title": "Deluka — Sleep is Impossible"
+      },
+      {
+        "t": 1720,
+        "title": "The Boggs — Arm in Arm (Shy Child Mix)"
+      },
+      {
+        "t": 1962,
+        "title": "Les Savy Fav — Raging in the Plague Age"
+      },
+      {
+        "t": 2141,
+        "title": "LCD Soundsystem — Get Innocuous"
+      },
+      {
+        "t": 2451,
+        "title": "Get Shakes — Disneyland, Pt 1"
+      },
+      {
+        "t": 2645,
+        "title": "Whitey — Wrap it Up"
+      },
+      {
+        "t": 2921,
+        "title": "UNKLE feat. The Duke Spirit — Mayday"
+      },
+      {
+        "t": 3125,
+        "title": "The Black Keys — Strange Times"
+      },
+      {
+        "t": 3401,
+        "title": "Ralph Myerz — The Teacher"
+      },
+      {
+        "t": 3665,
+        "title": "White Light Parade — Riot in the City"
+      },
+      {
+        "t": 3866,
+        "title": "The Pistolas — Take it With a Kiss"
+      },
+      {
+        "t": 4042,
+        "title": "The Rapture — No Sex for Ben"
+      },
+      {
+        "t": 4348,
+        "title": "Tom Vek — One Horse Race"
+      },
+      {
+        "t": 4625,
+        "title": "The Yelling — Blood on the Steps"
+      },
+      {
+        "t": 4828,
+        "title": "Blonde Acid Cult — Shake It Loose"
+      },
+      {
+        "t": 5098,
+        "title": "Magic Dirt — Get Ready to Die"
+      },
+      {
+        "t": 5262,
+        "title": "Japanther — Radical Businessman"
+      },
+      {
+        "t": 5465,
+        "title": "The Jane Shermans — I Walk Alone"
+      },
+      {
+        "t": 5797,
+        "title": "Kill Memory Crash — Hell on Wheels"
+      },
+      {
+        "t": 6166,
+        "title": "Kreeps — The Hunger (Blood in My Mouth)"
+      },
+      {
+        "t": 6444,
+        "title": "Freeland — Borderline"
+      },
+      {
+        "t": 6753,
+        "title": "Brazilian Girls — Nouveau Americain"
+      },
+      {
+        "t": 7102,
+        "title": "Foxylane — Command"
+      },
+      {
+        "t": 7620,
+        "title": "Monotonix — Body Language"
+      }
+    ]
+  },
+  "iv/wktt": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Welcome to court"
+      },
+      {
+        "t": 38,
+        "title": "The case of the gamer husband"
+      },
+      {
+        "t": 145,
+        "title": "Husband's defense"
+      },
+      {
+        "t": 371,
+        "title": "Intermission and verdict"
+      },
+      {
+        "t": 435,
+        "title": "The final showdown"
+      },
+      {
+        "t": 571,
+        "title": "Vinewood entertainment news"
+      },
+      {
+        "t": 804,
+        "title": "Celebrity protests and clubs"
+      },
+      {
+        "t": 1006,
+        "title": "Richard Bastion show"
+      },
+      {
+        "t": 1422,
+        "title": "Court show intro"
+      },
+      {
+        "t": 1500,
+        "title": "Damaged car case"
+      },
+      {
+        "t": 1775,
+        "title": "Verdict and violent resolution"
+      },
+      {
+        "t": 1944,
+        "title": "Celebrity scandal update"
+      },
+      {
+        "t": 2325,
+        "title": "Richard Bastion political commentary"
+      },
+      {
+        "t": 2754,
+        "title": "Bastion's extreme views"
+      },
+      {
+        "t": 3025,
+        "title": "Martin Serious show"
+      },
+      {
+        "t": 3326,
+        "title": "Controversial radio stunts"
+      },
+      {
+        "t": 3553,
+        "title": "Shock jock grand finale"
+      },
+      {
+        "t": 3895,
+        "title": "Conspiracy radio"
+      },
+      {
+        "t": 4386,
+        "title": "Economic and global conspiracies"
+      },
+      {
+        "t": 4624,
+        "title": "Conspiracy author interview"
+      },
+      {
+        "t": 5110,
+        "title": "Radio station outro"
+      }
+    ]
+  },
+  "iv/liberty-city-hardcore": {
+    "tracks": [
+      {
+        "t": 3,
+        "title": "Sick of It All — Injustice System"
+      },
+      {
+        "t": 246,
+        "title": "Cro-Mags — It's the Limit"
+      },
+      {
+        "t": 342,
+        "title": "Murphy's Law — A Day in the Life"
+      },
+      {
+        "t": 519,
+        "title": "Leeway — Enforcer"
+      },
+      {
+        "t": 761,
+        "title": "Underdog — Back to Back"
+      },
+      {
+        "t": 946,
+        "title": "Bad Brains — Right Brigade"
+      },
+      {
+        "t": 1111,
+        "title": "Killing Time — Tell Tale"
+      },
+      {
+        "t": 1343,
+        "title": "Maximum Penalty — All Your Boyz"
+      },
+      {
+        "t": 1484,
+        "title": "Agnostic Front — Victim in Pain"
+      },
+      {
+        "t": 1594,
+        "title": "Sheer Terror — Just Can't Hate Enough (Live)"
+      },
+      {
+        "t": 1792,
+        "title": "Soulfly — Blood Fire War Hate"
+      },
+      {
+        "t": 1833,
+        "title": "Entombed — Drowned"
+      },
+      {
+        "t": 2059,
+        "title": "Bathory — Call from the Grave"
+      },
+      {
+        "t": 2295,
+        "title": "Cannibal Corpse — I Cum Blood"
+      },
+      {
+        "t": 2505,
+        "title": "Sepultura — Dead Embryonic Cells"
+      },
+      {
+        "t": 2750,
+        "title": "Terrorizer — Fear of Napalm"
+      },
+      {
+        "t": 2930,
+        "title": "Kreator — Awakening of the Gods"
+      },
+      {
+        "t": 3155,
+        "title": "Celtic Frost — Inner Sanctum"
+      },
+      {
+        "t": 3468,
+        "title": "Drive By Audio — Jailbait"
+      },
+      {
+        "t": 3700,
+        "title": "At the Gates — Slaughter of the Soul"
+      },
+      {
+        "t": 3880,
+        "title": "Deicide — Dead by Dawn"
+      }
+    ]
+  },
+  "iv/jazz-nation-radio": {
+    "tracks": [
+      {
+        "t": 9,
+        "title": "Dizzy Gillespie — Whisper Not"
+      },
+      {
+        "t": 254,
+        "title": "Miles Davis — Move"
+      },
+      {
+        "t": 432,
+        "title": "Roy Haynes — Snap Crackle"
+      },
+      {
+        "t": 727,
+        "title": "John Coltrane — Giant Steps"
+      },
+      {
+        "t": 937,
+        "title": "Count Basie — April in Paris"
+      },
+      {
+        "t": 1197,
+        "title": "Duke Ellington — Take the \"A\" Train"
+      },
+      {
+        "t": 1372,
+        "title": "Charlie Parker — Night and Day"
+      },
+      {
+        "t": 1622,
+        "title": "Sonny Rollins — St. Thomas"
+      },
+      {
+        "t": 1881,
+        "title": "Art Blakey and The Jazz Messengers — Moanin'"
+      }
+    ]
+  },
+  "iv/if99": {
+    "tracks": [
+      {
+        "t": 13,
+        "title": "The Meters — Just Kissed My Baby"
+      },
+      {
+        "t": 299,
+        "title": "Hummingbird — You Can't Hide Love"
+      },
+      {
+        "t": 499,
+        "title": "Manu Dibango — New Bell"
+      },
+      {
+        "t": 764,
+        "title": "Lonnie Liston Smith — A Chance for Peace"
+      },
+      {
+        "t": 979,
+        "title": "Gil Scott-Heron — Home Is Where the Hatred Is"
+      },
+      {
+        "t": 1206,
+        "title": "Mandrill — Livin' It Up"
+      },
+      {
+        "t": 1512,
+        "title": "Fela Kuti — Sorrow, Tears & Blood"
+      },
+      {
+        "t": 1929,
+        "title": "The O'Jays — Give the People What They Want"
+      },
+      {
+        "t": 2189,
+        "title": "Creative Source — Who Is He and What Is He To You"
+      },
+      {
+        "t": 2437,
+        "title": "Fela Kuti — Zombie"
+      },
+      {
+        "t": 2875,
+        "title": "Femi Kuti — Truth Don Die"
+      },
+      {
+        "t": 3199,
+        "title": "War — Galaxy"
+      }
+    ]
+  },
+  "iv/tuff-gong-radio": {
+    "tracks": [
+      {
+        "t": 9,
+        "title": "Bob Marley & the Wailers — Rebel Music (3 O'Clock Roadblock)"
+      },
+      {
+        "t": 271,
+        "title": "Stephen Marley — Chase Dem"
+      },
+      {
+        "t": 478,
+        "title": "Bob Marley & the Wailers — Wake Up & Live (Parts 1 & 2)"
+      },
+      {
+        "t": 738,
+        "title": "Bob Marley & the Wailers — Pimper's Paradise"
+      },
+      {
+        "t": 934,
+        "title": "Bob Marley & the Wailers — So Much Trouble In the World"
+      },
+      {
+        "t": 1261,
+        "title": "Bob Marley & the Wailers — Concrete Jungle (The Unreleased Original Jamaican Version)"
+      },
+      {
+        "t": 1548,
+        "title": "Bob Marley & the Wailers and Damian Marley — Stand Up Jamrock"
+      },
+      {
+        "t": 1810,
+        "title": "Bob Marley & the Wailers — Satisfy My Soul"
+      },
+      {
+        "t": 2163,
+        "title": "Bob Marley & the Wailers — Rat Race"
+      }
+    ]
+  },
+  "iv/fusion-fm": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Ryo Kawasaki — Raisins"
+      },
+      {
+        "t": 330,
+        "title": "Marc Moulin — Stomp"
+      },
+      {
+        "t": 536,
+        "title": "David Axelrod — Holy Thursday"
+      },
+      {
+        "t": 827,
+        "title": "Roy Ayers — Funk in the Hole"
+      },
+      {
+        "t": 1182,
+        "title": "Grover Washington Jr — Knucklehead"
+      },
+      {
+        "t": 1453,
+        "title": "Tom Scott & The L.A. Express — Sneakin' in the Back"
+      },
+      {
+        "t": 1750,
+        "title": "Billy Cobham — Stratus"
+      },
+      {
+        "t": 1990,
+        "title": "Aleksander Maliszewski — Pokusa"
+      },
+      {
+        "t": 2264,
+        "title": "David McCallum — The Edge"
+      },
+      {
+        "t": 2491,
+        "title": "Gong — Heavy Tune"
+      }
+    ]
+  },
+  "iv/plr": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Pacemaker"
+      },
+      {
+        "t": 1023,
+        "title": "The Séance"
+      },
+      {
+        "t": 2100,
+        "title": "Intelligent Agenda"
+      }
+    ]
+  },
+  "iv/vice-city-fm": {
+    "tracks": [
+      {
+        "t": 13,
+        "title": "Nu Shooz — I Can't Wait"
+      },
+      {
+        "t": 253,
+        "title": "Swing Out Sister — Breakout"
+      },
+      {
+        "t": 471,
+        "title": "Mai Tai — History"
+      },
+      {
+        "t": 681,
+        "title": "Prefab Sprout — When Love Breaks Down"
+      },
+      {
+        "t": 912,
+        "title": "John Farnham — You're the Voice"
+      },
+      {
+        "t": 1197,
+        "title": "T'Pau — Heart and Soul"
+      },
+      {
+        "t": 1420,
+        "title": "Climie Fisher — Love Changes (Everything)"
+      },
+      {
+        "t": 1673,
+        "title": "Robbie Nevil — C'est la Vie"
+      },
+      {
+        "t": 1873,
+        "title": "Re-Flex — The Politics of Dancing"
+      },
+      {
+        "t": 2121,
+        "title": "Texas — I Don't Want a Lover"
+      },
+      {
+        "t": 2338,
+        "title": "Marillion — Kayleigh"
+      },
+      {
+        "t": 2581,
+        "title": "Roxette — The Look"
+      },
+      {
+        "t": 2791,
+        "title": "Five Star — Find the Time"
+      },
+      {
+        "t": 3021,
+        "title": "Jeffrey Osborne — Stay with Me Tonight"
+      },
+      {
+        "t": 3268,
+        "title": "Curiosity Killed the Cat — Misfit"
+      },
+      {
+        "t": 3496,
+        "title": "Terence Trent D'Arby — Wishing Well"
+      },
+      {
+        "t": 3742,
+        "title": "Roachford — Cuddly Toy"
+      },
+      {
+        "t": 3954,
+        "title": "Wet Wet Wet — Wishing I Was Lucky"
+      },
+      {
+        "t": 4179,
+        "title": "Level 42 — Something about You"
+      },
+      {
+        "t": 4383,
+        "title": "Hue and Cry — Labour of Love"
+      },
+      {
+        "t": 4627,
+        "title": "'Til Tuesday — Voices Carry"
+      },
+      {
+        "t": 4871,
+        "title": "Scritti Politti — Wood Beez (Pray like Aretha Franklin)"
+      },
+      {
+        "t": 5131,
+        "title": "Narada Michael Walden — Divine Emotions"
+      },
+      {
+        "t": 5371,
+        "title": "Coldcut feat. Lisa Stansfield — People Hold On"
+      },
+      {
+        "t": 5578,
+        "title": "Boy Meets Girl — Waiting for a Star to Fall"
+      },
+      {
+        "t": 5866,
+        "title": "Hall & Oates — Maneater"
+      },
+      {
+        "t": 6109,
+        "title": "Womack & Womack — Teardrops"
+      },
+      {
+        "t": 6372,
+        "title": "Neneh Cherry — Buffalo Stance"
+      }
+    ]
+  },
+  "v/channel-x": {
+    "tracks": [
+      {
+        "t": 3,
+        "title": "Redd Kross — Linda Blair"
+      },
+      {
+        "t": 143,
+        "title": "Suicidal Tendencies — Subliminal"
+      },
+      {
+        "t": 333,
+        "title": "D.O.A. — The Enemy"
+      },
+      {
+        "t": 529,
+        "title": "T.S.O.L. — Abolish Government/Silent Majority"
+      },
+      {
+        "t": 651,
+        "title": "Youth Brigade — Blown Away"
+      },
+      {
+        "t": 835,
+        "title": "Black Flag — My War"
+      },
+      {
+        "t": 1061,
+        "title": "Descendents — Pervert"
+      },
+      {
+        "t": 1171,
+        "title": "Adolescents — Amoeba"
+      },
+      {
+        "t": 1389,
+        "title": "MDC — John Wayne Was A Nazi"
+      },
+      {
+        "t": 1511,
+        "title": "X — Los Angeles"
+      },
+      {
+        "t": 1669,
+        "title": "The Germs — Lexicon Devil"
+      },
+      {
+        "t": 1802,
+        "title": "Circle Jerks — Rock House"
+      },
+      {
+        "t": 1945,
+        "title": "Fear — The Mouth Don't Stop (The Trouble With Women Is)"
+      },
+      {
+        "t": 2084,
+        "title": "Agent Orange — Bored of You"
+      },
+      {
+        "t": 2223,
+        "title": "The Weirdos — Life of Crime"
+      },
+      {
+        "t": 2354,
+        "title": "The Zeros — Don't Push Me Around"
+      },
+      {
+        "t": 2506,
+        "title": "OFF! — What's Next"
+      },
+      {
+        "t": 2648,
+        "title": "D.R.I. — I Don't Need Society"
+      }
+    ]
+  },
+  "v/wctr": {
+    "tracks": [
+      {
+        "t": 4,
+        "title": "The Fernando Show"
+      },
+      {
+        "t": 1179,
+        "title": "Chakra Attack 01"
+      },
+      {
+        "t": 3068,
+        "title": "Chattersphere"
+      },
+      {
+        "t": 4482,
+        "title": "Chakra Attack 02"
+      }
+    ]
+  },
+  "v/rebel-radio": {
+    "tracks": [
+      {
+        "t": 10,
+        "title": "Jerry Reed — You Took All the Ramblin' Out of Me"
+      },
+      {
+        "t": 219,
+        "title": "Ozark Mountain Daredevils — If You Wanna Get to Heaven"
+      },
+      {
+        "t": 408,
+        "title": "Homer & Jethro — She Made Toothpicks of the Timber of My Heart"
+      },
+      {
+        "t": 538,
+        "title": "Hank Thompson — I Don't Hurt Anymore"
+      },
+      {
+        "t": 722,
+        "title": "Ray Price — Crazy Arms"
+      },
+      {
+        "t": 880,
+        "title": "Marvin Jackson — Dippin' Snuff"
+      },
+      {
+        "t": 1050,
+        "title": "Tammy Wynette — D-I-V-O-R-C-E"
+      },
+      {
+        "t": 1226,
+        "title": "Charlie Feathers — Can't Hardly Stand It"
+      },
+      {
+        "t": 1402,
+        "title": "Hasil Adkins — Get Outta My Car"
+      },
+      {
+        "t": 1618,
+        "title": "The Highwaymen — Highwayman"
+      },
+      {
+        "t": 1794,
+        "title": "Charlie Feathers — Get with It"
+      },
+      {
+        "t": 1924,
+        "title": "C.W. McCall — Convoy"
+      },
+      {
+        "t": 2142,
+        "title": "Johnny Paycheck — (It Won't Be Long) And I'll Be Hating You"
+      },
+      {
+        "t": 2311,
+        "title": "Waylon Jennings — I Ain't Living Long Like This"
+      },
+      {
+        "t": 2533,
+        "title": "Willie Nelson — Whiskey River"
+      },
+      {
+        "t": 2766,
+        "title": "Johnny Cash — The General Lee"
+      },
+      {
+        "t": 2927,
+        "title": "Waylon Jennings — Are You Sure Hank Done It This Way"
+      }
+    ]
+  },
+  "v/blaine-county-radio": {
+    "tracks": [
+      {
+        "t": 26,
+        "title": "Beyond Insemination (Part 1)"
+      },
+      {
+        "t": 945,
+        "title": "Community Hour"
+      },
+      {
+        "t": 2164,
+        "title": "Bless Your Heart"
+      },
+      {
+        "t": 3928,
+        "title": "Beyond Insemination (Part 2)"
+      }
+    ]
+  },
+  "v/vinewood-boulevard-radio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Ty Segall Band — Diddy Wah Diddy"
+      },
+      {
+        "t": 33,
+        "title": "METZ — Wet Blanket"
+      },
+      {
+        "t": 142,
+        "title": "Mind Spiders — Fall in Line"
+      },
+      {
+        "t": 328,
+        "title": "Ceremony — Hysteria"
+      },
+      {
+        "t": 476,
+        "title": "The Men — Turn It Around"
+      },
+      {
+        "t": 721,
+        "title": "Nobunny — Gone for Good"
+      },
+      {
+        "t": 835,
+        "title": "Hot Snakes — This Mystic Decade"
+      },
+      {
+        "t": 1023,
+        "title": "Thee Oh Sees — The Dream"
+      },
+      {
+        "t": 1256,
+        "title": "Sam Flax — Fire Doesn't Burn Itself"
+      },
+      {
+        "t": 1495,
+        "title": "The Soft Pack — Answer to Yourself"
+      },
+      {
+        "t": 1715,
+        "title": "Shark? — California Grrls"
+      },
+      {
+        "t": 1883,
+        "title": "Bleached — Next Stop"
+      },
+      {
+        "t": 2049,
+        "title": "The Orwells — Who Needs You"
+      },
+      {
+        "t": 2242,
+        "title": "FIDLAR — Cocaine"
+      },
+      {
+        "t": 2433,
+        "title": "Coliseum — Used Blood"
+      },
+      {
+        "t": 2594,
+        "title": "The Black Angels — Black Grease"
+      },
+      {
+        "t": 2822,
+        "title": "JEFF the Brotherhood — Sixpack"
+      },
+      {
+        "t": 2987,
+        "title": "Wavves — Nine Is God"
+      },
+      {
+        "t": 3202,
+        "title": "Bass Drum of Death — Crawling After You"
+      },
+      {
+        "t": 3426,
+        "title": "Moon Duo — Sleepwalker"
+      }
+    ]
+  },
+  "v/the-lab": {
+    "tracks": [
+      {
+        "t": 7,
+        "title": "Gangrene feat. Samuel T. Herring & Earl Sweatshirt — Play It Cool"
+      },
+      {
+        "t": 267,
+        "title": "Ab-Soul feat. Aloe Blacc — Trouble"
+      },
+      {
+        "t": 511,
+        "title": "Tunde Adebimpe feat. Sal P & Sinkane — Speedline Miracle Masterpiece"
+      },
+      {
+        "t": 786,
+        "title": "MC Eiht & Freddie Gibbs feat. Kokane — Welcome to Los Santos"
+      },
+      {
+        "t": 1043,
+        "title": "Phantogram — K.Y.S.A"
+      },
+      {
+        "t": 1385,
+        "title": "Vybz Kartel — Fast Life"
+      },
+      {
+        "t": 1620,
+        "title": "King Avriel feat. A$AP Ferg — 20's 50's 100's"
+      },
+      {
+        "t": 1950,
+        "title": "MNDR feat. Killer Mike — Lock & Load"
+      },
+      {
+        "t": 2203,
+        "title": "Popcaan feat. Freddie Gibbs — Born Bad"
+      },
+      {
+        "t": 2445,
+        "title": "E-40 feat. Dam-Funk & Ariel Pink — California"
+      },
+      {
+        "t": 2676,
+        "title": "Wavves — Leave"
+      },
+      {
+        "t": 2873,
+        "title": "Curren$y — Fetti"
+      },
+      {
+        "t": 3179,
+        "title": "Little Dragon — Wanderer"
+      }
+    ]
+  },
+  "v/ifruit-radio": {
+    "tracks": [
+      {
+        "t": 6,
+        "title": "Travis Scott — HIGHEST IN THE ROOM"
+      },
+      {
+        "t": 8,
+        "title": "Danny Brown — Dance in the Water"
+      },
+      {
+        "t": 163,
+        "title": "Pop Smoke — 100K on the Coupe"
+      },
+      {
+        "t": 201,
+        "title": "Headie One feat. Skepta — Back to Basics (Floating Points Remix)"
+      },
+      {
+        "t": 264,
+        "title": "slowthai — I Need"
+      },
+      {
+        "t": 396,
+        "title": "ScHoolboy Q — Numb Numb Juice"
+      },
+      {
+        "t": 409,
+        "title": "ESSIE GANG feat. SQ Diesel — Pattern Chanel"
+      },
+      {
+        "t": 518,
+        "title": "Shoreline Mafia — Wings"
+      },
+      {
+        "t": 540,
+        "title": "Koffee feat. Gunna — W"
+      },
+      {
+        "t": 660,
+        "title": "Megan Thee Stallion feat. DaBaby — Cash Shit"
+      },
+      {
+        "t": 777,
+        "title": "JME feat. Giggs — Knock Your Block Off"
+      },
+      {
+        "t": 862,
+        "title": "The Egyptian Lover — Everything She Wants"
+      },
+      {
+        "t": 985,
+        "title": "D-Block Europe — Kitchen Kings"
+      },
+      {
+        "t": 1108,
+        "title": "Denzel Curry & YBN Cordae — Alienz"
+      },
+      {
+        "t": 1182,
+        "title": "J Hus — Must Be"
+      },
+      {
+        "t": 1268,
+        "title": "Freddie Gibbs & Madlib — Crime Pays"
+      },
+      {
+        "t": 1392,
+        "title": "Burna Boy feat. Zlatan — Killin Dem"
+      },
+      {
+        "t": 1459,
+        "title": "Naira Marley — Opotoyi"
+      },
+      {
+        "t": 1702,
+        "title": "Baauer and Channel Tres feat. Danny Brown — Ready to Go"
+      },
+      {
+        "t": 1868,
+        "title": "DaBaby — BOP"
+      },
+      {
+        "t": 2036,
+        "title": "DaBaby feat. Kevin Gates — POP STAR"
+      },
+      {
+        "t": 2217,
+        "title": "Young Thug feat. Gunna and Travis Scott — Hot (Remix)"
+      },
+      {
+        "t": 2482,
+        "title": "D Double E & Watch the Ride feat. DJ Die, Dismantle and DJ Randall — Original Format"
+      },
+      {
+        "t": 2684,
+        "title": "Alkaline — With the Thing"
+      },
+      {
+        "t": 2921,
+        "title": "Skepta & AJ Tracey — Kiss and Tell"
+      },
+      {
+        "t": 3120,
+        "title": "City Girls — Act Up"
+      },
+      {
+        "t": 3296,
+        "title": "Kranium feat. AJ Tracey — Money in the Bank"
+      },
+      {
+        "t": 3443,
+        "title": "Skepta & Nafe Smalls — Greaze Mode"
+      }
+    ]
+  },
+  "v/still-slipping": {
+    "tracks": [
+      {
+        "t": 520,
+        "title": "Kemikal — A Wah!"
+      },
+      {
+        "t": 962,
+        "title": "PA Salieu — No Warnin'"
+      },
+      {
+        "t": 2089,
+        "title": "Pearly — Polar"
+      },
+      {
+        "t": 3077,
+        "title": "Spooky Bizzle — Joyride"
+      }
+    ]
+  },
+  "v/kult-fm": {
+    "tracks": [
+      {
+        "t": 1592,
+        "title": "New Order — Age of Consent"
+      },
+      {
+        "t": 2398,
+        "title": "Mac DeMarco — On the Level"
+      },
+      {
+        "t": 2733,
+        "title": "DAF — Liebe Auf Den Ersten Blick"
+      },
+      {
+        "t": 2844,
+        "title": "Grauzone — Eisbär"
+      }
+    ]
+  },
+  "vi/flash-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Chappell Roan — HOT TO GO!"
+      },
+      {
+        "t": 187,
+        "title": "Ariana Grande & Zedd — Break Free"
+      },
+      {
+        "t": 400,
+        "title": "Robyn & CA7RIEL & Paco Amoroso — Blow My Mind (CA7RIEL & Paco Amoroso Version)"
+      },
+      {
+        "t": 567,
+        "title": "Robyn — Show Me Love"
+      },
+      {
+        "t": 790,
+        "title": "Kevin Lyttle — Turn Me On"
+      },
+      {
+        "t": 985,
+        "title": "Santigold — Disparate Youth"
+      },
+      {
+        "t": 1268,
+        "title": "Foster the People — Pumped Up Kicks"
+      },
+      {
+        "t": 1483,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1656,
+        "title": "Mandy Moore — Candy"
+      },
+      {
+        "t": 1868,
+        "title": "Moloko — Forever More"
+      },
+      {
+        "t": 2094,
+        "title": "Ol' Dirty Bastard & Kelis — Got Your Money"
+      },
+      {
+        "t": 2319,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2445,
+        "title": "Gwen Stefani — What You Waiting For?"
+      },
+      {
+        "t": 2655,
+        "title": "Drake — Hold On, We're Going Home"
+      },
+      {
+        "t": 2859,
+        "title": "TSHA feat. Rose Gray — Girls"
+      },
+      {
+        "t": 3068,
+        "title": "KATSEYE — Gabriela"
+      },
+      {
+        "t": 3261,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3404,
+        "title": "Rina Sawayama — TRDWFE"
+      },
+      {
+        "t": 3568,
+        "title": "Mariah Carey — Someday"
+      },
+      {
+        "t": 3801,
+        "title": "News"
+      },
+      {
+        "t": 3879,
+        "title": "Camila Cabello — Sweet Like Candy"
+      },
+      {
+        "t": 4057,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4147,
+        "title": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crécy — Sexy Magic"
+      },
+      {
+        "t": 4347,
+        "title": "Coldplay — Adventure of a Lifetime"
+      },
+      {
+        "t": 4609,
+        "title": "Frank Ocean — Lost"
+      },
+      {
+        "t": 4823,
+        "title": "X-Press 2 feat. David Byrne — Lazy"
+      },
+      {
+        "t": 5066,
+        "title": "Dua Lipa — Go Easy"
+      },
+      {
+        "t": 5268,
+        "title": "Lana Del Rey — Crazy for You"
+      },
+      {
+        "t": 5484,
+        "title": "The Weeknd — Wanderlust"
+      },
+      {
+        "t": 5767,
+        "title": "Commercial break"
+      },
+      {
+        "t": 5905,
+        "title": "The Black Keys — No Rain, No Flowers"
+      },
+      {
+        "t": 6122,
+        "title": "Jennifer Paige — Crush"
+      },
+      {
+        "t": 6311,
+        "title": "Kylie Minogue — Spinning Around"
+      },
+      {
+        "t": 6493,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6604,
+        "title": "Dua Lipa — Houdini"
+      },
+      {
+        "t": 6790,
+        "title": "Usher, Pitbull — DJ Got Us Fallin' In Love"
+      },
+      {
+        "t": 7016,
+        "title": "Zara Larsson & PinkPantheress — Midnight Sun (Girls Trip)"
+      },
+      {
+        "t": 7185,
+        "title": "Commercial break"
+      },
+      {
+        "t": 7310,
+        "title": "Lorde — Green Light"
+      },
+      {
+        "t": 7562,
+        "title": "Aluna, Jayda G — Mine O' Mine"
+      },
+      {
+        "t": 7744,
+        "title": "Charli XCX — Good Ones"
+      },
+      {
+        "t": 7877,
+        "title": "Goldfrapp — Strict Machine"
+      },
+      {
+        "t": 8088,
+        "title": "Ciara and Justin Timberlake — Love Sex Magic"
+      },
+      {
+        "t": 8312,
+        "title": "George Michael — Fastlove, Pt. 1"
+      },
+      {
+        "t": 8573,
+        "title": "Commercial break"
+      },
+      {
+        "t": 8700,
+        "title": "Texas — Inner Smile"
+      },
+      {
+        "t": 8921,
+        "title": "Zara Larsson — Fast Emotion"
+      },
+      {
+        "t": 9093,
+        "title": "Phoenix — 1901"
+      },
+      {
+        "t": 9288,
+        "title": "Tove Lo & SG Lewis — Heat"
+      },
+      {
+        "t": 9482,
+        "title": "News"
+      },
+      {
+        "t": 9562,
+        "title": "La Roux — Bulletproof"
+      },
+      {
+        "t": 9763,
+        "title": "The Ting Tings — That's Not My Name"
+      },
+      {
+        "t": 10071,
+        "title": "Justice — DVNO"
+      },
+      {
+        "t": 10304,
+        "title": "Xpansions — Move Your Body"
+      },
+      {
+        "t": 10519,
+        "title": "Commercial break"
+      },
+      {
+        "t": 10643,
+        "title": "CamelPhat & Elderbrook — Cola"
+      },
+      {
+        "t": 10873,
+        "title": "Billie Eilish — LUNCH"
+      },
+      {
+        "t": 11047,
+        "title": "Sia — Cheap Thrills"
+      },
+      {
+        "t": 11230,
+        "title": "Addison Rae — Fame Is a Gun"
+      },
+      {
+        "t": 11415,
+        "title": "Olivia Rodrigo — good 4 u"
+      },
+      {
+        "t": 11585,
+        "title": "Commercial break"
+      },
+      {
+        "t": 11712,
+        "title": "Justice ft. Tame Impala, Sza, King Gizzard & The Lizard Wizard — Flower In A Hurricane"
+      },
+      {
+        "t": 11893,
+        "title": "Natasha Bedingfield — Unwritten"
+      },
+      {
+        "t": 12143,
+        "title": "Tate McRae — Sports car"
+      },
+      {
+        "t": 12306,
+        "title": "Booty Luv — Shine"
+      },
+      {
+        "t": 12506,
+        "title": "Sam Fender — People Watching"
+      },
+      {
+        "t": 12808,
+        "title": "Justin Bieber feat. BloodPop — Friends"
+      },
+      {
+        "t": 13008,
+        "title": "Carly Rae Jepsen — Run Away With Me"
+      },
+      {
+        "t": 13256,
+        "title": "Commercial break"
+      },
+      {
+        "t": 13358,
+        "title": "Jennie — Power Trip"
+      },
+      {
+        "t": 13555,
+        "title": "Tove Lo — Blood in Your Eyes"
+      },
+      {
+        "t": 13698,
+        "title": "News"
+      },
+      {
+        "t": 13845,
+        "title": "Justice ft. The Weeknd — My Only Vice"
+      },
+      {
+        "t": 14127,
+        "title": "Commercial break"
+      },
+      {
+        "t": 14296,
+        "title": "Disclosure — Jaded"
+      },
+      {
+        "t": 14551,
+        "title": "Morgan Wallen — Last Thing You Need"
+      },
+      {
+        "t": 14748,
+        "title": "U2 — Lemon"
+      },
+      {
+        "t": 15012,
+        "title": "Ella Langley — Be Her"
+      },
+      {
+        "t": 15214,
+        "title": "Commercial break"
+      },
+      {
+        "t": 15323,
+        "title": "Daft Punk — Around the World"
+      },
+      {
+        "t": 15553,
+        "title": "Jessie Murph & Jelly Roll — Wild Ones"
+      },
+      {
+        "t": 15696,
+        "title": "Echosmith — Cool Kids"
+      },
+      {
+        "t": 15918,
+        "title": "Gwen Stefani feat. Eve — Rich Girl"
+      },
+      {
+        "t": 16126,
+        "title": "Major Lazer, DJ Snake & MØ — Lean On"
+      },
+      {
+        "t": 16294,
+        "title": "Commercial break"
+      },
+      {
+        "t": 16427,
+        "title": "MGMT — Electric Feel"
+      },
+      {
+        "t": 16648,
+        "title": "Doechii & SZA — Persuasive"
+      },
+      {
+        "t": 16821,
+        "title": "Kelly Rowland feat. Lil Wayne — Motivation"
+      },
+      {
+        "t": 17048,
+        "title": "Commercial break"
+      },
+      {
+        "t": 17170,
+        "title": "Chloe Moriondo — Oyster"
+      },
+      {
+        "t": 17352,
+        "title": "Kenya Grace — Mr Cool"
+      },
+      {
+        "t": 17570,
+        "title": "Garbage — Only Happy When It Rains"
+      },
+      {
+        "t": 17789,
+        "title": "Commercial break"
+      },
+      {
+        "t": 17926,
+        "title": "Gorillaz — DARE"
+      },
+      {
+        "t": 18171,
+        "title": "Jisoo — Earthquake"
+      },
+      {
+        "t": 18359,
+        "title": "News"
+      },
+      {
+        "t": 18435,
+        "title": "Brittany Howard — Prove It To You"
+      },
+      {
+        "t": 18625,
+        "title": "Justice ft. Djo — The Night's Coming"
+      },
+      {
+        "t": 18882,
+        "title": "Commercial break"
+      },
+      {
+        "t": 19001,
+        "title": "Kele — Tenderoni"
+      },
+      {
+        "t": 19286,
+        "title": "Madonna feat. Nicki Minaj & M.I.A. — Give Me All Your Luvin'"
+      },
+      {
+        "t": 19487,
+        "title": "Prospa feat. Halsey — So Hot"
+      }
+    ]
+  },
+  "vi/cocoteo-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Axel Rulay feat. Farruko and El Alfa — Si Es Trucho Es Trucho (Remix)"
+      },
+      {
+        "t": 222,
+        "title": "Young Miko — Ni le cabe"
+      },
+      {
+        "t": 402,
+        "title": "FEID — Chorrito Pa Las Animas"
+      },
+      {
+        "t": 557,
+        "title": "Judeline — Besito"
+      },
+      {
+        "t": 740,
+        "title": "Kali Uchis & Helado Negro — Largate"
+      },
+      {
+        "t": 938,
+        "title": "Farruko — Pepas"
+      },
+      {
+        "t": 1222,
+        "title": "Jhayco — X"
+      },
+      {
+        "t": 1439,
+        "title": "Calle 13 — Suave Mix (Blass Remix)"
+      },
+      {
+        "t": 1645,
+        "title": "Bad Bunny — EoO"
+      },
+      {
+        "t": 1849,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1937,
+        "title": "El Alfa, CJ, Chael Produciendo, El Cherry Scom — La Mama de la Mama"
+      },
+      {
+        "t": 2149,
+        "title": "Anuel AA feat. Haze — Amanece"
+      },
+      {
+        "t": 2345,
+        "title": "Arca — Sandunguea"
+      },
+      {
+        "t": 2507,
+        "title": "Tainy & Bad Bunny — Mojabi Ghost"
+      },
+      {
+        "t": 2733,
+        "title": "Tokischa, Bulin 47 — CELOS"
+      },
+      {
+        "t": 2884,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2947,
+        "title": "Chimbala & Omega — Se Me Nota (Agárrame)"
+      },
+      {
+        "t": 3131,
+        "title": "Elvis Crespo — Nuestra Cancion"
+      },
+      {
+        "t": 3350,
+        "title": "Romeo Santos feat. El Chaval de la Bachata — Canalla"
+      },
+      {
+        "t": 3577,
+        "title": "Bb Trickz — Malvada"
+      },
+      {
+        "t": 3708,
+        "title": "Rosalía — Candy"
+      },
+      {
+        "t": 3892,
+        "title": "RaiNao & El Laberinto del Coco — Mariposas en el estomago"
+      },
+      {
+        "t": 4109,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4191,
+        "title": "Karol G, Mariah Angeliq — El Makinon"
+      },
+      {
+        "t": 4389,
+        "title": "Myke Towers — Girl"
+      },
+      {
+        "t": 4579,
+        "title": "Latin Mafia & Omar Apollo — Hecho para ti"
+      },
+      {
+        "t": 4723,
+        "title": "News"
+      },
+      {
+        "t": 4795,
+        "title": "MJ Nebrada — La Pari"
+      },
+      {
+        "t": 4969,
+        "title": "Rauw Alejandro — Macacoa 2000"
+      },
+      {
+        "t": 5140,
+        "title": "Commercial break"
+      },
+      {
+        "t": 5262,
+        "title": "Bad Bunny — Otra Noche en Miami"
+      },
+      {
+        "t": 5482,
+        "title": "CA7RIEL & Paco Amoroso — Dumbai"
+      },
+      {
+        "t": 5640,
+        "title": "Fuerza Regida — Suzuki"
+      },
+      {
+        "t": 5740,
+        "title": "Slow Jamz — Sin Dormir"
+      },
+      {
+        "t": 5936,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6035,
+        "title": "Don Omar — Intocable"
+      }
+    ]
+  },
+  "vi/dirty-south-classics": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "David Banner feat. Lil' Flip — Like a Pimp"
+      },
+      {
+        "t": 257,
+        "title": "Yung Joc — It's Goin' Down"
+      },
+      {
+        "t": 492,
+        "title": "Birdman feat. Lil Wayne — Pop Bottles"
+      },
+      {
+        "t": 692,
+        "title": "Commercial break"
+      },
+      {
+        "t": 784,
+        "title": "2Pac feat. Trick Daddy — Still Ballin' (Nitty Remix)"
+      },
+      {
+        "t": 948,
+        "title": "Rick Ross — Push It"
+      },
+      {
+        "t": 1163,
+        "title": "Outkast — Player's Ball"
+      },
+      {
+        "t": 1426,
+        "title": "B.G. feat. Hot Boys & Big Tymers — Bling Bling"
+      },
+      {
+        "t": 1733,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1792,
+        "title": "T.I. — Rubber Band Man"
+      },
+      {
+        "t": 2063,
+        "title": "Gangsta Boo feat. DJ Paul & Juicy J — Where Dem Dollas At?"
+      },
+      {
+        "t": 2323,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2408,
+        "title": "Gang Starr — Step In The Arena"
+      },
+      {
+        "t": 2613,
+        "title": "DJ Khaled feat. Trick Daddy, Rick Ross, and Pitbull — Born-N-Raised"
+      },
+      {
+        "t": 2872,
+        "title": "Young Buck — Shorty Wanna Ride"
+      },
+      {
+        "t": 3130,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3214,
+        "title": "Geto Boys — Damn It Feels Good To Be A Gangsta"
+      },
+      {
+        "t": 3411,
+        "title": "Three 6 Mafia — Side 2 Side"
+      },
+      {
+        "t": 3634,
+        "title": "Trick Daddy — I'm a Thug"
+      },
+      {
+        "t": 3877,
+        "title": "News"
+      },
+      {
+        "t": 3946,
+        "title": "Choppa Style feat. Master P — Choppa Style"
+      },
+      {
+        "t": 4237,
+        "title": "Gucci Mane — Freaky Girl"
+      },
+      {
+        "t": 4454,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4550,
+        "title": "Gorilla Zoe, Gucci Mane & OJ da Juiceman — HelluvaLife"
+      },
+      {
+        "t": 4763,
+        "title": "Jeezy, JAY-Z — Seen it All"
+      },
+      {
+        "t": 4957,
+        "title": "Big Tymers, Juvenile, Lil Wayne — #1 Stunna"
+      },
+      {
+        "t": 5239,
+        "title": "Commercial break"
+      },
+      {
+        "t": 5317,
+        "title": "Lil Wayne — A Milli"
+      },
+      {
+        "t": 5541,
+        "title": "Chingy feat. Ludacris & Snoop Dogg — Holidae Inn"
+      },
+      {
+        "t": 5852,
+        "title": "Kodak Black — Skrilla"
+      },
+      {
+        "t": 6054,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6146,
+        "title": "JT Money ft Solé — Who Dat"
+      },
+      {
+        "t": 6377,
+        "title": "Petey Pablo — Freek-a-Leek"
+      },
+      {
+        "t": 6563,
+        "title": "Crime Mob feat. Lil Scrappy — Knuck If You Buck"
+      },
+      {
+        "t": 6774,
+        "title": "Three 6 Mafia — Hard Out Here for a Pimp"
+      },
+      {
+        "t": 6933,
+        "title": "Commercial break"
+      },
+      {
+        "t": 7000,
+        "title": "Shawty Lo — Dey Know"
+      },
+      {
+        "t": 7227,
+        "title": "Mike Jones — Back Then"
+      },
+      {
+        "t": 7475,
+        "title": "Brisco — Bitch I'm Me"
+      },
+      {
+        "t": 7621,
+        "title": "Rick Ross — Hustlin'"
+      },
+      {
+        "t": 7871,
+        "title": "Lil Jon feat. Lil Scrappy — What U Gon' Do"
+      },
+      {
+        "t": 8191,
+        "title": "2 Chainz, Drake — No Lie"
+      },
+      {
+        "t": 8432,
+        "title": "Trina — Da Baddest Bitch"
+      },
+      {
+        "t": 8626,
+        "title": "Gucci Mane — Lemonade"
+      },
+      {
+        "t": 8872,
+        "title": "Commercial break"
+      },
+      {
+        "t": 8964,
+        "title": "Dem Franchize Boyz — White Tee"
+      },
+      {
+        "t": 9218,
+        "title": "News"
+      },
+      {
+        "t": 9295,
+        "title": "JAY-Z, UGK — Big Pimpin'"
+      },
+      {
+        "t": 9565,
+        "title": "Ying Yang Twins, Trick Daddy — What's Happenin!"
+      },
+      {
+        "t": 9828,
+        "title": "Juvenile feat. Soulja Slim — Slow Motion"
+      }
+    ]
+  },
+  "vi/back-country-radio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Hank Williams Jr. — A Country Boy Can Survive"
+      },
+      {
+        "t": 255,
+        "title": "Johnny Paycheck — Someone to Give My Love To"
+      },
+      {
+        "t": 422,
+        "title": "The Kentucky Headhunters — Walk Softly On This Heart Of Mine"
+      },
+      {
+        "t": 637,
+        "title": "Commercial break"
+      },
+      {
+        "t": 709,
+        "title": "The Judds — Love Is Alive"
+      },
+      {
+        "t": 945,
+        "title": "Rosanne Cash — Tennessee Flat Top Box"
+      },
+      {
+        "t": 1125,
+        "title": "Waylon Jennings — Gold Dust Woman"
+      },
+      {
+        "t": 1356,
+        "title": "Hank Williams Jr. feat. Waylon Jennings — The Conversation"
+      },
+      {
+        "t": 1591,
+        "title": "Mel McDaniel — Louisiana Saturday Night"
+      },
+      {
+        "t": 1722,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1837,
+        "title": "Tammy Wynette — Talkin To Myself Again"
+      },
+      {
+        "t": 2037,
+        "title": "Merle Haggard — Stop The World And Let Me Off"
+      },
+      {
+        "t": 2240,
+        "title": "Joe Diffie — Pickup Man"
+      },
+      {
+        "t": 2448,
+        "title": "Hank Williams Jr. — I've Been Down"
+      },
+      {
+        "t": 2665,
+        "title": ""
+      },
+      {
+        "t": 2686,
+        "title": "The Bellamy Brothers — Let Your Love Flow"
+      },
+      {
+        "t": 2874,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2974,
+        "title": "Tony Joe White — Polk Salad Annie"
+      },
+      {
+        "t": 3203,
+        "title": "Glen Campbell — Rhinestone Cowboy"
+      },
+      {
+        "t": 3387,
+        "title": "Jessi Colter — Is There Any Way (You'd Stay Forever)"
+      },
+      {
+        "t": 3545,
+        "title": "Jerry Reed — When You're Hot, You're Hot"
+      },
+      {
+        "t": 3678,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3766,
+        "title": "George Jones & Johnny Paycheck — You Can Have Her"
+      },
+      {
+        "t": 3956,
+        "title": "Waylon Jennings — Waymore's Blues"
+      },
+      {
+        "t": 4113,
+        "title": "George Strait — The Fireman"
+      },
+      {
+        "t": 4263,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4344,
+        "title": "David Allan Coe — Need a Little Time Off for Bad Behavior"
+      },
+      {
+        "t": 4515,
+        "title": "Waylon Jennings, Willie Nelson — Just to Satisfy You"
+      },
+      {
+        "t": 4675,
+        "title": "Loretta Lynn — Don't Come Home A-Drinkin' (With Lovin' on Your Mind)"
+      },
+      {
+        "t": 4800,
+        "title": ""
+      },
+      {
+        "t": 4824,
+        "title": "Waylon Jennings — Thanks To The Cathouse (I'm In The Doghouse With You)"
+      }
+    ]
+  },
+  "vi/afrobank-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Alaska — Accuse"
+      },
+      {
+        "t": 274,
+        "title": "Eparapo, Dele Sosimi, Bayaka (IT) — From London to Lagos (Bayaka Remix)"
+      },
+      {
+        "t": 539,
+        "title": "NO11 & Ayjay Bobo feat. Monochrome — How Far"
+      },
+      {
+        "t": 745,
+        "title": "Zaylevelten — Guap Up"
+      },
+      {
+        "t": 859,
+        "title": "William Onyeabor — Fantastic Man"
+      },
+      {
+        "t": 1138,
+        "title": "Souley Kante — Bi Magni"
+      },
+      {
+        "t": 1454,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1535,
+        "title": "Yoruba Singers — Black Pepper"
+      },
+      {
+        "t": 1712,
+        "title": "Ayra Starr — Sex Bills Bass Thrills"
+      },
+      {
+        "t": 1869,
+        "title": "DopeNation — Kakalika"
+      },
+      {
+        "t": 2047,
+        "title": "Asake — Joha"
+      },
+      {
+        "t": 2196,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2300,
+        "title": "Ntombi Ndaba — Tomorrow"
+      },
+      {
+        "t": 2607,
+        "title": "Phyno & Burna Boy — Do I (Remix)"
+      },
+      {
+        "t": 2748,
+        "title": "De Mogul Sa feat. Ms Mo & Makhensa — Oe Batla Kae"
+      },
+      {
+        "t": 3070,
+        "title": "Orlando Julius — Disco Hi-Life"
+      },
+      {
+        "t": 3386,
+        "title": "Dj Moruti — Milandu Bhe"
+      },
+      {
+        "t": 3665,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3723,
+        "title": "Fireboy DML — YAWA"
+      },
+      {
+        "t": 3954,
+        "title": "Kiki Gyan — Keep On Dancing"
+      },
+      {
+        "t": 4265,
+        "title": "News"
+      },
+      {
+        "t": 4374,
+        "title": "Alafia — Assanssan"
+      },
+      {
+        "t": 4703,
+        "title": "Oumou Sangaré — Sarama"
+      },
+      {
+        "t": 4928,
+        "title": "Burna Boy feat. Seyi Vibez — Giza"
+      },
+      {
+        "t": 5105,
+        "title": "Omah Lay — Holy Ghost"
+      },
+      {
+        "t": 5289,
+        "title": "Commercial break"
+      },
+      {
+        "t": 5363,
+        "title": "Pat Thomas feat. Ebo Taylor — Gye Wani"
+      },
+      {
+        "t": 5680,
+        "title": "DJ Lag & Robot Boii feat. Kamo Mphela — Shay'sana"
+      },
+      {
+        "t": 5932,
+        "title": "Burna Boy — Bigger"
+      },
+      {
+        "t": 6098,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6163,
+        "title": "Manu Dibango — Goro City"
+      },
+      {
+        "t": 6514,
+        "title": "Tony Allen & The Afro Messengers — No Discrimination"
+      },
+      {
+        "t": 6823,
+        "title": "Ofege — Burning Jungle"
+      },
+      {
+        "t": 7019,
+        "title": "Hugh Masekela — Run No More (A Vuo Mo)"
+      },
+      {
+        "t": 7320,
+        "title": "Commercial break"
+      },
+      {
+        "t": 7421,
+        "title": "Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato — Government"
+      },
+      {
+        "t": 7679,
+        "title": "Uncle Waffles — Wadibusa"
+      },
+      {
+        "t": 7936,
+        "title": "News"
+      },
+      {
+        "t": 8058,
+        "title": "Ciza, Thukuthela & Jazzwrld — Isaka (6am)"
+      }
+    ]
+  },
+  "vi/the-chamber-106-6": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Metallica — Seek & Destroy"
+      },
+      {
+        "t": 423,
+        "title": "Voivod — Panorama"
+      },
+      {
+        "t": 624,
+        "title": "Metallica — Master of Puppets"
+      },
+      {
+        "t": 1143,
+        "title": "Dio — We Rock"
+      },
+      {
+        "t": 1413,
+        "title": "Overkill — Rotten to the Core"
+      },
+      {
+        "t": 1722,
+        "title": "Exodus — Bonded by Blood"
+      },
+      {
+        "t": 2018,
+        "title": "Venom — Countess Bathory"
+      },
+      {
+        "t": 2324,
+        "title": "Tool — Sober"
+      },
+      {
+        "t": 2639,
+        "title": "Pantera — I'm Broken"
+      },
+      {
+        "t": 2895,
+        "title": "Slayer — Payback"
+      },
+      {
+        "t": 3087,
+        "title": "Flotsam & Jetsam — Hammerhead"
+      },
+      {
+        "t": 3451,
+        "title": "Megadeth — Symphony of Destruction"
+      },
+      {
+        "t": 3697,
+        "title": "Power Trip — Mutual Death Warrant"
+      },
+      {
+        "t": 4033,
+        "title": "Slayer — Raining Blood"
+      },
+      {
+        "t": 4222,
+        "title": "System of a Down — Sugar"
+      },
+      {
+        "t": 4385,
+        "title": "Anthrax — I Am The Law"
+      },
+      {
+        "t": 4829,
+        "title": "Testament — Over the Wall"
+      },
+      {
+        "t": 5090,
+        "title": "Black Sabbath — I"
+      },
+      {
+        "t": 5396,
+        "title": "Sepultura — Territory"
+      },
+      {
+        "t": 5811,
+        "title": "Mastodon — Blood and Thunder"
+      },
+      {
+        "t": 6050,
+        "title": "Judas Priest — Freewheel Burning"
+      },
+      {
+        "t": 6390,
+        "title": "Iron Maiden — The Trooper"
+      }
+    ]
+  },
+  "vi/vice-city-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Howard Jones — Things Can Only Get Better"
+      },
+      {
+        "t": 216,
+        "title": "Tears For Fears — Head Over Heels"
+      },
+      {
+        "t": 468,
+        "title": "Billy Idol — Flesh For Fantasy"
+      },
+      {
+        "t": 830,
+        "title": "Culture Club — Miss Me Blind"
+      },
+      {
+        "t": 1128,
+        "title": "New Order — Thieves Like Us"
+      },
+      {
+        "t": 1371,
+        "title": "Bryan Ferry — Kiss and Tell"
+      },
+      {
+        "t": 1648,
+        "title": "Robert Palmer — I Didn't Mean To Turn You On"
+      },
+      {
+        "t": 1957,
+        "title": "Laid Back — Bakerman"
+      },
+      {
+        "t": 2297,
+        "title": "Miami Sound Machine — Dr. Beat"
+      },
+      {
+        "t": 2605,
+        "title": "Belouis Some — Imagination"
+      },
+      {
+        "t": 2925,
+        "title": "Matthew Wilder — Break My Stride"
+      },
+      {
+        "t": 3110,
+        "title": "Information Society — What's on Your Mind"
+      },
+      {
+        "t": 3397,
+        "title": "Donna Summer — State of Independence"
+      },
+      {
+        "t": 3746,
+        "title": "Steve Winwood — Valerie"
+      },
+      {
+        "t": 4105,
+        "title": "Laid Back — White Horse"
+      },
+      {
+        "t": 4358,
+        "title": "Wang Chung — Everybody Have Fun Tonight"
+      },
+      {
+        "t": 4635,
+        "title": "Wax — Bridge To Your Heart"
+      },
+      {
+        "t": 4957,
+        "title": "Erasure — Sometimes"
+      },
+      {
+        "t": 5171,
+        "title": "Blancmange — Don't Tell Me"
+      },
+      {
+        "t": 5374,
+        "title": "The Pointer Sisters — Hot Together"
+      },
+      {
+        "t": 5698,
+        "title": "Stanley Clarke & George Duke — Winners"
+      },
+      {
+        "t": 5951,
+        "title": "Rod Stewart — Infatuation"
+      },
+      {
+        "t": 6253,
+        "title": "Joe Jackson — Steppin' Out"
+      },
+      {
+        "t": 6520,
+        "title": "Genesis — Land of Confusion"
+      },
+      {
+        "t": 6904,
+        "title": "The Pointer Sisters — Neutron Dance"
+      },
+      {
+        "t": 7165,
+        "title": "Simple Minds — Alive and Kicking"
+      },
+      {
+        "t": 7577,
+        "title": "The Police — Walking On The Moon"
+      },
+      {
+        "t": 7955,
+        "title": "Stevie Nicks — Wild Heart"
+      },
+      {
+        "t": 8324,
+        "title": "Sting — If You Love Somebody Set Them Free"
+      },
+      {
+        "t": 8581,
+        "title": "The The — This Is The Day"
+      },
+      {
+        "t": 8932,
+        "title": "Missing Persons — Words"
+      },
+      {
+        "t": 9215,
+        "title": "Talk Talk — Talk Talk"
+      },
+      {
+        "t": 9421,
+        "title": "Curiosity Killed the Cat — Name and Number"
+      },
+      {
+        "t": 9721,
+        "title": "Jermaine Stewart — We Don't Have To Take Our Clothes Off"
+      },
+      {
+        "t": 9990,
+        "title": "The Sisters of Mercy — Lucretia My Reflection"
+      },
+      {
+        "t": 10376,
+        "title": "The Cure — Just Like Heaven"
+      },
+      {
+        "t": 10611,
+        "title": "Propaganda — Duel (Bittersweet)"
+      },
+      {
+        "t": 11126,
+        "title": "The Flirts — Passion"
+      },
+      {
+        "t": 11445,
+        "title": "Kenny Loggins — I'm Alright"
+      },
+      {
+        "t": 11749,
+        "title": "Johnny Hates Jazz — Shattered Dreams"
+      },
+      {
+        "t": 12067,
+        "title": "Jellybean feat. Elisa Fiorillo — Who Found Who"
+      },
+      {
+        "t": 12377,
+        "title": "Feargal Sharkey — A Good Heart"
+      },
+      {
+        "t": 12666,
+        "title": "Prefab Sprout — Cars and Girls"
+      },
+      {
+        "t": 13037,
+        "title": "Lionel Richie — All Night Long"
+      },
+      {
+        "t": 13453,
+        "title": "Billy Ocean — Loverboy"
+      },
+      {
+        "t": 13770,
+        "title": "Lionel Richie — Dancing On The Ceiling"
+      },
+      {
+        "t": 14144,
+        "title": "Simply Red — Money's Too Tight (To Mention)"
+      },
+      {
+        "t": 14420,
+        "title": "Tina Turner — We Don't Need Another Hero (Thunderdome)"
+      },
+      {
+        "t": 14670,
+        "title": "Depeche Mode — People Are People"
+      },
+      {
+        "t": 14975,
+        "title": "Living In A Box — Blow The House Down"
+      },
+      {
+        "t": 15253,
+        "title": "Tina Turner — Steamy Windows"
+      },
+      {
+        "t": 15558,
+        "title": "Alexander O'Neal — Fake"
+      },
+      {
+        "t": 15875,
+        "title": "Echo & The Bunnymen — Lips Like Sugar"
+      },
+      {
+        "t": 16173,
+        "title": "Fine Young Cannibals — Good Thing"
+      },
+      {
+        "t": 16370,
+        "title": "The Cars — You Might Think"
+      },
+      {
+        "t": 16653,
+        "title": "Big Audio Dynamite — E=Mc2"
+      },
+      {
+        "t": 17016,
+        "title": "Change — Searching"
+      },
+      {
+        "t": 17576,
+        "title": "Simple Minds — Love Song"
+      },
+      {
+        "t": 17889,
+        "title": "The Thompson Twins — Love On Your Side"
+      },
+      {
+        "t": 18084,
+        "title": "Orchestral Manoeuvres In The Dark — If You Leave"
+      },
+      {
+        "t": 18458,
+        "title": "Red 7 — Heartbeat"
+      },
+      {
+        "t": 18724,
+        "title": "The Motels — Suddenly Last Summer"
+      },
+      {
+        "t": 18936,
+        "title": "Naked Eyes — When The Lights Go Out"
+      },
+      {
+        "t": 19243,
+        "title": "ABC — Vanity Kills"
+      },
+      {
+        "t": 19476,
+        "title": "A Flock of Seagulls — Wishing (If I Had a Photograph Of You)"
+      },
+      {
+        "t": 19893,
+        "title": "Daryl Hall & John Oates — Crime Pays"
+      },
+      {
+        "t": 20272,
+        "title": "Kano — Another Life"
+      },
+      {
+        "t": 20716,
+        "title": "Donna Summer — She Works Hard For The Money"
+      },
+      {
+        "t": 21031,
+        "title": "Elton John — Kiss The Bride"
+      },
+      {
+        "t": 21373,
+        "title": "Dire Straits — Money For Nothing"
+      },
+      {
+        "t": 21622,
+        "title": "China Crisis — Working With Fire and Steel"
+      },
+      {
+        "t": 21844,
+        "title": "Fox the Fox — Precious Little Diamond"
+      }
+    ]
+  },
+  "vi/v-rock": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Yes — Rhythm of Love"
+      },
+      {
+        "t": 275,
+        "title": "The Steve Miller Band — Take The Money And Run"
+      },
+      {
+        "t": 442,
+        "title": "Foreigner — Urgent"
+      },
+      {
+        "t": 715,
+        "title": "Poison — Nothin' but a Good Time"
+      },
+      {
+        "t": 1001,
+        "title": "The Romantics — Talking In Your Sleep"
+      },
+      {
+        "t": 1232,
+        "title": "John Parr — Naughty Naughty"
+      },
+      {
+        "t": 1451,
+        "title": "Kenny Loggins — Heart to Heart"
+      },
+      {
+        "t": 1848,
+        "title": "Red Rider — Lunatic Fringe"
+      },
+      {
+        "t": 2134,
+        "title": "The Police — Driven To Tears"
+      },
+      {
+        "t": 2399,
+        "title": "Stephen Stills — Love the One You're With"
+      },
+      {
+        "t": 2588,
+        "title": "Toto — Georgy Porgy"
+      },
+      {
+        "t": 2901,
+        "title": "Gerry Rafferty — Get It Right Next Time"
+      },
+      {
+        "t": 3166,
+        "title": "Jay Ferguson — Thunder Island"
+      },
+      {
+        "t": 3394,
+        "title": "The Kinks — Living On A Thin Line"
+      },
+      {
+        "t": 3742,
+        "title": "Jane's Addiction — Had a Dad"
+      },
+      {
+        "t": 3980,
+        "title": "ZZ Top — Got Me Under Pressure"
+      },
+      {
+        "t": 4214,
+        "title": "Huey Lewis & The News — I Want a New Drug"
+      },
+      {
+        "t": 4564,
+        "title": "Warren Zevon — Lawyers, Guns And Money"
+      },
+      {
+        "t": 4763,
+        "title": "The Doobie Brothers — Takin' It To The Streets"
+      },
+      {
+        "t": 5035,
+        "title": "REO Speedwagon — Take It on the Run"
+      },
+      {
+        "t": 5361,
+        "title": "Pete Townshend — Let My Love Open the Door"
+      },
+      {
+        "t": 5518,
+        "title": "Warrant — Cherry Pie"
+      },
+      {
+        "t": 5823,
+        "title": "Bob Seger — Shakedown"
+      },
+      {
+        "t": 6150,
+        "title": "Whitesnake — Give Me All Your Love"
+      },
+      {
+        "t": 6368,
+        "title": "Def Leppard — Pour Some Sugar On Me"
+      },
+      {
+        "t": 6701,
+        "title": "Tom Petty — The Wild One, Forever"
+      },
+      {
+        "t": 6940,
+        "title": "Tom Petty — You Wreck Me"
+      },
+      {
+        "t": 7155,
+        "title": "Mötley Crüe — Dr. Feelgood"
+      },
+      {
+        "t": 7510,
+        "title": "U2 — The Unforgettable Fire"
+      },
+      {
+        "t": 7765,
+        "title": "Steve Winwood — Freedom Overspill"
+      },
+      {
+        "t": 8161,
+        "title": "Christopher Cross — Ride Like The Wind"
+      },
+      {
+        "t": 8426,
+        "title": "David Lee Roth — Just Like Paradise"
+      },
+      {
+        "t": 8751,
+        "title": "Eric Clapton — Cocaine"
+      },
+      {
+        "t": 9030,
+        "title": "Dire Straits — Money For Nothing"
+      },
+      {
+        "t": 9242,
+        "title": "Kiss — Sure Know Something"
+      },
+      {
+        "t": 9470,
+        "title": "Tom Petty — Love Is A Long Road"
+      },
+      {
+        "t": 9770,
+        "title": "Tom Petty — Between Two Worlds"
+      },
+      {
+        "t": 10142,
+        "title": "Tom Petty — Dogs On The Run"
+      },
+      {
+        "t": 10346,
+        "title": "Lindsey Buckingham — Go Insane"
+      },
+      {
+        "t": 10522,
+        "title": "Tom Petty — The Damage You've Done"
+      },
+      {
+        "t": 10814,
+        "title": "Bon Jovi — Runaway"
+      },
+      {
+        "t": 11103,
+        "title": "The Clash — Rock the Casbah"
+      },
+      {
+        "t": 11447,
+        "title": "The Rolling Stones — Emotional Rescue"
+      },
+      {
+        "t": 11762,
+        "title": "April Wine — Roller"
+      },
+      {
+        "t": 12105,
+        "title": "Billy Squier — Everybody Wants You"
+      },
+      {
+        "t": 12313,
+        "title": "Stevie Nicks — Rooms on Fire"
+      },
+      {
+        "t": 12585,
+        "title": "Styx — Too Much Time On My Hands"
+      },
+      {
+        "t": 12922,
+        "title": "The Who — Bargain"
+      },
+      {
+        "t": 13244,
+        "title": "John Mellencamp — Jack and Diane"
+      },
+      {
+        "t": 13549,
+        "title": "Fleetwood Mac — Big Love"
+      },
+      {
+        "t": 13862,
+        "title": "Aerosmith — Livin' On The Edge"
+      },
+      {
+        "t": 14173,
+        "title": "Todd Rundgren — I Saw The Light"
+      },
+      {
+        "t": 14438,
+        "title": "Tom Petty — Wildflowers"
+      },
+      {
+        "t": 14623,
+        "title": "Gerry Rafferty — Right Down the Line"
+      },
+      {
+        "t": 14883,
+        "title": "Eddie Money — Take Me Home Tonight"
+      },
+      {
+        "t": 15195,
+        "title": "Jefferson Starship — Find Your Way Back"
+      },
+      {
+        "t": 15431,
+        "title": "Van Halen — Panama"
+      },
+      {
+        "t": 15652,
+        "title": "Loverboy — Lovin' Every Minute of It"
+      },
+      {
+        "t": 15960,
+        "title": "Michael McDonald — I Gotta Try"
+      },
+      {
+        "t": 16232,
+        "title": "Stephen Stills — Stranger"
+      },
+      {
+        "t": 16402,
+        "title": "Tina Turner — Better Be Good to Me"
+      },
+      {
+        "t": 16703,
+        "title": "Eric Clapton — Bad Love"
+      },
+      {
+        "t": 16974,
+        "title": ""
+      },
+      {
+        "t": 17195,
+        "title": "Blue Öyster Cult — Shooting Shark"
+      },
+      {
+        "t": 17718,
+        "title": "Def Leppard — Comin' Under Fire"
+      },
+      {
+        "t": 18108,
+        "title": "Harry Nilsson — Jump Into the Fire"
+      },
+      {
+        "t": 18478,
+        "title": "Bad Company — Rock 'n' Roll Fantasy"
+      },
+      {
+        "t": 18801,
+        "title": "Queen — Hammer To Fall"
+      },
+      {
+        "t": 19053,
+        "title": "Gino Vannelli — Black Cars"
+      }
+    ]
+  },
+  "vi/emotion-98-3": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Chris Rea — Fool (If You Think It's Over)"
+      },
+      {
+        "t": 280,
+        "title": "George Michael — Father Figure"
+      },
+      {
+        "t": 610,
+        "title": "Scritti Politti — Overnite"
+      },
+      {
+        "t": 872,
+        "title": "Eric Carmen — All By Myself"
+      },
+      {
+        "t": 1131,
+        "title": "Chris Isaak — Lie to Me"
+      },
+      {
+        "t": 1382,
+        "title": "Will to Power — Baby I Love Your Way / Freebird"
+      },
+      {
+        "t": 1632,
+        "title": "Dr. Hook — When You're In Love With A Beautiful Woman"
+      },
+      {
+        "t": 1791,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1893,
+        "title": "Cliff Richard — Devil Woman"
+      },
+      {
+        "t": 2128,
+        "title": "Ace — How Long"
+      },
+      {
+        "t": 2313,
+        "title": "Captain & Tennille — But I Think It's a Dream"
+      },
+      {
+        "t": 2557,
+        "title": "Elton John — I Guess That's Why They Call It the Blues"
+      },
+      {
+        "t": 2834,
+        "title": "Genesis — Tonight, Tonight, Tonight"
+      },
+      {
+        "t": 3369,
+        "title": "Heart — Alone"
+      },
+      {
+        "t": 3578,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3680,
+        "title": "Cheap Trick — The Flame"
+      },
+      {
+        "t": 3996,
+        "title": "Stevie Nicks feat. Tom Petty — Stop Draggin' My Heart Around"
+      },
+      {
+        "t": 4231,
+        "title": "Carly Simon — Coming Around Again"
+      },
+      {
+        "t": 4439,
+        "title": "Air Supply — All Out Of Love"
+      },
+      {
+        "t": 4671,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4761,
+        "title": "Robert Plant — In The Mood"
+      },
+      {
+        "t": 5018,
+        "title": "Phil Collins — In the Air Tonight"
+      },
+      {
+        "t": 5297,
+        "title": ""
+      },
+      {
+        "t": 5496,
+        "title": "The Doobie Brothers — It Keeps You Runnin'"
+      },
+      {
+        "t": 5735,
+        "title": "The Cars — Drive"
+      },
+      {
+        "t": 5962,
+        "title": ""
+      },
+      {
+        "t": 6053,
+        "title": "Bruce Hornsby & The Range — The Way It Is"
+      },
+      {
+        "t": 6314,
+        "title": "Juice Newton — Angel of the Morning"
+      },
+      {
+        "t": 6553,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6638,
+        "title": "Lindsey Buckingham — Trouble"
+      },
+      {
+        "t": 6850,
+        "title": "News"
+      },
+      {
+        "t": 6959,
+        "title": "Roxette — Listen to Your Heart"
+      },
+      {
+        "t": 7286,
+        "title": "Russ Ballard — Voices"
+      },
+      {
+        "t": 7590,
+        "title": "Exile — Kiss You All Over"
+      },
+      {
+        "t": 7794,
+        "title": ""
+      },
+      {
+        "t": 7882,
+        "title": "Chicago — Hard to Say I'm Sorry / Get Away"
+      },
+      {
+        "t": 8184,
+        "title": "Commercial break"
+      },
+      {
+        "t": 8273,
+        "title": "Def Leppard — Love Bites"
+      },
+      {
+        "t": 8579,
+        "title": "Gary Wright — Dream Weaver"
+      },
+      {
+        "t": 8804,
+        "title": "Double — The Captain of Her Heart"
+      },
+      {
+        "t": 9064,
+        "title": ""
+      },
+      {
+        "t": 9248,
+        "title": "Ronnie Milsap — Stranger In My House"
+      },
+      {
+        "t": 9484,
+        "title": "Commercial break"
+      },
+      {
+        "t": 9583,
+        "title": "Phil Collins — Against All Odds (Take a Look at Me Now)"
+      },
+      {
+        "t": 9798,
+        "title": "The Walker Brothers — No Regrets"
+      }
+    ]
+  },
+  "vi/vcrr": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Cardi B — Don't Chart"
+      },
+      {
+        "t": 161,
+        "title": "Sheck Wes — Mo Bamba"
+      },
+      {
+        "t": 341,
+        "title": "Kevin Gates — 2 Phones"
+      },
+      {
+        "t": 574,
+        "title": "310babii feat. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan — Soak City"
+      },
+      {
+        "t": 883,
+        "title": "Stevie J — OFF MY CHEST"
+      },
+      {
+        "t": 968,
+        "title": ""
+      },
+      {
+        "t": 1248,
+        "title": "Gunna — COUNT UP"
+      },
+      {
+        "t": 1476,
+        "title": "Icewear Vezzo — Back On The Road"
+      },
+      {
+        "t": 1573,
+        "title": "Central Cee — Rock N Roll"
+      },
+      {
+        "t": 1688,
+        "title": "Denzel Curry feat. 454 — FLA Flow"
+      },
+      {
+        "t": 1891,
+        "title": "Playboi Carti — AHH YEA"
+      },
+      {
+        "t": 2006,
+        "title": "Travis Scott & SoFaygo — CONTEST"
+      },
+      {
+        "t": 2356,
+        "title": "Lil Baby, Young Thug & Future — Dum, Dumb, and Dumber"
+      },
+      {
+        "t": 2672,
+        "title": "SoFaygo — Cashout"
+      },
+      {
+        "t": 2777,
+        "title": "BunnaB — Go Go Go"
+      },
+      {
+        "t": 2919,
+        "title": "Sexyy Red, Tay Keith — Pound Town"
+      },
+      {
+        "t": 3039,
+        "title": "Latto — Big Mama (2nd Half Only)"
+      },
+      {
+        "t": 3125,
+        "title": "Bossman Dlow — Left Wrist"
+      },
+      {
+        "t": 3330,
+        "title": "Real Boston Richey — Help Me"
+      },
+      {
+        "t": 3525,
+        "title": "Drake — NOKIA"
+      },
+      {
+        "t": 3774,
+        "title": "Tee Grizzley — IKYFL"
+      },
+      {
+        "t": 3981,
+        "title": "Sexyy Red — SkeeYee"
+      },
+      {
+        "t": 4159,
+        "title": "Famous Sally & YB — Wassup Gway"
+      },
+      {
+        "t": 4302,
+        "title": "Kodak Black — Super Gremlin"
+      },
+      {
+        "t": 4549,
+        "title": "Pooh Shiesty — 7.62 God"
+      },
+      {
+        "t": 4714,
+        "title": "Offset — I Just Came To Pop It"
+      },
+      {
+        "t": 4843,
+        "title": "Young Thug — Wakin Up Flex"
+      },
+      {
+        "t": 4962,
+        "title": "Coi Leray — Players"
+      },
+      {
+        "t": 5190,
+        "title": "Belly Gang Kushington feat. YKNiece — Friend Do Remix"
+      },
+      {
+        "t": 5365,
+        "title": "Future & Metro Boomin — Fried (She a Vibe)"
+      },
+      {
+        "t": 5574,
+        "title": "Drake — Nonstop"
+      },
+      {
+        "t": 5904,
+        "title": "Pop Smoke — Dior"
+      },
+      {
+        "t": 6123,
+        "title": "Kodak Black & Don Toliver — Let's Rock"
+      },
+      {
+        "t": 6386,
+        "title": "Lil Uzi Vert — Just Wanna Rock"
+      },
+      {
+        "t": 6596,
+        "title": "Cardi B — Outside"
+      },
+      {
+        "t": 6818,
+        "title": "GloRilla — TGIF"
+      },
+      {
+        "t": 6990,
+        "title": "Young Thug — Digits"
+      },
+      {
+        "t": 7261,
+        "title": "Sexyy Red — Hoochie Coochie"
+      },
+      {
+        "t": 7417,
+        "title": "Real Dimez — Vibin With The Dimez"
+      },
+      {
+        "t": 7535,
+        "title": "21 Savage — Cookin"
+      },
+      {
+        "t": 7652,
+        "title": "Migos & Lil Uzi Vert — Bad and Boujee"
+      },
+      {
+        "t": 8061,
+        "title": "Lil Baby & Moneybagg Yo — No Sucker"
+      },
+      {
+        "t": 8270,
+        "title": "HXG, Tana, Quavo — Rckstrliving"
+      },
+      {
+        "t": 8466,
+        "title": "Mustard feat. Quavo & Rob49 — One of Them Ones"
+      },
+      {
+        "t": 8750,
+        "title": "Key Glock & Tay Keith — Maybach Coupe"
+      },
+      {
+        "t": 8900,
+        "title": ""
+      },
+      {
+        "t": 9060,
+        "title": "JT, City Girls — Get Money Anthem"
+      },
+      {
+        "t": 9188,
+        "title": "Key Glock — DUMMY (Prod. Tay Keith)"
+      },
+      {
+        "t": 9433,
+        "title": "Real Dimez, Sexyy Red — Cooties Remix"
+      },
+      {
+        "t": 9613,
+        "title": "Zoey Dollaz — Blow a Check"
+      },
+      {
+        "t": 9802,
+        "title": "Kodak Black & XXXTENTACION — Roll in Peace"
+      },
+      {
+        "t": 10086,
+        "title": "BossMan Dlow — Shake Dat Ass (Twerk Song)"
+      },
+      {
+        "t": 10296,
+        "title": "Real Dimez, Dwnply, Denzel Curry — Bulletproof Ski Mask"
+      },
+      {
+        "t": 10534,
+        "title": "Travis Scott — SICKO MODE"
+      },
+      {
+        "t": 10857,
+        "title": "Jeezy feat. Bankroll Fresh — All There"
+      },
+      {
+        "t": 11111,
+        "title": "Soulja Boy & French Montana — She Make It Clap (Remix)"
+      },
+      {
+        "t": 11287,
+        "title": "PLUTO & YKNIECE — WHIM WHAMIEE"
+      },
+      {
+        "t": 11420,
+        "title": "Central Cee & Lil Baby — BAND4BAND"
+      },
+      {
+        "t": 11570,
+        "title": "Latto — Brokey"
+      },
+      {
+        "t": 11871,
+        "title": "Latto, Flo Milli — Go Shorty"
+      },
+      {
+        "t": 12034,
+        "title": "RushDee, ATL Jacob & Big Boss Vette — Boss Shit"
+      },
+      {
+        "t": 12170,
+        "title": "Future & Young Thug — All da Smoke"
+      },
+      {
+        "t": 12345,
+        "title": "Real Dimez — Dimez Fth Dirty"
+      },
+      {
+        "t": 12556,
+        "title": "DJ Khaled feat. Latto & City Girls — Bills Paid"
+      },
+      {
+        "t": 12771,
+        "title": "Don Toliver — H Two O"
+      },
+      {
+        "t": 12927,
+        "title": "Nemzzz feat. Travis Scott — GASS"
+      },
+      {
+        "t": 13153,
+        "title": "French Montana & Swae Lee — Unforgettable"
+      },
+      {
+        "t": 13406,
+        "title": "Future — Xanny Family"
+      },
+      {
+        "t": 13578,
+        "title": "Pooh Shiesty — Got Dat"
+      },
+      {
+        "t": 13836,
+        "title": "BossMan Dlow — Mr. Pot Scraper"
+      },
+      {
+        "t": 14044,
+        "title": "Kodak Black — No Flockin’"
+      },
+      {
+        "t": 14201,
+        "title": "Future — 712PM"
+      },
+      {
+        "t": 14366,
+        "title": "Yo Gotti & Nicki Minaj — Rake It Up"
+      },
+      {
+        "t": 14708,
+        "title": "Future, Metro Boomin, Travis Scott & Playboi Carti — Type Shit"
+      },
+      {
+        "t": 14934,
+        "title": "Yung Lean feat. Future & Metro Boomin — That's It"
+      },
+      {
+        "t": 15100,
+        "title": "Real Dimez — Dimez Fth Clean"
+      },
+      {
+        "t": 15296,
+        "title": "Young Nudy — Don Da Da"
+      },
+      {
+        "t": 15494,
+        "title": "Cardi B — Up"
+      },
+      {
+        "t": 15662,
+        "title": "Travis Scott, Playboi Carti — Fien"
+      },
+      {
+        "t": 15944,
+        "title": "Travis Scott — RHYNO"
+      }
+    ]
+  },
+  "vi/honey-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Faith Evans — Love Like This"
+      },
+      {
+        "t": 262,
+        "title": "Baby Bash, T-Pain — Cyclone"
+      },
+      {
+        "t": 478,
+        "title": "Wayne Wonder — No Letting Go"
+      },
+      {
+        "t": 694,
+        "title": "Sounds of Blackness — Optimistic"
+      },
+      {
+        "t": 1011,
+        "title": "Bobby Brown — Humpin' Around"
+      },
+      {
+        "t": 1376,
+        "title": "Montell Jordan — Get It On Tonite"
+      },
+      {
+        "t": 1708,
+        "title": "Chingy, Tyrese — Pullin' Me Back"
+      },
+      {
+        "t": 1980,
+        "title": "Brandy — Baby"
+      },
+      {
+        "t": 2298,
+        "title": "Groove Theory — Tell Me"
+      },
+      {
+        "t": 2603,
+        "title": "Blu Cantrell — Hit 'Em Up Style (Oops!)"
+      },
+      {
+        "t": 2848,
+        "title": "D'Angelo — Lady"
+      },
+      {
+        "t": 3105,
+        "title": "T-Pain, Yung Joc — Buy U a Drank (Shawty Snappin')"
+      },
+      {
+        "t": 3416,
+        "title": "Mary J. Blige — My Life"
+      },
+      {
+        "t": 3676,
+        "title": "Tony! Toni! Toné! — Feels Good"
+      },
+      {
+        "t": 3918,
+        "title": "TLC — What About Your Friends"
+      },
+      {
+        "t": 4255,
+        "title": "Color Me Badd — I Adore Mi Amor"
+      },
+      {
+        "t": 4543,
+        "title": "Jagged Edge — Where the Party At"
+      },
+      {
+        "t": 4766,
+        "title": "Akon feat. Styles P — Locked Up"
+      },
+      {
+        "t": 5093,
+        "title": "Pretty Ricky — On the Hotline"
+      },
+      {
+        "t": 5344,
+        "title": "Keith Sweat — Twisted"
+      },
+      {
+        "t": 5652,
+        "title": "Total, The Notorious B.I.G. — Can't You See"
+      },
+      {
+        "t": 5890,
+        "title": "Joe, G-Unit — Ride Wit U"
+      },
+      {
+        "t": 6142,
+        "title": "TLC — Creep"
+      },
+      {
+        "t": 6434,
+        "title": "Portrait — Here We Go Again!"
+      },
+      {
+        "t": 6697,
+        "title": "Next — Too Close"
+      },
+      {
+        "t": 6955,
+        "title": "Toni Braxton, Loon — Hit The Freeway"
+      },
+      {
+        "t": 7253,
+        "title": "Toni Braxton — You're Makin' Me High"
+      },
+      {
+        "t": 7511,
+        "title": "Jody Watley — Looking for a New Love"
+      },
+      {
+        "t": 7899,
+        "title": "Zhané — Hey Mr. D.J."
+      },
+      {
+        "t": 8159,
+        "title": "Usher — Bad Girl"
+      },
+      {
+        "t": 8519,
+        "title": "Brandy, Monica — The Boy Is Mine"
+      },
+      {
+        "t": 8832,
+        "title": "Silk — Freak Me"
+      },
+      {
+        "t": 9101,
+        "title": "Babyface — Whip Appeal"
+      },
+      {
+        "t": 9380,
+        "title": "Mariah Carey, Jermaine Dupri — Get Your Number"
+      },
+      {
+        "t": 9641,
+        "title": "Jodeci — Feenin'"
+      },
+      {
+        "t": 10017,
+        "title": "Usher — Bad Girl"
+      },
+      {
+        "t": 10502,
+        "title": "Loose Ends — Slow Down"
+      },
+      {
+        "t": 10973,
+        "title": "Midnight Star — Slow Jam"
+      },
+      {
+        "t": 11365,
+        "title": "Gregory Abbott — Shake You Down"
+      },
+      {
+        "t": 11888,
+        "title": "LeVert — Casanova"
+      },
+      {
+        "t": 12359,
+        "title": "Rick James — She Blew My Mind (69 Times)"
+      },
+      {
+        "t": 12818,
+        "title": "Rose Royce — Love Don't Live Here Anymore"
+      },
+      {
+        "t": 13242,
+        "title": "Earth, Wind & Fire — After The Love Is Gone"
+      },
+      {
+        "t": 13659,
+        "title": "Silk — Freak Me"
+      },
+      {
+        "t": 14232,
+        "title": "Jodeci — Feenin'"
+      },
+      {
+        "t": 14683,
+        "title": "Mariah Carey — Vision of Love"
+      },
+      {
+        "t": 15062,
+        "title": "Barry White — Your Sweetness Is My Weakness"
+      },
+      {
+        "t": 15688,
+        "title": "Kleeer — Intimate Connection"
+      },
+      {
+        "t": 16048,
+        "title": "T-Pain, Mike Jones — Im In Luv"
+      },
+      {
+        "t": 16504,
+        "title": "Jeremih — Birthday Sex"
+      },
+      {
+        "t": 16852,
+        "title": "Ashford & Simpson — Solid"
+      },
+      {
+        "t": 17607,
+        "title": "Egyptian Lover — I Need a Freak"
+      },
+      {
+        "t": 18170,
+        "title": "Anita Baker — Sweet Love"
+      },
+      {
+        "t": 18975,
+        "title": "Blowfly — The Vampire That Ate Miami"
+      },
+      {
+        "t": 19468,
+        "title": "Parliament — Handcuffs"
+      }
+    ]
+  },
+  "vi/stockyard-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Overmono — Good Lies"
+      },
+      {
+        "t": 160,
+        "title": "Neil Frances — You Move Me"
+      },
+      {
+        "t": 400,
+        "title": "Holy Ghost! — Soon"
+      },
+      {
+        "t": 672,
+        "title": "Måneskin — I Wanna Be Your Slave"
+      },
+      {
+        "t": 939,
+        "title": "Elderbrook & Bob Moses — Inner Light"
+      },
+      {
+        "t": 1206,
+        "title": "Gener8ion, Yung Lean — Storm I"
+      },
+      {
+        "t": 1429,
+        "title": "Fcukers — Only One"
+      },
+      {
+        "t": 1626,
+        "title": "Fischerspooner — Emerge"
+      },
+      {
+        "t": 1936,
+        "title": "Róisín Murphy — Overpowered"
+      },
+      {
+        "t": 2239,
+        "title": "Mount Kimbie — Monroe"
+      },
+      {
+        "t": 2573,
+        "title": "Caribou — Never Come Back"
+      },
+      {
+        "t": 2846,
+        "title": "Digitalism — Space Invaders"
+      },
+      {
+        "t": 3033,
+        "title": "Alex Frankel — Playa Rosa Theme"
+      },
+      {
+        "t": 3344,
+        "title": "Slayyyter — Internet Star"
+      },
+      {
+        "t": 3556,
+        "title": "HEALTH — Nightmare"
+      },
+      {
+        "t": 3769,
+        "title": "Justice feat. RIMON — Afterimage"
+      },
+      {
+        "t": 4100,
+        "title": "Favored Nations — There Is Only Us"
+      },
+      {
+        "t": 4376,
+        "title": "CMD/CTRL — No Stress"
+      },
+      {
+        "t": 4671,
+        "title": "PinkPantheress — Illegal"
+      },
+      {
+        "t": 4820,
+        "title": "ANOTR — Paradise"
+      },
+      {
+        "t": 5054,
+        "title": "Zimmer90 — What Love Is"
+      },
+      {
+        "t": 5287,
+        "title": "Shygirl, Empress Of & Kingdom — 4eva"
+      },
+      {
+        "t": 5482,
+        "title": "LCD Soundsystem — North American Scum"
+      },
+      {
+        "t": 5802,
+        "title": "Justice & Tame Impala — One Night/All Night"
+      },
+      {
+        "t": 6072,
+        "title": "Overmono, Kindora — Even Angels Ghost"
+      },
+      {
+        "t": 6413,
+        "title": "Fred again.., Jesse Rutherford — Bring Me Down"
+      },
+      {
+        "t": 6619,
+        "title": "Wet Leg, The Dare — Mangetout (The Dare Remix)"
+      },
+      {
+        "t": 6816,
+        "title": "The Dare — Interesting"
+      },
+      {
+        "t": 7115,
+        "title": "!!! feat. Meah Peace — Off the Grid"
+      },
+      {
+        "t": 7341,
+        "title": "Underscores — Do It"
+      },
+      {
+        "t": 7555,
+        "title": "Rampa & WhoMadeWho — Abu Simbel"
+      },
+      {
+        "t": 7911,
+        "title": "!!! — All U Writers"
+      },
+      {
+        "t": 8215,
+        "title": "Tommy Richman — Million Dollar Baby"
+      },
+      {
+        "t": 8381,
+        "title": "Psychic Mirrors — French Dip"
+      },
+      {
+        "t": 8725,
+        "title": "Kitty Ca$h, Thundercat, James Fauntleroy — Time Machine"
+      },
+      {
+        "t": 8980,
+        "title": "Nation of Language — Across That Fine Line"
+      },
+      {
+        "t": 9287,
+        "title": "Hot Chip — Hungry Child"
+      }
+    ]
+  },
+  "vi/worldwide-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": ""
+      },
+      {
+        "t": 13,
+        "title": "Roy Ayers, Thundercat, Om'Mas Keith — McDonalds Drug Money"
+      },
+      {
+        "t": 203,
+        "title": "Digable Planets — Rebirth of Slick (Cool Like Dat)"
+      },
+      {
+        "t": 479,
+        "title": "The Crusaders — Free As The Wind"
+      },
+      {
+        "t": 605,
+        "title": "Sam the Man, Fejao — Brasil Da Capoeira"
+      },
+      {
+        "t": 792,
+        "title": "Izco feat. Reek0 & S.I. — Japan Greatly"
+      },
+      {
+        "t": 977,
+        "title": "Dongurizu — Yoppa Ratta"
+      },
+      {
+        "t": 1160,
+        "title": ""
+      },
+      {
+        "t": 1354,
+        "title": "Rupa — Aaj Shanibar"
+      },
+      {
+        "t": 1540,
+        "title": ""
+      },
+      {
+        "t": 1732,
+        "title": "Narasimha — Fanga"
+      },
+      {
+        "t": 1900,
+        "title": "Floating Points — Del Oro"
+      },
+      {
+        "t": 2143,
+        "title": "Facta feat. Warrior Queen and Killa P — Slope VIP"
+      },
+      {
+        "t": 2372,
+        "title": "Champion, Bakey, Jamakabi — International Man"
+      },
+      {
+        "t": 2487,
+        "title": "Mala, Magugu — Militant Don"
+      },
+      {
+        "t": 2625,
+        "title": "Omar Apollo — No Me Busques"
+      },
+      {
+        "t": 2753,
+        "title": "Alewya — Maktoub"
+      },
+      {
+        "t": 2912,
+        "title": "Little Simz & Obongjayar — Lion"
+      },
+      {
+        "t": 3084,
+        "title": ""
+      },
+      {
+        "t": 3288,
+        "title": "DāM-FunK, Jesse Johnson — Stone Kold Krazy Love"
+      },
+      {
+        "t": 3457,
+        "title": ""
+      },
+      {
+        "t": 4114,
+        "title": "Food Courts — If There Are Health Food Stores, Then What Is Everything Else"
+      },
+      {
+        "t": 4286,
+        "title": "Moses Ideka & Phil — Do It For You"
+      },
+      {
+        "t": 4474,
+        "title": ""
+      },
+      {
+        "t": 4490,
+        "title": "Roberta Flack — The First Time Ever I Saw Your Face"
+      },
+      {
+        "t": 4618,
+        "title": ""
+      },
+      {
+        "t": 4860,
+        "title": "Zena — My Love Your Love"
+      },
+      {
+        "t": 5080,
+        "title": "Jan Hammer Group — Don't You Know"
+      },
+      {
+        "t": 5232,
+        "title": "Srirajah Sound System feat. Molam Inteng Keawbula — Si Phan Don Lovers Rock"
+      },
+      {
+        "t": 5427,
+        "title": "Luis Antonio Diaz, Sol Banda — Ques Es Lo Que Hare Para Amarte"
+      },
+      {
+        "t": 5528,
+        "title": "Bobby Caldwell — What You Won't Do For Love"
+      },
+      {
+        "t": 5620,
+        "title": ""
+      },
+      {
+        "t": 5864,
+        "title": "Chaz Jankel — Glad To Know You"
+      },
+      {
+        "t": 6064,
+        "title": "Change — Hold Tight"
+      },
+      {
+        "t": 6286,
+        "title": "Teena Marie — I'm A Sucker For Your Love"
+      },
+      {
+        "t": 6488,
+        "title": "Garfield Fleming — Don't Send Me Away"
+      },
+      {
+        "t": 6735,
+        "title": "Gilles Peterson's Havana Cultura Band feat. Danay & Carina — Think Twice"
+      },
+      {
+        "t": 6922,
+        "title": "Jamiroquai — Smile"
+      }
+    ]
+  },
+  "vi/circoloco-records-radio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Prospa & Murda Beatz — Baby"
+      },
+      {
+        "t": 204,
+        "title": "PAWSA — Collect the Commas"
+      },
+      {
+        "t": 424,
+        "title": "Skream — Floral"
+      },
+      {
+        "t": 704,
+        "title": "Commercial break"
+      },
+      {
+        "t": 777,
+        "title": "Larry Latenight — Addicted"
+      },
+      {
+        "t": 1019,
+        "title": "Jimi Jules — Don't Break My Heart"
+      },
+      {
+        "t": 1262,
+        "title": "The Ghostbusters — CLOWN"
+      },
+      {
+        "t": 1456,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1536,
+        "title": "Rampa — The Church (DJ Lag & Palms Trax Remix)"
+      },
+      {
+        "t": 1764,
+        "title": "DJ Tennis feat. Tomike — Never Look Back"
+      },
+      {
+        "t": 1952,
+        "title": "Black Lounge — Bickering (Max Dean Remix)"
+      },
+      {
+        "t": 2167,
+        "title": "Jamback — Positive"
+      },
+      {
+        "t": 2337,
+        "title": "Chris Stussy — We On This Ride"
+      },
+      {
+        "t": 2568,
+        "title": "Carlita & Bakar — Last Night"
+      },
+      {
+        "t": 2767,
+        "title": "Mind Against — Let It Go"
+      },
+      {
+        "t": 2984,
+        "title": "ANOTR feat. Emily Warren — Silver Lines"
+      },
+      {
+        "t": 3186,
+        "title": "Skream & Jackmaster — The Attention Deficit Track"
+      },
+      {
+        "t": 3434,
+        "title": "Jimi Jules — Turbo Rosso"
+      },
+      {
+        "t": 3649,
+        "title": "Commercial break"
+      },
+      {
+        "t": 3725,
+        "title": "Aline Umber, Maxime dB feat. Andre Baum — Coming Back to Life"
+      },
+      {
+        "t": 3955,
+        "title": "News"
+      },
+      {
+        "t": 4033,
+        "title": "Chloé Caillet & Myd — I FEEL LOVE"
+      },
+      {
+        "t": 4416,
+        "title": "Michael Bibi & KETTAMA — MYSTERY OF RAW"
+      },
+      {
+        "t": 4647,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4732,
+        "title": "Michael Bibi — Rhythm of the Night"
+      },
+      {
+        "t": 4949,
+        "title": "PAWSA & Fast Eddie — Body Rock FM"
+      },
+      {
+        "t": 5114,
+        "title": "Map.ache — ROCKMI"
+      },
+      {
+        "t": 5314,
+        "title": "Seth Troxler — Bootlicker"
+      },
+      {
+        "t": 5534,
+        "title": "Pional — CeeSeeMee"
+      },
+      {
+        "t": 5765,
+        "title": "Prospa feat. RAHH — This Rhythm"
+      },
+      {
+        "t": 5966,
+        "title": "Rossi. & Demi — Deep n Sexy"
+      },
+      {
+        "t": 6185,
+        "title": "Commercial break"
+      },
+      {
+        "t": 6261,
+        "title": "Aline Umber & Krol feat. Tillmann Ostendarp — Home Now"
+      }
+    ]
+  },
+  "vi/kaleidoscope-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Alkistis Protopsalti — Ola Auta Pou Fovamai"
+      },
+      {
+        "t": 235,
+        "title": "Brazil — Tvoj Svijet"
+      },
+      {
+        "t": 539,
+        "title": "Sylvie Vartan — Danse ta vie"
+      },
+      {
+        "t": 793,
+        "title": "Heinz Rudolf Kunze — Lola"
+      },
+      {
+        "t": 1078,
+        "title": "Alim Qasimov & Fargana Qasimova — Say It Right"
+      },
+      {
+        "t": 1317,
+        "title": "Touré Kunda — Nobel"
+      },
+      {
+        "t": 1636,
+        "title": "Kumbia Queers — Kumbia Dark"
+      },
+      {
+        "t": 1901,
+        "title": "Phuong Thanh — Walking In The Rain"
+      },
+      {
+        "t": 2287,
+        "title": "Fadoul — Al Zman Saib"
+      },
+      {
+        "t": 2559,
+        "title": "Laibach — Geburt einer Nation"
+      },
+      {
+        "t": 2923,
+        "title": "George Lam — Gan Ai Gan Zuo"
+      },
+      {
+        "t": 3237,
+        "title": "Trevor M. Simpson & Hi Lo Singers — Stupid Girl"
+      },
+      {
+        "t": 3598,
+        "title": "Wimdamri — Les Manziel"
+      },
+      {
+        "t": 3965,
+        "title": "Mexican Institute of Sound — Sinfonía Agridulce"
+      },
+      {
+        "t": 4226,
+        "title": "Ron — Hai Capito O No?"
+      },
+      {
+        "t": 4543,
+        "title": "Rolf Bergström — Rokkibaby"
+      },
+      {
+        "t": 4758,
+        "title": "Don Melody Club — T' Materiaal"
+      },
+      {
+        "t": 5033,
+        "title": "Mona Carita — Gloria"
+      }
+    ]
+  },
+  "vi/radio-la-ola": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Celia Cruz — Bemba Colora"
+      },
+      {
+        "t": 206,
+        "title": "Charlie Palmieri — La Hija de Lola"
+      },
+      {
+        "t": 488,
+        "title": "Benny Moré — Que Bueno Baila Usted"
+      },
+      {
+        "t": 707,
+        "title": "Héctor Lavoe — Periodico de Ayer"
+      },
+      {
+        "t": 1190,
+        "title": "Albita Rodriguez and Willy Chirino — Que Viva Chango"
+      },
+      {
+        "t": 1481,
+        "title": "Willie Colón & Rubén Blades — Pedro Navaja"
+      },
+      {
+        "t": 1928,
+        "title": "Joe Arroyo y La Verdad — Rebelion (No Le Pegue a la Negra)"
+      },
+      {
+        "t": 2301,
+        "title": "Willy Chirino — Soy Guajiro"
+      },
+      {
+        "t": 2648,
+        "title": "Oscar D'León — Lloraras"
+      },
+      {
+        "t": 2949,
+        "title": "El Gran Combo de Puerto Rico — No Hay Cama Pa' Tanta Gente"
+      },
+      {
+        "t": 3288,
+        "title": "José Luis Rodríguez — Pavo Real"
+      },
+      {
+        "t": 3543,
+        "title": "Wilfrido Vargas — Abusadora"
+      },
+      {
+        "t": 3799,
+        "title": "Orquesta Harlow — La Cartera"
+      },
+      {
+        "t": 4205,
+        "title": "Gloria Estefan — Mi Tierra"
+      },
+      {
+        "t": 4479,
+        "title": "Jossie Esteban & La Patrulla 15 — El Tigueron"
+      },
+      {
+        "t": 4797,
+        "title": "Cheo Feliciano — Anacaona"
+      },
+      {
+        "t": 5058,
+        "title": "Frankie Ruiz — Tu Con El"
+      },
+      {
+        "t": 5367,
+        "title": "El Gran Combo de Puerto Rico — Brujeria"
+      },
+      {
+        "t": 5672,
+        "title": "Hansel y Raul — Kuku-Cha Ku-Cha"
+      },
+      {
+        "t": 5952,
+        "title": "Banda Blanca — Sopa de Caracol"
+      },
+      {
+        "t": 6347,
+        "title": "Pete \"El Conde\" Rodriguez — Catalina la O"
+      },
+      {
+        "t": 6664,
+        "title": "Celia Cruz feat. Johnny Pacheco — Besito de Coco"
+      },
+      {
+        "t": 7003,
+        "title": "Roberto Torres — Caballo Viejo"
+      },
+      {
+        "t": 7305,
+        "title": "Cachao — Descarga Cubana"
+      },
+      {
+        "t": 7501,
+        "title": "Willie Colón & Rubén Blades — Ligia Elena"
+      }
+    ]
+  },
+  "vi/radio-on-u": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": ""
+      },
+      {
+        "t": 160,
+        "title": "Janet Kay — Silly Games"
+      },
+      {
+        "t": 388,
+        "title": ""
+      },
+      {
+        "t": 538,
+        "title": "Freddie McGregor — Big Ship"
+      },
+      {
+        "t": 725,
+        "title": ""
+      },
+      {
+        "t": 890,
+        "title": "Ken Boothe — Everything I Own"
+      },
+      {
+        "t": 1060,
+        "title": ""
+      },
+      {
+        "t": 1240,
+        "title": "King Jammy — Under Mi Sleng Teng"
+      },
+      {
+        "t": 1430,
+        "title": "Lee Perry & The Upsetters — Black Panta"
+      },
+      {
+        "t": 1631,
+        "title": "Jennifer Lara — I Am In Love"
+      },
+      {
+        "t": 1815,
+        "title": "Louisa Mark — Caught You in a Lie"
+      },
+      {
+        "t": 2010,
+        "title": ""
+      },
+      {
+        "t": 2194,
+        "title": "Creation Rebel — Frontline Dub"
+      },
+      {
+        "t": 2374,
+        "title": "Adrian Sherwood — Dub Inspector"
+      },
+      {
+        "t": 2532,
+        "title": "Carroll Thompson — I'm So Sorry"
+      },
+      {
+        "t": 2803,
+        "title": ""
+      }
+    ]
+  },
+  "vi/gloriana-blues-radio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Keith Richards — Bright Lights, Big City"
+      },
+      {
+        "t": 208,
+        "title": "Big Mama Thornton — Bumble Bee"
+      },
+      {
+        "t": 457,
+        "title": "Memphis Minnie — Me and My Chauffeur"
+      },
+      {
+        "t": 627,
+        "title": "Slim Harpo — Baby Scratch My Back"
+      },
+      {
+        "t": 796,
+        "title": "Champion Jack Dupree — One Scotch, One Bourbon, One Beer"
+      },
+      {
+        "t": 1042,
+        "title": "Commercial break"
+      },
+      {
+        "t": 1133,
+        "title": "B.B. King — Chains and Things"
+      },
+      {
+        "t": 1447,
+        "title": "Koko Taylor — I Got What It Takes"
+      },
+      {
+        "t": 1669,
+        "title": "Lightnin' Slim — Hoodoo Blues"
+      },
+      {
+        "t": 1870,
+        "title": "Ella Fitzgerald — Trouble in Mind"
+      },
+      {
+        "t": 2082,
+        "title": "Albert Collins — Ice Pick"
+      },
+      {
+        "t": 2275,
+        "title": "Earl Hooker — Blue Guitar"
+      },
+      {
+        "t": 2431,
+        "title": "Sonny Boy Williamson II — Bring It On Home"
+      },
+      {
+        "t": 2663,
+        "title": "Muddy Waters — Got My Mojo Working"
+      },
+      {
+        "t": 2829,
+        "title": "Commercial break"
+      },
+      {
+        "t": 2937,
+        "title": "John Lee Hooker — Dimples"
+      },
+      {
+        "t": 3068,
+        "title": "Howlin' Wolf — Smokestack Lightnin'"
+      },
+      {
+        "t": 3250,
+        "title": "John Lee Hooker — Boogie Chillen'"
+      },
+      {
+        "t": 3436,
+        "title": "Jimmy Rogers — That's All Right"
+      },
+      {
+        "t": 3700,
+        "title": "Bo Diddley — I'm a Man"
+      },
+      {
+        "t": 3860,
+        "title": "Buddy Guy — Stone Crazy"
+      },
+      {
+        "t": 4035,
+        "title": "Sister Rosetta Tharpe — Didn't It Rain"
+      },
+      {
+        "t": 4188,
+        "title": "Commercial break"
+      },
+      {
+        "t": 4253,
+        "title": "Lightnin' Hopkins — Back to New Orleans"
+      },
+      {
+        "t": 4451,
+        "title": "Junior Kimbrough — Feels So Good #1"
+      },
+      {
+        "t": 4582,
+        "title": "News"
+      },
+      {
+        "t": 4635,
+        "title": "Freddie King — Yonder Wall"
+      }
+    ]
+  },
+  "vi/leonida-jazz-radio": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Venna, Yussef Dayes, Marco Bernadis, Rocco Palladino — Sicily' Box"
+      },
+      {
+        "t": 235,
+        "title": "Azymuth — Aguia nao come mosca"
+      },
+      {
+        "t": 450,
+        "title": "Miles Davis — Mysery"
+      },
+      {
+        "t": 763,
+        "title": "Kokoroko — Tojo"
+      },
+      {
+        "t": 994,
+        "title": "Joe Armon-Jones — Hotel Alphonso"
+      },
+      {
+        "t": 1289,
+        "title": "Thundercat — Fleer Ultra"
+      },
+      {
+        "t": 1447,
+        "title": "The Brecker Brothers — Scrunch"
+      },
+      {
+        "t": 1806,
+        "title": "Domi, JD Beck — Whatup"
+      },
+      {
+        "t": 1938,
+        "title": "Dave Grusin — Friends and Strangers"
+      },
+      {
+        "t": 2262,
+        "title": "Najee — Betcha Don't Know"
+      },
+      {
+        "t": 2652,
+        "title": "Placebo — Humpty Dumpty"
+      },
+      {
+        "t": 2871,
+        "title": "Herb Alpert — Rotation"
+      },
+      {
+        "t": 3174,
+        "title": "Kaidi Tatham feat. Stro Elliot — Stro Kyat"
+      },
+      {
+        "t": 3474,
+        "title": "Stanley Clarke feat. Yussef Dayes and Robert Glasper — Overtown Lights"
+      },
+      {
+        "t": 3769,
+        "title": "David Sanborn — Breaking Point"
+      },
+      {
+        "t": 4029,
+        "title": "Casiopea — Time Limit"
+      },
+      {
+        "t": 4242,
+        "title": "Moses Boyd — Rye Lane Shuffle"
+      },
+      {
+        "t": 4497,
+        "title": "Billy Cobham — Crosswind"
+      },
+      {
+        "t": 4829,
+        "title": "Ronnie Laws — Always There"
+      },
+      {
+        "t": 5126,
+        "title": "Badbadnotgood, Randy Brecker — Blowin' Smoke"
+      },
+      {
+        "t": 5360,
+        "title": "Fuse One — Silk"
+      },
+      {
+        "t": 5782,
+        "title": "Dave Grusin — Modaji"
+      },
+      {
+        "t": 6240,
+        "title": "Moloko — Forever More"
+      },
+      {
+        "t": 6517,
+        "title": "Bob James, David Sanborn — Maputo"
+      },
+      {
+        "t": 6883,
+        "title": "Grover Washington Jr. — Mister Magic"
+      },
+      {
+        "t": 7316,
+        "title": "Bob James — Night Crawler"
+      },
+      {
+        "t": 7734,
+        "title": "Moses Yoofee Trio — WHIP.wav"
+      },
+      {
+        "t": 7825,
+        "title": "Stanley Clarke — School Days"
+      },
+      {
+        "t": 8313,
+        "title": "Marcus Miller — Power"
+      },
+      {
+        "t": 8683,
+        "title": "Weather Report — Birdland"
+      },
+      {
+        "t": 9056,
+        "title": "Donny Hathaway — Valdez in the Country"
+      },
+      {
+        "t": 9317,
+        "title": "The Kount, Carrtoons — On My Way"
+      },
+      {
+        "t": 9475,
+        "title": "Euge Groove — Mr. Groove"
+      },
+      {
+        "t": 9794,
+        "title": "Stanley Clarke, George Duke — Wild Dog"
+      },
+      {
+        "t": 10100,
+        "title": "The Brecker Brothers — Funky Sea, Funky Dew"
+      },
+      {
+        "t": 10417,
+        "title": "Return to Forever — Sorceress"
+      }
+    ]
+  },
+  "vi/symphony-fm": {
+    "tracks": [
+      {
+        "t": 0,
+        "title": "Ludwig van Beethoven — Symphony No. 7 in A Major, Op. 92: II. Allegretto"
+      },
+      {
+        "t": 488,
+        "title": "Janáček — Sinfonietta: Allegro"
+      },
+      {
+        "t": 911,
+        "title": "Maurice Ravel — La valse, M. 72"
+      },
+      {
+        "t": 1623,
+        "title": ""
+      },
+      {
+        "t": 2363,
+        "title": "Lutosławski — Concerto: Intrada, Allegro"
+      },
+      {
+        "t": 2702,
+        "title": "Debussy — Nocturnes, L. 91: Fêtes"
+      },
+      {
+        "t": 3111,
+        "title": "Pyotr Ilyich Tchaikovsky — Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace"
+      },
+      {
+        "t": 3898,
+        "title": "Brahms — Symphony No. 3: Poco allegretto"
+      },
+      {
+        "t": 4252,
+        "title": "Mahler — Symphony No. 6: Allegro energico"
+      },
+      {
+        "t": 4680,
+        "title": "Franz Schubert — Erlkönig, Op. 1, D. 328"
+      },
+      {
+        "t": 4959,
+        "title": "Wolfgang Amadeus Mozart — Sinfonia concertante for Violin and Viola in E-Flat Major, K. 364: II. Andante"
+      },
+      {
+        "t": 5659,
+        "title": "Handel — Messiah: I Know That My Redeemer"
+      },
+      {
+        "t": 6050,
+        "title": "Prokofiev — Piano Concerto No. 2: Finale"
+      },
+      {
+        "t": 6692,
+        "title": "Bach — Mass in B Minor: Sanctus"
+      },
+      {
+        "t": 7025,
+        "title": "Sibelius — Symphony No. 5 in E-flat Major: III. Allegro molto"
+      },
+      {
+        "t": 7566,
+        "title": "Franz Liszt — Les préludes, S. 97"
+      }
+    ]
+  }
+}

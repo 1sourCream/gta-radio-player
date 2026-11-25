@@ -1,0 +1,25 @@
+{
+  "name": "gta-radio-player",
+  "private": true,
+  "version": "0.1.0",
+  "description": "GTA Radio: a browser player for every Grand Theft Auto radio station, live like in the game. Bring your own audio files.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "seo-check": "node scripts/seo-check.mjs",
+    "audio-tree": "node scripts/print-audio-tree.mjs",
+    "encode-link": "node scripts/encode-link.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}

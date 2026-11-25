@@ -1,0 +1,247 @@
+{
+  "games": [
+    {
+      "id": "gta1",
+      "title": "Grand Theft Auto",
+      "folder": "gta-1",
+      "stations": [
+        {"id": "n-ct-fm", "name": "N-CT FM", "file": "audio/gta-1/n-ct-fm.m4a", "duration": 443},
+        {"id": "radio-76-fm", "name": "Radio '76 FM", "file": "audio/gta-1/radio-76-fm.m4a", "duration": 579},
+        {"id": "head-radio", "name": "Head Radio", "file": "audio/gta-1/head-radio.m4a", "duration": 572},
+        {"id": "the-fix-fm", "name": "The Fix FM", "file": "audio/gta-1/the-fix-fm.m4a", "duration": 449},
+        {"id": "its-unleashed-fm", "name": "It's Unleashed FM", "file": "audio/gta-1/its-unleashed-fm.m4a", "duration": 572},
+        {"id": "the-fergus-buckner-show-fm", "name": "The Fergus Buckner Show FM", "file": "audio/gta-1/the-fergus-buckner-show-fm.m4a", "duration": 189},
+        {"id": "brooklyn-underground-fm", "name": "Brooklyn Underground FM", "file": "audio/gta-1/brooklyn-underground-fm.m4a", "duration": 523}
+      ]
+    },
+    {
+      "id": "london",
+      "title": "Grand Theft Auto: London 1969 & 1961",
+      "folder": "gta-london",
+      "stations": [
+        {"id": "bush-sounds", "name": "Bush Sounds", "file": "audio/gta-london/bush-sounds.m4a", "duration": 281},
+        {"id": "heavy-heavy-monster-sound", "name": "Heavy Heavy Monster Sound", "file": "audio/gta-london/heavy-heavy-monster-sound.m4a", "duration": 344},
+        {"id": "blow-upradio", "name": "Blow Upradio", "file": "audio/gta-london/blow-upradio.m4a", "duration": 114},
+        {"id": "kaleidoscope", "name": "Kaleidoscope", "file": "audio/gta-london/kaleidoscope.m4a", "duration": 191},
+        {"id": "sound-of-soho", "name": "Sound of Soho", "file": "audio/gta-london/sound-of-soho.m4a", "duration": 299},
+        {"id": "radio-penelope", "name": "Radio Penelope", "file": "audio/gta-london/radio-penelope.m4a", "duration": 419},
+        {"id": "radio-andorra", "name": "Radio Andorra", "file": "audio/gta-london/radio-andorra.m4a", "duration": 141},
+        {"id": "westminster-wireless", "name": "Westminster Wireless", "file": "audio/gta-london/westminster-wireless.m4a", "duration": 437},
+        {"id": "radio-7", "name": "Radio 7", "file": "audio/gta-london/radio-7.m4a", "duration": 347},
+        {"id": "gta-pomp", "name": "GTA Pomp", "file": "audio/gta-london/gta-pomp.m4a", "duration": 180},
+        {"id": "gta-spy-theme", "name": "GTA Spy Theme", "file": "audio/gta-london/gta-spy-theme.m4a", "duration": 194},
+        {"id": "austin-allegro-chase", "name": "Austin Allegro Chase", "file": "audio/gta-london/austin-allegro-chase.m4a", "duration": 166}
+      ]
+    },
+    {
+      "id": "gta2",
+      "title": "Grand Theft Auto 2",
+      "folder": "gta-2",
+      "stations": [
+        {"id": "head-radio", "name": "Head Radio", "file": "audio/gta-2/head-radio.m4a", "duration": 1440},
+        {"id": "rockstar-radio", "name": "Rockstar Radio", "file": "audio/gta-2/rockstar-radio.m4a", "duration": 720},
+        {"id": "krez", "name": "KREZ", "file": "audio/gta-2/krez.m4a", "duration": 720},
+        {"id": "lo-fi-fm", "name": "Lo-Fi FM", "file": "audio/gta-2/lo-fi-fm.m4a", "duration": 720},
+        {"id": "futuro-fm", "name": "Futuro FM", "file": "audio/gta-2/futuro-fm.m4a", "duration": 720},
+        {"id": "funami-fm", "name": "Funami FM", "file": "audio/gta-2/funami-fm.m4a", "duration": 720},
+        {"id": "lithium-fm", "name": "Lithium FM", "file": "audio/gta-2/lithium-fm.m4a", "duration": 720},
+        {"id": "king-130-7", "name": "King 130.7", "file": "audio/gta-2/king-130-7.m4a", "duration": 720},
+        {"id": "osmosis-fm", "name": "Osmosis FM", "file": "audio/gta-2/osmosis-fm.m4a", "duration": 720},
+        {"id": "heavenly-radio", "name": "Heavenly Radio", "file": "audio/gta-2/heavenly-radio.m4a", "duration": 720},
+        {"id": "kgbh", "name": "KGBH", "file": "audio/gta-2/kgbh.m4a", "duration": 720}
+      ]
+    },
+    {
+      "id": "gta3",
+      "title": "Grand Theft Auto III",
+      "folder": "gta-3",
+      "stations": [
+        {"id": "head-radio", "name": "Head Radio", "file": "audio/gta-3/head-radio.m4a", "duration": 1407},
+        {"id": "double-clef-fm", "name": "Double Clef FM", "file": "audio/gta-3/double-clef-fm.m4a", "duration": 1366},
+        {"id": "k-jah", "name": "K-Jah", "file": "audio/gta-3/k-jah.m4a", "duration": 1145},
+        {"id": "rise-fm", "name": "Rise FM", "file": "audio/gta-3/rise-fm.m4a", "duration": 1569},
+        {"id": "lips-106", "name": "Lips 106", "file": "audio/gta-3/lips-106.m4a", "duration": 1315},
+        {"id": "game-fm", "name": "Game Radio", "file": "audio/gta-3/game-fm.m4a", "duration": 945},
+        {"id": "msx-fm", "name": "MSX FM", "file": "audio/gta-3/msx-fm.m4a", "duration": 1501},
+        {"id": "flashback-95-6", "name": "Flashback 95.6", "file": "audio/gta-3/flashback-95-6.m4a", "duration": 1127},
+        {"id": "chatterbox-fm", "name": "Chatterbox FM", "file": "audio/gta-3/chatterbox-fm.m4a", "duration": 3485}
+      ]
+    },
+    {
+      "id": "vc",
+      "title": "Grand Theft Auto: Vice City",
+      "folder": "gta-vc",
+      "stations": [
+        {"id": "wildstyle", "name": "Wildstyle", "file": "audio/gta-vc/wildstyle.m4a", "duration": 4108},
+        {"id": "flash-fm", "name": "Flash FM", "file": "audio/gta-vc/flash-fm.m4a", "duration": 4598, "skip": [[4372,4598]]},
+        {"id": "k-chat", "name": "K-Chat", "file": "audio/gta-vc/k-chat.m4a", "duration": 6236},
+        {"id": "fever-105", "name": "Fever 105", "file": "audio/gta-vc/fever-105.m4a", "duration": 3794},
+        {"id": "v-rock", "name": "V-Rock", "file": "audio/gta-vc/v-rock.m4a", "duration": 4137},
+        {"id": "vcpr", "name": "VCPR", "file": "audio/gta-vc/vcpr.m4a", "duration": 6223},
+        {"id": "radio-espantoso", "name": "Radio Espantoso", "file": "audio/gta-vc/radio-espantoso.m4a", "duration": 3699},
+        {"id": "emotion-98-3", "name": "Emotion 98.3", "file": "audio/gta-vc/emotion-98-3.m4a", "duration": 3547},
+        {"id": "wave-103", "name": "Wave 103", "file": "audio/gta-vc/wave-103.m4a", "duration": 3673}
+      ]
+    },
+    {
+      "id": "sa",
+      "title": "Grand Theft Auto: San Andreas",
+      "folder": "gta-sa",
+      "stations": [
+        {"id": "playback-fm", "name": "Playback FM", "file": "audio/gta-sa/playback-fm.m4a", "duration": 2867},
+        {"id": "k-rose", "name": "K-Rose", "file": "audio/gta-sa/k-rose.m4a", "duration": 2939},
+        {"id": "k-dst", "name": "K-DST", "file": "audio/gta-sa/k-dst.m4a", "duration": 4139},
+        {"id": "bounce-fm", "name": "Bounce FM", "file": "audio/gta-sa/bounce-fm.m4a", "duration": 4082},
+        {"id": "sf-ur", "name": "SF-UR", "file": "audio/gta-sa/sf-ur.m4a", "duration": 4085},
+        {"id": "radio-los-santos", "name": "Radio Los Santos", "file": "audio/gta-sa/radio-los-santos.m4a", "duration": 3821},
+        {"id": "radio-x", "name": "Radio X", "file": "audio/gta-sa/radio-x.m4a", "duration": 3469},
+        {"id": "csr-103-9", "name": "CSR 103.9", "file": "audio/gta-sa/csr-103-9.m4a", "duration": 2871},
+        {"id": "k-jah-west", "name": "K-Jah West", "file": "audio/gta-sa/k-jah-west.m4a", "duration": 3654},
+        {"id": "master-sounds-98-3", "name": "Master Sounds 98.3", "file": "audio/gta-sa/master-sounds-98-3.m4a", "duration": 3954},
+        {"id": "wctr", "name": "WCTR", "file": "audio/gta-sa/wctr.m4a", "duration": 7534}
+      ]
+    },
+    {
+      "id": "lcs",
+      "title": "Grand Theft Auto: Liberty City Stories",
+      "folder": "gta-lcs",
+      "stations": [
+        {"id": "head-radio", "name": "Head Radio", "file": "audio/gta-lcs/head-radio.m4a", "duration": 1597},
+        {"id": "double-clef-fm", "name": "Double Clef FM", "file": "audio/gta-lcs/double-clef-fm.m4a", "duration": 1593},
+        {"id": "k-jah", "name": "K-Jah", "file": "audio/gta-lcs/k-jah.m4a", "duration": 2091},
+        {"id": "rise-fm", "name": "Rise FM", "file": "audio/gta-lcs/rise-fm.m4a", "duration": 2541},
+        {"id": "lips-106", "name": "Lips 106", "file": "audio/gta-lcs/lips-106.m4a", "duration": 1679},
+        {"id": "radio-del-mundo", "name": "Radio Del Mundo", "file": "audio/gta-lcs/radio-del-mundo.m4a", "duration": 2017},
+        {"id": "msx-98", "name": "MSX 98", "file": "audio/gta-lcs/msx-98.m4a", "duration": 2329},
+        {"id": "flashback-fm", "name": "Flashback FM", "file": "audio/gta-lcs/flashback-fm.m4a", "duration": 1738},
+        {"id": "the-liberty-jam", "name": "The Liberty Jam", "file": "audio/gta-lcs/the-liberty-jam.m4a", "duration": 2856},
+        {"id": "lcfr", "name": "LCFR", "file": "audio/gta-lcs/lcfr.m4a", "duration": 3015}
+      ]
+    },
+    {
+      "id": "vcs",
+      "title": "Grand Theft Auto: Vice City Stories",
+      "folder": "gta-vcs",
+      "stations": [
+        {"id": "flash-fm", "name": "Flash FM", "file": "audio/gta-vcs/flash-fm.m4a", "duration": 3890},
+        {"id": "v-rock", "name": "V-Rock", "file": "audio/gta-vcs/v-rock.m4a", "duration": 3580},
+        {"id": "paradise-fm", "name": "Paradise FM", "file": "audio/gta-vcs/paradise-fm.m4a", "duration": 2477},
+        {"id": "vcfl", "name": "VCFL", "file": "audio/gta-vcs/vcfl.m4a", "duration": 2086},
+        {"id": "radio-espantoso", "name": "Radio Espantoso", "file": "audio/gta-vcs/radio-espantoso.m4a", "duration": 1832},
+        {"id": "emotion-98-3", "name": "Emotion 98.3", "file": "audio/gta-vcs/emotion-98-3.m4a", "duration": 4147},
+        {"id": "wave-103", "name": "Wave 103", "file": "audio/gta-vcs/wave-103.m4a", "duration": 3600},
+        {"id": "fresh-105-fm", "name": "Fresh 105 FM", "file": "audio/gta-vcs/fresh-105-fm.m4a", "duration": 1784},
+        {"id": "vcpr", "name": "VCPR", "file": "audio/gta-vcs/vcpr.m4a", "duration": 3899}
+      ]
+    },
+    {
+      "id": "iv",
+      "title": "Grand Theft Auto IV",
+      "folder": "gta-iv",
+      "stations": [
+        {"id": "the-vibe-98-8", "name": "The Vibe 98.8", "file": "audio/gta-iv/the-vibe-98-8.m4a", "duration": 5557},
+        {"id": "liberty-rock-radio", "name": "Liberty Rock Radio 97.8", "file": "audio/gta-iv/liberty-rock-radio.m4a", "duration": 17294, "skip": [[10464,14872],[14985,17294]]},
+        {"id": "radio-broker", "name": "Radio Broker", "file": "audio/gta-iv/radio-broker.m4a", "duration": 7839},
+        {"id": "the-journey", "name": "The Journey", "file": "audio/gta-iv/the-journey.m4a", "duration": 1772},
+        {"id": "massive-b", "name": "Massive B Soundsystem 96.9", "file": "audio/gta-iv/massive-b.m4a", "duration": 1959},
+        {"id": "k109-the-studio", "name": "K109 The Studio", "file": "audio/gta-iv/k109-the-studio.m4a", "duration": 10812},
+        {"id": "wktt", "name": "WKTT Radio", "file": "audio/gta-iv/wktt.m4a", "duration": 5122},
+        {"id": "liberty-city-hardcore", "name": "Liberty City Hardcore", "file": "audio/gta-iv/liberty-city-hardcore.m4a", "duration": 4105},
+        {"id": "the-beat-102-7", "name": "The Beat 102.7", "file": "audio/gta-iv/the-beat-102-7.m4a", "duration": 8419},
+        {"id": "jazz-nation-radio", "name": "Jazz Nation Radio 108.5", "file": "audio/gta-iv/jazz-nation-radio.m4a", "duration": 2360, "skip": [[2170,2360]]},
+        {"id": "electro-choc", "name": "Electro-Choc", "file": "audio/gta-iv/electro-choc.m4a", "duration": 4811},
+        {"id": "san-juan-sounds", "name": "San Juan Sounds", "file": "audio/gta-iv/san-juan-sounds.m4a", "duration": 3942},
+        {"id": "the-classics-104-1", "name": "The Classics 104.1", "file": "audio/gta-iv/the-classics-104-1.m4a", "duration": 2723},
+        {"id": "if99", "name": "IF99 International Funk", "file": "audio/gta-iv/if99.m4a", "duration": 3412},
+        {"id": "tuff-gong-radio", "name": "Tuff Gong Radio", "file": "audio/gta-iv/tuff-gong-radio.m4a", "duration": 2828, "skip": [[2374,2828]]},
+        {"id": "fusion-fm", "name": "Fusion FM", "file": "audio/gta-iv/fusion-fm.m4a", "duration": 2709},
+        {"id": "vladivostok-fm", "name": "Vladivostok FM", "file": "audio/gta-iv/vladivostok-fm.m4a", "duration": 9880},
+        {"id": "plr", "name": "Public Liberty Radio", "file": "audio/gta-iv/plr.m4a", "duration": 3043},
+        {"id": "integrity-2-0", "name": "Integrity 2.0", "file": "audio/gta-iv/integrity-2-0.m4a", "duration": 3290},
+        {"id": "vice-city-fm", "name": "Vice City FM", "file": "audio/gta-iv/vice-city-fm.m4a", "duration": 8655, "skip": [[6618,8655]]},
+        {"id": "ramjam-fm", "name": "RamJam FM", "file": "audio/gta-iv/ramjam-fm.m4a", "duration": 2914},
+        {"id": "self-actualization-fm", "name": "Self-Actualization FM", "file": "audio/gta-iv/self-actualization-fm.m4a", "duration": 4966}
+      ]
+    },
+    {
+      "id": "ctw",
+      "title": "Grand Theft Auto: Chinatown Wars",
+      "folder": "gta-ctw",
+      "stations": [
+        {"id": "sinowav-fm", "name": "Sinowav FM", "file": "audio/gta-ctw/sinowav-fm.m4a", "duration": 785},
+        {"id": "dfa", "name": "DFA", "file": "audio/gta-ctw/dfa.m4a", "duration": 918},
+        {"id": "turntables-on-the-hudson", "name": "Turntables on the Hudson", "file": "audio/gta-ctw/turntables-on-the-hudson.m4a", "duration": 960},
+        {"id": "tortoise", "name": "Tortoise", "file": "audio/gta-ctw/tortoise.m4a", "duration": 1034},
+        {"id": "anvil", "name": "Anvil", "file": "audio/gta-ctw/anvil.m4a", "duration": 1097},
+        {"id": "truth-and-soul", "name": "Truth & Soul", "file": "audio/gta-ctw/truth-and-soul.m4a", "duration": 1072},
+        {"id": "dj-khalil", "name": "DJ Khalil", "file": "audio/gta-ctw/dj-khalil.m4a", "duration": 956},
+        {"id": "prairie-cartel", "name": "Prairie Cartel", "file": "audio/gta-ctw/prairie-cartel.m4a", "duration": 954},
+        {"id": "deadmau5", "name": "Deadmau5", "file": "audio/gta-ctw/deadmau5.m4a", "duration": 634},
+        {"id": "ticklah", "name": "Ticklah", "file": "audio/gta-ctw/ticklah.m4a", "duration": 878},
+        {"id": "alchemist", "name": "Alchemist", "file": "audio/gta-ctw/alchemist.m4a", "duration": 578}
+      ]
+    },
+    {
+      "id": "v",
+      "title": "Grand Theft Auto V",
+      "folder": "gta-v",
+      "stations": [
+        {"id": "los-santos-rock-radio", "name": "Los Santos Rock Radio", "file": "audio/gta-v/los-santos-rock-radio.m4a", "duration": 16960},
+        {"id": "non-stop-pop-fm", "name": "Non-Stop-Pop FM", "file": "audio/gta-v/non-stop-pop-fm.m4a", "duration": 13879},
+        {"id": "radio-los-santos", "name": "Radio Los Santos", "file": "audio/gta-v/radio-los-santos.m4a", "duration": 21385},
+        {"id": "channel-x", "name": "Channel X", "file": "audio/gta-v/channel-x.m4a", "duration": 5510, "skip": [[2741,5510]]},
+        {"id": "wctr", "name": "West Coast Talk Radio", "file": "audio/gta-v/wctr.m4a", "duration": 5816},
+        {"id": "rebel-radio", "name": "Rebel Radio", "file": "audio/gta-v/rebel-radio.m4a", "duration": 4959, "skip": [[3099,4959]]},
+        {"id": "soulwax-fm", "name": "Soulwax FM", "file": "audio/gta-v/soulwax-fm.m4a", "duration": 3260},
+        {"id": "east-los-fm", "name": "East Los FM", "file": "audio/gta-v/east-los-fm.m4a", "duration": 2703},
+        {"id": "west-coast-classics", "name": "West Coast Classics", "file": "audio/gta-v/west-coast-classics.m4a", "duration": 15513},
+        {"id": "blaine-county-radio", "name": "Blaine County Radio", "file": "audio/gta-v/blaine-county-radio.m4a", "duration": 4892},
+        {"id": "blue-ark", "name": "Blue Ark", "file": "audio/gta-v/blue-ark.m4a", "duration": 8134},
+        {"id": "worldwide-fm", "name": "Worldwide FM", "file": "audio/gta-v/worldwide-fm.m4a", "duration": 18463},
+        {"id": "flylo-fm", "name": "FlyLo FM", "file": "audio/gta-v/flylo-fm.m4a", "duration": 7770},
+        {"id": "the-lowdown-91-1", "name": "The Lowdown 91.1", "file": "audio/gta-v/the-lowdown-91-1.m4a", "duration": 8540},
+        {"id": "radio-mirror-park", "name": "Radio Mirror Park", "file": "audio/gta-v/radio-mirror-park.m4a", "duration": 12774},
+        {"id": "space-103-2", "name": "Space 103.2", "file": "audio/gta-v/space-103-2.m4a", "duration": 11299},
+        {"id": "vinewood-boulevard-radio", "name": "Vinewood Boulevard Radio", "file": "audio/gta-v/vinewood-boulevard-radio.m4a", "duration": 5537},
+        {"id": "the-lab", "name": "The Lab", "file": "audio/gta-v/the-lab.m4a", "duration": 3457},
+        {"id": "blonded-los-santos", "name": "blonded Los Santos 97.8 FM", "file": "audio/gta-v/blonded-los-santos.m4a", "duration": 6140},
+        {"id": "los-santos-underground-radio", "name": "Los Santos Underground Radio", "file": "audio/gta-v/los-santos-underground-radio.m4a", "duration": 16735},
+        {"id": "ifruit-radio", "name": "iFruit Radio", "file": "audio/gta-v/ifruit-radio.m4a", "duration": 5202},
+        {"id": "still-slipping", "name": "Still Slipping Los Santos", "file": "audio/gta-v/still-slipping.m4a", "duration": 4365},
+        {"id": "kult-fm", "name": "Kult FM 99.1", "file": "audio/gta-v/kult-fm.m4a", "duration": 8412},
+        {"id": "music-locker", "name": "The Music Locker", "file": "audio/gta-v/music-locker.m4a", "duration": 27246},
+        {"id": "motomami", "name": "MOTOMAMI Los Santos", "file": "audio/gta-v/motomami.m4a", "duration": 11760}
+      ]
+    },
+    {
+      "id": "vi",
+      "title": "Grand Theft Auto VI",
+      "folder": "gta-vi",
+      "stations": [
+        {"id": "flash-fm", "name": "Flash FM", "file": "audio/gta-vi/flash-fm.m4a", "duration": 19645},
+        {"id": "cocoteo-fm", "name": "Cocoteo FM", "file": "audio/gta-vi/cocoteo-fm.m4a", "duration": 6205},
+        {"id": "dirty-south-classics", "name": "Dirty South Classics", "file": "audio/gta-vi/dirty-south-classics.m4a", "duration": 10075},
+        {"id": "back-country-radio", "name": "Back Country Radio", "file": "audio/gta-vi/back-country-radio.m4a", "duration": 4984},
+        {"id": "afrobank-fm", "name": "AfroBank FM", "file": "audio/gta-vi/afrobank-fm.m4a", "duration": 8402},
+        {"id": "the-chamber-106-6", "name": "The Chamber 106.6", "file": "audio/gta-vi/the-chamber-106-6.m4a", "duration": 6641},
+        {"id": "vice-city-fm", "name": "Vice City FM", "file": "audio/gta-vi/vice-city-fm.m4a", "duration": 22136},
+        {"id": "v-rock", "name": "V-Rock", "file": "audio/gta-vi/v-rock.m4a", "duration": 19235},
+        {"id": "emotion-98-3", "name": "Emotion 98.3", "file": "audio/gta-vi/emotion-98-3.m4a", "duration": 10126},
+        {"id": "vcrr", "name": "VCRR", "file": "audio/gta-vi/vcrr.m4a", "duration": 16107},
+        {"id": "honey-fm", "name": "Honey FM", "file": "audio/gta-vi/honey-fm.m4a", "duration": 19777},
+        {"id": "stockyard-fm", "name": "Stockyard FM", "file": "audio/gta-vi/stockyard-fm.m4a", "duration": 9492},
+        {"id": "worldwide-fm", "name": "Worldwide FM", "file": "audio/gta-vi/worldwide-fm.m4a", "duration": 7232},
+        {"id": "circoloco-records-radio", "name": "CircoLoco Records Radio", "file": "audio/gta-vi/circoloco-records-radio.m4a", "duration": 6478},
+        {"id": "kaleidoscope-fm", "name": "Kaleidoscope FM", "file": "audio/gta-vi/kaleidoscope-fm.m4a", "duration": 5265},
+        {"id": "radio-la-ola", "name": "Radio La Ola", "file": "audio/gta-vi/radio-la-ola.m4a", "duration": 7852},
+        {"id": "radio-on-u", "name": "Radio On-U", "file": "audio/gta-vi/radio-on-u.m4a", "duration": 3005},
+        {"id": "gloriana-blues-radio", "name": "Gloriana Blues Radio", "file": "audio/gta-vi/gloriana-blues-radio.m4a", "duration": 4834},
+        {"id": "leonida-jazz-radio", "name": "Leonida Jazz Radio", "file": "audio/gta-vi/leonida-jazz-radio.m4a", "duration": 10784},
+        {"id": "symphony-fm", "name": "Symphony FM", "file": "audio/gta-vi/symphony-fm.m4a", "duration": 8230},
+        {"id": "the-vault-radio", "name": "The Vault Radio", "file": "audio/gta-vi/the-vault-radio.m4a", "duration": 5015},
+        {"id": "wktt", "name": "WKTT", "file": "audio/gta-vi/wktt.m4a", "duration": 6306},
+        {"id": "the-wipe", "name": "The Wipe", "file": "audio/gta-vi/the-wipe.m4a", "duration": 12019}
+      ]
+    }
+  ]
+}

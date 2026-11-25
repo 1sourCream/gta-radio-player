@@ -1,0 +1,379 @@
+/**
+ * Audio plays from your own files (see README: where the files go) through plain <audio>
+ * elements. That keeps playing with the screen off or locked on phones, and shows on the lock
+ * screen through the Media Session API. The music is never routed through Web Audio: iOS can
+ * suspend an AudioContext when the screen locks.
+ *
+ * Two elements take turns: a new station loads on the spare one while the old one keeps playing,
+ * and they swap the moment the new one sounds. With the screen locked that means no silent gap and
+ * the lock-screen player never disappears between stations.
+ *
+ * A station whose file will not load (missing, 403, not a playable file) reports onMissing, and
+ * main.ts says so on screen. Every other station keeps working.
+ */
+import { catchUp } from './audio-math';
+
+/** How long a station may take to start before we call it blocked by the browser. */
+const BLOCKED_MS = 7000;
+/** Waiting for data this long mid-play means the connection is stuck: reload at the live moment. */
+const STALL_MS = 10000;
+
+export interface PlayerEvents {
+  onPlaying: () => void;
+  /** The current station's file could not be loaded: it is missing, forbidden or not playable. */
+  onMissing: (url: string) => void;
+  /** Playback was asked for but never started: the browser wants a tap first. */
+  onBlocked: () => void;
+  /**
+   * The audio fell behind the shared clock (it was paused by the system, the network dropped or
+   * it stalled). Tune the current station again at its live moment.
+   */
+  onStale: () => void;
+}
+
+interface Current {
+  url: string;
+  start: number;
+  /** performance.now() when tune() was called, to catch up on the clock while the file loads. */
+  at: number;
+}
+
+/** The element of the current station (possibly still loading). */
+let audio: HTMLAudioElement | null = null;
+/** The previous station's element, kept playing until `audio` sounds. */
+let outgoing: HTMLAudioElement | null = null;
+const elements: HTMLAudioElement[] = [];
+let events: PlayerEvents | null = null;
+let current: Current | null = null;
+/** The current station's file failed to load. */
+let missing = false;
+let volume = 100;
+let muted = false;
+let faded = false;
+let metadata = false;
+let playedSinceTune = false;
+/** Paused on purpose (lock screen pause button): do not resume by ourselves. */
+let userPaused = false;
+/** The next tune must load the file again even if it is the same one (after a stall or network error). */
+let forceReload = false;
+let retries = 0;
+let fadeTimer = 0;
+let watchdog = 0;
+let stallTimer = 0;
+let retryTimer = 0;
+
+const setPlaybackState = (s: MediaSessionPlaybackState): void => {
+  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = s;
+};
+
+/** iOS ignores volume (it is read-only there); setting it must never throw. */
+function setElementVolume(v: number): void {
+  if (!audio) return;
+  try {
+    audio.volume = Math.max(0, Math.min(1, v / 100));
+  } catch {
+    /* read-only */
+  }
+}
+
+function fadeIn(): void {
+  window.clearInterval(fadeTimer);
+  // In the background (screen locked, another app) the browser runs timers once a second or
+  // less, so a 40 ms fade would leave the new station silent for seconds or minutes. Go straight
+  // to full volume there.
+  if (document.hidden) {
+    setElementVolume(volume);
+    return;
+  }
+  let v = 0;
+  setElementVolume(0);
+  fadeTimer = window.setInterval(() => {
+    v = Math.min(volume, v + volume / 8);
+    setElementVolume(v);
+    if (v >= volume) window.clearInterval(fadeTimer);
+  }, 40);
+}
+
+function clearTimers(): void {
+  window.clearTimeout(watchdog);
+  window.clearTimeout(stallTimer);
+  window.clearTimeout(retryTimer);
+}
+
+/** Ask main.ts for the live moment again, loading the file afresh. */
+function reload(): void {
+  if (!current || missing || userPaused) return;
+  forceReload = true;
+  events?.onStale();
+}
+
+export function initPlayer(ev: PlayerEvents, audioBase: string): void {
+  events = ev;
+
+  // Audio on another host (VITE_AUDIO_BASE_URL): open the connection while the page loads.
+  try {
+    const origin = new URL(audioBase, location.href).origin;
+    if (origin !== location.origin) {
+      const link = document.createElement('link');
+      link.rel = 'preconnect';
+      link.href = origin;
+      document.head.append(link);
+    }
+  } catch {
+    /* not a URL: the file requests will fail and say so */
+  }
+
+  for (let i = 0; i < 2; i++) {
+    const el = document.createElement('audio');
+    el.preload = 'auto';
+    el.setAttribute('playsinline', '');
+    el.className = 'player-audio';
+    document.body.append(el);
+    elements.push(el);
+    listen(el, ev);
+  }
+  audio = elements[0];
+  audio.id = 'audio';
+
+  window.addEventListener('online', () => {
+    const a = audio;
+    if (a && current && !missing && (a.paused || a.error)) reload();
+  });
+
+  // The system paused us while the page was away (a call, another app's audio, a long lock on
+  // some phones): coming back resumes at the live moment, like a real radio.
+  document.addEventListener('visibilitychange', () => {
+    const a = audio;
+    if (!a || document.visibilityState !== 'visible' || !current || missing || userPaused) return;
+    if (a.paused || a.error) reload();
+  });
+}
+
+/** Stop an element and drop its file. */
+function release(el: HTMLAudioElement): void {
+  el.pause();
+  el.removeAttribute('src');
+  delete el.dataset.url;
+  el.load();
+  el.muted = muted;
+}
+
+/** The current element is the one tests and the debug box read: keep the id on it. */
+function setCurrentElement(el: HTMLAudioElement): void {
+  for (const e of elements) if (e !== el && e.id === 'audio') e.removeAttribute('id');
+  el.id = 'audio';
+  audio = el;
+}
+
+/** The new station is sounding (or has failed): the old one can go. */
+function finishHandoff(): void {
+  if (!outgoing) return;
+  const o = outgoing;
+  outgoing = null;
+  release(o);
+}
+
+/** Events of one element; only the current station's element acts on them. */
+function listen(a: HTMLAudioElement, ev: PlayerEvents): void {
+  const mine = (): boolean => a === audio;
+
+  a.addEventListener('loadedmetadata', () => {
+    if (!mine()) return;
+    metadata = true;
+    if (!current) return;
+    // Start at the live second: the requested one plus however long the file took to arrive.
+    const target = catchUp(current.start, performance.now() - current.at, a.duration, true);
+    if (Math.abs(a.currentTime - target) > 1) a.currentTime = target;
+  });
+
+  a.addEventListener('playing', () => {
+    if (!mine() || !current) return;
+    finishHandoff();
+    clearTimers();
+    playedSinceTune = true;
+    retries = 0;
+    // Fade in when a station starts, not after every rebuffer.
+    if (!faded) {
+      faded = true;
+      fadeIn();
+    }
+    setPlaybackState('playing');
+    ev.onPlaying();
+  });
+
+  a.addEventListener('waiting', () => {
+    if (!mine() || !current) return;
+    window.clearTimeout(stallTimer);
+    stallTimer = window.setTimeout(() => {
+      if (mine() && current && a.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) reload();
+    }, STALL_MS);
+  });
+
+  a.addEventListener('pause', () => {
+    // The old station stopping during a handoff is not the radio pausing.
+    if (mine() && current) setPlaybackState('paused');
+  });
+
+  a.addEventListener('error', () => {
+    if (!mine() || !current || !a.getAttribute('src')) return;
+    const code = a.error?.code;
+    // Never got as far as the file's header: it is missing, forbidden or not playable.
+    // Offline is different: the file may be fine, so wait for the network to come back.
+    if (!metadata && (code === MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED || navigator.onLine)) {
+      missing = true;
+      clearTimers();
+      finishHandoff();
+      setPlaybackState('none');
+      ev.onMissing(current.url);
+      return;
+    }
+    // The connection dropped mid-play: try again at the live moment, backing off up to 30 s.
+    window.clearTimeout(retryTimer);
+    retryTimer = window.setTimeout(reload, Math.min(30000, 2000 * 2 ** retries++));
+  });
+}
+
+/**
+ * Play the file at `url` from `startSeconds`, looping like a radio station. Synchronous up to
+ * play(), so it counts as the user's tap.
+ */
+export function tune(url: string, startSeconds: number): void {
+  if (!audio || !events) return;
+  clearTimers();
+  userPaused = false;
+  playedSinceTune = false;
+  const wasPlaying = !!current && !missing;
+  missing = false;
+  current = { url, start: startSeconds, at: performance.now() };
+  let a = audio;
+  const same = !forceReload && a.dataset.url === url && !a.error && a.readyState >= HTMLMediaElement.HAVE_METADATA;
+  forceReload = false;
+  // Another station is sounding: load the new one on the spare element and let the old one play on
+  // until the new one starts (finishHandoff). A second switch while one is still loading loads the
+  // newer station on that same spare element.
+  if (!same && wasPlaying && !a.paused && a.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) {
+    if (outgoing) release(outgoing);
+    outgoing = a;
+    const spare = elements.find((el) => el !== a);
+    if (spare) {
+      setCurrentElement(spare);
+      a = spare;
+    }
+    // In the foreground the static covers the switch, so the old station goes quiet at once.
+    if (!document.hidden) outgoing.muted = true;
+  }
+  a.loop = true;
+  if (same) {
+    // Already loaded (resume, or back at the live moment): just move to the right second.
+    if (a.paused) {
+      faded = false;
+      setElementVolume(document.hidden ? volume : 0);
+    }
+    a.currentTime = catchUp(startSeconds, 0, a.duration, true);
+  } else {
+    metadata = false;
+    faded = false;
+    setElementVolume(document.hidden ? volume : 0);
+    a.dataset.url = url;
+    // The fragment starts the download at the live second instead of the beginning of the file.
+    a.src = `${url}#t=${Math.max(0, Math.floor(startSeconds))}`;
+  }
+  // Keep the lock screen / notification showing this as playing while the new file loads, so the
+  // system doesn't drop the session between stations.
+  setPlaybackState('playing');
+  play();
+  watch();
+}
+
+function play(): void {
+  const a = audio;
+  const url = current?.url;
+  if (!a || !url) return;
+  a.play().catch((e: unknown) => {
+    if (current?.url !== url || a !== audio || missing) return;
+    if ((e as DOMException)?.name !== 'NotAllowedError') return; // a newer src, a broken file: handled elsewhere
+    // Some browsers (iOS with the screen locked) only let the element that was already playing
+    // start: switch on that one instead.
+    if (outgoing) {
+      const o = outgoing;
+      outgoing = null;
+      release(a);
+      setCurrentElement(o);
+      o.muted = muted;
+      forceReload = true;
+      events?.onStale();
+      return;
+    }
+    // Autoplay policy: needs a tap.
+    events?.onBlocked();
+  });
+}
+
+// Some in-app browsers never settle the play() request at all. If nothing has played after a
+// few seconds and the element is still paused, treat it like a refusal.
+function watch(): void {
+  window.clearTimeout(watchdog);
+  const url = current?.url;
+  watchdog = window.setTimeout(() => {
+    const a = audio;
+    if (!a || !current || current.url !== url || missing || playedSinceTune || userPaused) return;
+    if (a.paused && !a.error) events?.onBlocked();
+  }, BLOCKED_MS);
+}
+
+/** Ask the player to start again, e.g. after a tap, at the live moment. */
+export function retry(): void {
+  if (!current || missing) return;
+  userPaused = false;
+  events?.onStale();
+}
+
+/** Pause on purpose (lock screen pause). Playing again goes back to the live moment. */
+export function pause(): void {
+  if (!current) return;
+  userPaused = true;
+  clearTimers();
+  if (outgoing) release(outgoing);
+  outgoing = null;
+  audio?.pause();
+  setPlaybackState('paused');
+}
+
+export function stop(): void {
+  current = null;
+  missing = false;
+  clearTimers();
+  window.clearInterval(fadeTimer);
+  if (outgoing) release(outgoing);
+  outgoing = null;
+  audio?.pause();
+  setPlaybackState('none');
+}
+
+export function setMuted(m: boolean): void {
+  muted = m;
+  for (const el of elements) if (el !== outgoing || document.hidden) el.muted = m;
+}
+
+export function currentTime(): number | null {
+  if (!current || missing) return null;
+  return audio ? audio.currentTime : null;
+}
+
+/** Jump within the current recording, e.g. over a stretch that must not play. */
+export function seek(seconds: number): void {
+  if (current && !missing && audio) audio.currentTime = seconds;
+}
+
+export function isPlaying(): boolean {
+  if (!current || missing) return false;
+  return !!audio && !audio.paused && audio.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA;
+}
+
+/** What the current station is doing, for the debug box and tests. */
+export const source = (): 'file' | 'missing' | null => (current ? (missing ? 'missing' : 'file') : null);
+
+export function setVolume(v: number): void {
+  volume = Math.max(0, Math.min(100, v));
+  if (faded) setElementVolume(volume);
+}

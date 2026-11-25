@@ -1,0 +1,1847 @@
+{
+ "gta1": [
+  {
+   "src": "/loadscreens/gta1/01.webp",
+   "glow": "/loadscreens/gta1/01-glow.webp",
+   "soft": "/loadscreens/gta1/01-soft.webp",
+   "haze": "/loadscreens/gta1/01-haze.webp",
+   "w": 1684,
+   "h": 1190,
+   "edge": {
+    "r": "#110f07",
+    "t": "#080905"
+   }
+  },
+  {
+   "src": "/loadscreens/gta1/02.webp",
+   "glow": "/loadscreens/gta1/02-glow.webp",
+   "soft": "/loadscreens/gta1/02-soft.webp",
+   "haze": "/loadscreens/gta1/02-haze.webp",
+   "w": 1920,
+   "h": 1272,
+   "edge": {
+    "t": "#fdfdfc"
+   }
+  },
+  {
+   "src": "/loadscreens/gta1/03.webp",
+   "glow": "/loadscreens/gta1/03-glow.webp",
+   "soft": "/loadscreens/gta1/03-soft.webp",
+   "haze": "/loadscreens/gta1/03-haze.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  {
+   "src": "/loadscreens/gta1/04.webp",
+   "glow": "/loadscreens/gta1/04-glow.webp",
+   "soft": "/loadscreens/gta1/04-soft.webp",
+   "haze": "/loadscreens/gta1/04-haze.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  {
+   "src": "/loadscreens/gta1/05.webp",
+   "glow": "/loadscreens/gta1/05-glow.webp",
+   "soft": "/loadscreens/gta1/05-soft.webp",
+   "haze": "/loadscreens/gta1/05-haze.webp",
+   "w": 1920,
+   "h": 722
+  },
+  {
+   "src": "/loadscreens/gta1/06.webp",
+   "glow": "/loadscreens/gta1/06-glow.webp",
+   "soft": "/loadscreens/gta1/06-soft.webp",
+   "haze": "/loadscreens/gta1/06-haze.webp",
+   "w": 1280,
+   "h": 1580
+  },
+  {
+   "src": "/loadscreens/gta1/07.webp",
+   "glow": "/loadscreens/gta1/07-glow.webp",
+   "soft": "/loadscreens/gta1/07-soft.webp",
+   "haze": "/loadscreens/gta1/07-haze.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ ],
+ "london": [
+  {
+   "src": "/loadscreens/london/01.webp",
+   "glow": "/loadscreens/london/01-glow.webp",
+   "soft": "/loadscreens/london/01-soft.webp",
+   "haze": "/loadscreens/london/01-haze.webp",
+   "w": 1920,
+   "h": 2020
+  },
+  {
+   "src": "/loadscreens/london/02.webp",
+   "glow": "/loadscreens/london/02-glow.webp",
+   "soft": "/loadscreens/london/02-soft.webp",
+   "haze": "/loadscreens/london/02-haze.webp",
+   "w": 1280,
+   "h": 986,
+   "edge": {
+    "l": "#6c8b9a"
+   }
+  },
+  {
+   "src": "/loadscreens/london/03.webp",
+   "glow": "/loadscreens/london/03-glow.webp",
+   "soft": "/loadscreens/london/03-soft.webp",
+   "haze": "/loadscreens/london/03-haze.webp",
+   "w": 1920,
+   "h": 1916
+  },
+  {
+   "src": "/loadscreens/london/04.webp",
+   "glow": "/loadscreens/london/04-glow.webp",
+   "soft": "/loadscreens/london/04-soft.webp",
+   "haze": "/loadscreens/london/04-haze.webp",
+   "w": 1280,
+   "h": 908,
+   "edge": {
+    "r": "#6799cf"
+   }
+  },
+  {
+   "src": "/loadscreens/london/05.webp",
+   "glow": "/loadscreens/london/05-glow.webp",
+   "soft": "/loadscreens/london/05-soft.webp",
+   "haze": "/loadscreens/london/05-haze.webp",
+   "w": 1920,
+   "h": 2750,
+   "edge": {
+    "t": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/london/06.webp",
+   "glow": "/loadscreens/london/06-glow.webp",
+   "soft": "/loadscreens/london/06-soft.webp",
+   "haze": "/loadscreens/london/06-haze.webp",
+   "w": 1280,
+   "h": 1580
+  }
+ ],
+ "gta2": [
+  {
+   "src": "/loadscreens/gta2/01.webp",
+   "glow": "/loadscreens/gta2/01-glow.webp",
+   "soft": "/loadscreens/gta2/01-soft.webp",
+   "haze": "/loadscreens/gta2/01-haze.webp",
+   "w": 1920,
+   "h": 2172,
+   "edge": {
+    "t": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta2/02.webp",
+   "glow": "/loadscreens/gta2/02-glow.webp",
+   "soft": "/loadscreens/gta2/02-soft.webp",
+   "haze": "/loadscreens/gta2/02-haze.webp",
+   "w": 1280,
+   "h": 602
+  },
+  {
+   "src": "/loadscreens/gta2/03.webp",
+   "glow": "/loadscreens/gta2/03-glow.webp",
+   "soft": "/loadscreens/gta2/03-soft.webp",
+   "haze": "/loadscreens/gta2/03-haze.webp",
+   "w": 1634,
+   "h": 1314
+  },
+  {
+   "src": "/loadscreens/gta2/04.webp",
+   "glow": "/loadscreens/gta2/04-glow.webp",
+   "soft": "/loadscreens/gta2/04-soft.webp",
+   "haze": "/loadscreens/gta2/04-haze.webp",
+   "w": 1022,
+   "h": 646,
+   "edge": {
+    "r": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta2/05.webp",
+   "glow": "/loadscreens/gta2/05-glow.webp",
+   "soft": "/loadscreens/gta2/05-soft.webp",
+   "haze": "/loadscreens/gta2/05-haze.webp",
+   "w": 1280,
+   "h": 1650
+  },
+  {
+   "src": "/loadscreens/gta2/06.webp",
+   "glow": "/loadscreens/gta2/06-glow.webp",
+   "soft": "/loadscreens/gta2/06-soft.webp",
+   "haze": "/loadscreens/gta2/06-haze.webp",
+   "w": 1640,
+   "h": 1304
+  },
+  {
+   "src": "/loadscreens/gta2/07.webp",
+   "glow": "/loadscreens/gta2/07-glow.webp",
+   "soft": "/loadscreens/gta2/07-soft.webp",
+   "haze": "/loadscreens/gta2/07-haze.webp",
+   "w": 1280,
+   "h": 1580
+  },
+  {
+   "src": "/loadscreens/gta2/08.webp",
+   "glow": "/loadscreens/gta2/08-glow.webp",
+   "soft": "/loadscreens/gta2/08-soft.webp",
+   "haze": "/loadscreens/gta2/08-haze.webp",
+   "w": 1024,
+   "h": 800
+  },
+  {
+   "src": "/loadscreens/gta2/09.webp",
+   "glow": "/loadscreens/gta2/09-glow.webp",
+   "soft": "/loadscreens/gta2/09-soft.webp",
+   "haze": "/loadscreens/gta2/09-haze.webp",
+   "w": 1730,
+   "h": 1408,
+   "edge": {
+    "l": "#060809",
+    "r": "#080a0b",
+    "b": "#050a0b"
+   }
+  },
+  {
+   "src": "/loadscreens/gta2/10.webp",
+   "glow": "/loadscreens/gta2/10-glow.webp",
+   "soft": "/loadscreens/gta2/10-soft.webp",
+   "haze": "/loadscreens/gta2/10-haze.webp",
+   "w": 1280,
+   "h": 960,
+   "edge": {
+    "t": "#000000",
+    "b": "#000200"
+   }
+  }
+ ],
+ "gta3": [
+  {
+   "src": "/loadscreens/gta3/01.webp",
+   "glow": "/loadscreens/gta3/01-glow.webp",
+   "soft": "/loadscreens/gta3/01-soft.webp",
+   "haze": "/loadscreens/gta3/01-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#020202",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/02.webp",
+   "glow": "/loadscreens/gta3/02-glow.webp",
+   "soft": "/loadscreens/gta3/02-soft.webp",
+   "haze": "/loadscreens/gta3/02-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#010101",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/03.webp",
+   "glow": "/loadscreens/gta3/03-glow.webp",
+   "soft": "/loadscreens/gta3/03-soft.webp",
+   "haze": "/loadscreens/gta3/03-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/04.webp",
+   "glow": "/loadscreens/gta3/04-glow.webp",
+   "soft": "/loadscreens/gta3/04-soft.webp",
+   "haze": "/loadscreens/gta3/04-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/05.webp",
+   "glow": "/loadscreens/gta3/05-glow.webp",
+   "soft": "/loadscreens/gta3/05-soft.webp",
+   "haze": "/loadscreens/gta3/05-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "t": "#010101",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/06.webp",
+   "glow": "/loadscreens/gta3/06-glow.webp",
+   "soft": "/loadscreens/gta3/06-soft.webp",
+   "haze": "/loadscreens/gta3/06-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#020202",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/07.webp",
+   "glow": "/loadscreens/gta3/07-glow.webp",
+   "soft": "/loadscreens/gta3/07-soft.webp",
+   "haze": "/loadscreens/gta3/07-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/08.webp",
+   "glow": "/loadscreens/gta3/08-glow.webp",
+   "soft": "/loadscreens/gta3/08-soft.webp",
+   "haze": "/loadscreens/gta3/08-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#020202",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/09.webp",
+   "glow": "/loadscreens/gta3/09-glow.webp",
+   "soft": "/loadscreens/gta3/09-soft.webp",
+   "haze": "/loadscreens/gta3/09-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/10.webp",
+   "glow": "/loadscreens/gta3/10-glow.webp",
+   "soft": "/loadscreens/gta3/10-soft.webp",
+   "haze": "/loadscreens/gta3/10-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#010101",
+    "r": "#010101",
+    "t": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/11.webp",
+   "glow": "/loadscreens/gta3/11-glow.webp",
+   "soft": "/loadscreens/gta3/11-soft.webp",
+   "haze": "/loadscreens/gta3/11-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/12.webp",
+   "glow": "/loadscreens/gta3/12-glow.webp",
+   "soft": "/loadscreens/gta3/12-soft.webp",
+   "haze": "/loadscreens/gta3/12-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/13.webp",
+   "glow": "/loadscreens/gta3/13-glow.webp",
+   "soft": "/loadscreens/gta3/13-soft.webp",
+   "haze": "/loadscreens/gta3/13-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#000000",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/14.webp",
+   "glow": "/loadscreens/gta3/14-glow.webp",
+   "soft": "/loadscreens/gta3/14-soft.webp",
+   "haze": "/loadscreens/gta3/14-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/15.webp",
+   "glow": "/loadscreens/gta3/15-glow.webp",
+   "soft": "/loadscreens/gta3/15-soft.webp",
+   "haze": "/loadscreens/gta3/15-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#010101",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/16.webp",
+   "glow": "/loadscreens/gta3/16-glow.webp",
+   "soft": "/loadscreens/gta3/16-soft.webp",
+   "haze": "/loadscreens/gta3/16-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/17.webp",
+   "glow": "/loadscreens/gta3/17-glow.webp",
+   "soft": "/loadscreens/gta3/17-soft.webp",
+   "haze": "/loadscreens/gta3/17-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#010101",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/18.webp",
+   "glow": "/loadscreens/gta3/18-glow.webp",
+   "soft": "/loadscreens/gta3/18-soft.webp",
+   "haze": "/loadscreens/gta3/18-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#010101",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/19.webp",
+   "glow": "/loadscreens/gta3/19-glow.webp",
+   "soft": "/loadscreens/gta3/19-soft.webp",
+   "haze": "/loadscreens/gta3/19-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#000000",
+    "t": "#010101",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/20.webp",
+   "glow": "/loadscreens/gta3/20-glow.webp",
+   "soft": "/loadscreens/gta3/20-soft.webp",
+   "haze": "/loadscreens/gta3/20-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#020202",
+    "t": "#010101",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/21.webp",
+   "glow": "/loadscreens/gta3/21-glow.webp",
+   "soft": "/loadscreens/gta3/21-soft.webp",
+   "haze": "/loadscreens/gta3/21-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#020202",
+    "r": "#020202",
+    "b": "#010101"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/22.webp",
+   "glow": "/loadscreens/gta3/22-glow.webp",
+   "soft": "/loadscreens/gta3/22-soft.webp",
+   "haze": "/loadscreens/gta3/22-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#010101",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/gta3/23.webp",
+   "glow": "/loadscreens/gta3/23-glow.webp",
+   "soft": "/loadscreens/gta3/23-soft.webp",
+   "haze": "/loadscreens/gta3/23-haze.webp",
+   "w": 1440,
+   "h": 1080,
+   "edge": {
+    "l": "#000000",
+    "r": "#000000",
+    "b": "#000000"
+   }
+  }
+ ],
+ "vc": [
+  {
+   "src": "/loadscreens/vc/01.webp",
+   "glow": "/loadscreens/vc/01-glow.webp",
+   "soft": "/loadscreens/vc/01-soft.webp",
+   "haze": "/loadscreens/vc/01-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/02.webp",
+   "glow": "/loadscreens/vc/02-glow.webp",
+   "soft": "/loadscreens/vc/02-soft.webp",
+   "haze": "/loadscreens/vc/02-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "b": "#3b96c4"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/03.webp",
+   "glow": "/loadscreens/vc/03-glow.webp",
+   "soft": "/loadscreens/vc/03-soft.webp",
+   "haze": "/loadscreens/vc/03-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/04.webp",
+   "glow": "/loadscreens/vc/04-glow.webp",
+   "soft": "/loadscreens/vc/04-soft.webp",
+   "haze": "/loadscreens/vc/04-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/05.webp",
+   "glow": "/loadscreens/vc/05-glow.webp",
+   "soft": "/loadscreens/vc/05-soft.webp",
+   "haze": "/loadscreens/vc/05-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/06.webp",
+   "glow": "/loadscreens/vc/06-glow.webp",
+   "soft": "/loadscreens/vc/06-soft.webp",
+   "haze": "/loadscreens/vc/06-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/07.webp",
+   "glow": "/loadscreens/vc/07-glow.webp",
+   "soft": "/loadscreens/vc/07-soft.webp",
+   "haze": "/loadscreens/vc/07-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/08.webp",
+   "glow": "/loadscreens/vc/08-glow.webp",
+   "soft": "/loadscreens/vc/08-soft.webp",
+   "haze": "/loadscreens/vc/08-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/09.webp",
+   "glow": "/loadscreens/vc/09-glow.webp",
+   "soft": "/loadscreens/vc/09-soft.webp",
+   "haze": "/loadscreens/vc/09-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/10.webp",
+   "glow": "/loadscreens/vc/10-glow.webp",
+   "soft": "/loadscreens/vc/10-soft.webp",
+   "haze": "/loadscreens/vc/10-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#8293c8"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/11.webp",
+   "glow": "/loadscreens/vc/11-glow.webp",
+   "soft": "/loadscreens/vc/11-soft.webp",
+   "haze": "/loadscreens/vc/11-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/12.webp",
+   "glow": "/loadscreens/vc/12-glow.webp",
+   "soft": "/loadscreens/vc/12-soft.webp",
+   "haze": "/loadscreens/vc/12-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#9f005d"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/13.webp",
+   "glow": "/loadscreens/vc/13-glow.webp",
+   "soft": "/loadscreens/vc/13-soft.webp",
+   "haze": "/loadscreens/vc/13-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vc/14.webp",
+   "glow": "/loadscreens/vc/14-glow.webp",
+   "soft": "/loadscreens/vc/14-soft.webp",
+   "haze": "/loadscreens/vc/14-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#c54131",
+    "t": "#c33f30"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/15.webp",
+   "glow": "/loadscreens/vc/15-glow.webp",
+   "soft": "/loadscreens/vc/15-soft.webp",
+   "haze": "/loadscreens/vc/15-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#5e9eb8",
+    "r": "#5e9eb8",
+    "t": "#5d9db6"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/16.webp",
+   "glow": "/loadscreens/vc/16-glow.webp",
+   "soft": "/loadscreens/vc/16-soft.webp",
+   "haze": "/loadscreens/vc/16-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#5a92a8",
+    "t": "#5890a6"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/17.webp",
+   "glow": "/loadscreens/vc/17-glow.webp",
+   "soft": "/loadscreens/vc/17-soft.webp",
+   "haze": "/loadscreens/vc/17-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#52786b",
+    "r": "#52766c",
+    "t": "#50766a"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/18.webp",
+   "glow": "/loadscreens/vc/18-glow.webp",
+   "soft": "/loadscreens/vc/18-soft.webp",
+   "haze": "/loadscreens/vc/18-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#aab8de"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/19.webp",
+   "glow": "/loadscreens/vc/19-glow.webp",
+   "soft": "/loadscreens/vc/19-soft.webp",
+   "haze": "/loadscreens/vc/19-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#c7508c",
+    "r": "#c2508b",
+    "t": "#c54f8b"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/20.webp",
+   "glow": "/loadscreens/vc/20-glow.webp",
+   "soft": "/loadscreens/vc/20-soft.webp",
+   "haze": "/loadscreens/vc/20-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#9196a5",
+    "r": "#9196a4",
+    "t": "#9094a2"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/21.webp",
+   "glow": "/loadscreens/vc/21-glow.webp",
+   "soft": "/loadscreens/vc/21-soft.webp",
+   "haze": "/loadscreens/vc/21-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#dc83b3",
+    "r": "#dc83b3",
+    "t": "#da82b2"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/22.webp",
+   "glow": "/loadscreens/vc/22-glow.webp",
+   "soft": "/loadscreens/vc/22-soft.webp",
+   "haze": "/loadscreens/vc/22-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/23.webp",
+   "glow": "/loadscreens/vc/23-glow.webp",
+   "soft": "/loadscreens/vc/23-soft.webp",
+   "haze": "/loadscreens/vc/23-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "b": "#000000"
+   }
+  },
+  {
+   "src": "/loadscreens/vc/24.webp",
+   "glow": "/loadscreens/vc/24-glow.webp",
+   "soft": "/loadscreens/vc/24-soft.webp",
+   "haze": "/loadscreens/vc/24-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "r": "#00517c",
+    "b": "#00507b"
+   }
+  }
+ ],
+ "lcs": [
+  {
+   "src": "/loadscreens/lcs/01.webp",
+   "glow": "/loadscreens/lcs/01-glow.webp",
+   "soft": "/loadscreens/lcs/01-soft.webp",
+   "haze": "/loadscreens/lcs/01-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#210807"
+   }
+  },
+  {
+   "src": "/loadscreens/lcs/02.webp",
+   "glow": "/loadscreens/lcs/02-glow.webp",
+   "soft": "/loadscreens/lcs/02-soft.webp",
+   "haze": "/loadscreens/lcs/02-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/lcs/03.webp",
+   "glow": "/loadscreens/lcs/03-glow.webp",
+   "soft": "/loadscreens/lcs/03-soft.webp",
+   "haze": "/loadscreens/lcs/03-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#221c20"
+   }
+  },
+  {
+   "src": "/loadscreens/lcs/04.webp",
+   "glow": "/loadscreens/lcs/04-glow.webp",
+   "soft": "/loadscreens/lcs/04-soft.webp",
+   "haze": "/loadscreens/lcs/04-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/lcs/05.webp",
+   "glow": "/loadscreens/lcs/05-glow.webp",
+   "soft": "/loadscreens/lcs/05-soft.webp",
+   "haze": "/loadscreens/lcs/05-haze.webp",
+   "w": 1280,
+   "h": 720,
+   "edge": {
+    "l": "#332f20"
+   }
+  },
+  {
+   "src": "/loadscreens/lcs/06.webp",
+   "glow": "/loadscreens/lcs/06-glow.webp",
+   "soft": "/loadscreens/lcs/06-soft.webp",
+   "haze": "/loadscreens/lcs/06-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/lcs/07.webp",
+   "glow": "/loadscreens/lcs/07-glow.webp",
+   "soft": "/loadscreens/lcs/07-soft.webp",
+   "haze": "/loadscreens/lcs/07-haze.webp",
+   "w": 1280,
+   "h": 720,
+   "edge": {
+    "l": "#1b1107"
+   }
+  },
+  {
+   "src": "/loadscreens/lcs/08.webp",
+   "glow": "/loadscreens/lcs/08-glow.webp",
+   "soft": "/loadscreens/lcs/08-soft.webp",
+   "haze": "/loadscreens/lcs/08-haze.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "/loadscreens/lcs/09.webp",
+   "glow": "/loadscreens/lcs/09-glow.webp",
+   "soft": "/loadscreens/lcs/09-soft.webp",
+   "haze": "/loadscreens/lcs/09-haze.webp",
+   "w": 1280,
+   "h": 718,
+   "edge": {
+    "r": "#161616",
+    "t": "#151515"
+   }
+  }
+ ],
+ "vcs": [
+  {
+   "src": "/loadscreens/vcs/01.webp",
+   "glow": "/loadscreens/vcs/01-glow.webp",
+   "soft": "/loadscreens/vcs/01-soft.webp",
+   "haze": "/loadscreens/vcs/01-haze.webp",
+   "w": 1500,
+   "h": 948
+  },
+  {
+   "src": "/loadscreens/vcs/02.webp",
+   "glow": "/loadscreens/vcs/02-glow.webp",
+   "soft": "/loadscreens/vcs/02-soft.webp",
+   "haze": "/loadscreens/vcs/02-haze.webp",
+   "w": 1280,
+   "h": 842
+  },
+  {
+   "src": "/loadscreens/vcs/03.webp",
+   "glow": "/loadscreens/vcs/03-glow.webp",
+   "soft": "/loadscreens/vcs/03-soft.webp",
+   "haze": "/loadscreens/vcs/03-haze.webp",
+   "w": 1920,
+   "h": 1162
+  },
+  {
+   "src": "/loadscreens/vcs/04.webp",
+   "glow": "/loadscreens/vcs/04-glow.webp",
+   "soft": "/loadscreens/vcs/04-soft.webp",
+   "haze": "/loadscreens/vcs/04-haze.webp",
+   "w": 1000,
+   "h": 1072
+  },
+  {
+   "src": "/loadscreens/vcs/05.webp",
+   "glow": "/loadscreens/vcs/05-glow.webp",
+   "soft": "/loadscreens/vcs/05-soft.webp",
+   "haze": "/loadscreens/vcs/05-haze.webp",
+   "w": 1000,
+   "h": 504
+  },
+  {
+   "src": "/loadscreens/vcs/06.webp",
+   "glow": "/loadscreens/vcs/06-glow.webp",
+   "soft": "/loadscreens/vcs/06-soft.webp",
+   "haze": "/loadscreens/vcs/06-haze.webp",
+   "w": 1694,
+   "h": 2048,
+   "edge": {
+    "t": "#f07e91"
+   }
+  },
+  {
+   "src": "/loadscreens/vcs/07.webp",
+   "glow": "/loadscreens/vcs/07-glow.webp",
+   "soft": "/loadscreens/vcs/07-soft.webp",
+   "haze": "/loadscreens/vcs/07-haze.webp",
+   "w": 1000,
+   "h": 760
+  },
+  {
+   "src": "/loadscreens/vcs/08.webp",
+   "glow": "/loadscreens/vcs/08-glow.webp",
+   "soft": "/loadscreens/vcs/08-soft.webp",
+   "haze": "/loadscreens/vcs/08-haze.webp",
+   "w": 1280,
+   "h": 1028,
+   "edge": {
+    "t": "#cce9e1"
+   }
+  },
+  {
+   "src": "/loadscreens/vcs/09.webp",
+   "glow": "/loadscreens/vcs/09-glow.webp",
+   "soft": "/loadscreens/vcs/09-soft.webp",
+   "haze": "/loadscreens/vcs/09-haze.webp",
+   "w": 1280,
+   "h": 1498
+  },
+  {
+   "src": "/loadscreens/vcs/10.webp",
+   "glow": "/loadscreens/vcs/10-glow.webp",
+   "soft": "/loadscreens/vcs/10-soft.webp",
+   "haze": "/loadscreens/vcs/10-haze.webp",
+   "w": 1000,
+   "h": 1260
+  }
+ ],
+ "sa": [
+  {
+   "src": "/loadscreens/sa/01.webp",
+   "glow": "/loadscreens/sa/01-glow.webp",
+   "soft": "/loadscreens/sa/01-soft.webp",
+   "haze": "/loadscreens/sa/01-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#e4ded3"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/02.webp",
+   "glow": "/loadscreens/sa/02-glow.webp",
+   "soft": "/loadscreens/sa/02-soft.webp",
+   "haze": "/loadscreens/sa/02-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#c6e7b0"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/03.webp",
+   "glow": "/loadscreens/sa/03-glow.webp",
+   "soft": "/loadscreens/sa/03-soft.webp",
+   "haze": "/loadscreens/sa/03-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "r": "#959079"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/04.webp",
+   "glow": "/loadscreens/sa/04-glow.webp",
+   "soft": "/loadscreens/sa/04-soft.webp",
+   "haze": "/loadscreens/sa/04-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#f9e5aa",
+    "t": "#f7e4a8"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/05.webp",
+   "glow": "/loadscreens/sa/05-glow.webp",
+   "soft": "/loadscreens/sa/05-soft.webp",
+   "haze": "/loadscreens/sa/05-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#c3e4e4"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/06.webp",
+   "glow": "/loadscreens/sa/06-glow.webp",
+   "soft": "/loadscreens/sa/06-soft.webp",
+   "haze": "/loadscreens/sa/06-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/sa/07.webp",
+   "glow": "/loadscreens/sa/07-glow.webp",
+   "soft": "/loadscreens/sa/07-soft.webp",
+   "haze": "/loadscreens/sa/07-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#fdf5da"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/08.webp",
+   "glow": "/loadscreens/sa/08-glow.webp",
+   "soft": "/loadscreens/sa/08-soft.webp",
+   "haze": "/loadscreens/sa/08-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#fcf7c6"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/09.webp",
+   "glow": "/loadscreens/sa/09-glow.webp",
+   "soft": "/loadscreens/sa/09-soft.webp",
+   "haze": "/loadscreens/sa/09-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#af7849"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/10.webp",
+   "glow": "/loadscreens/sa/10-glow.webp",
+   "soft": "/loadscreens/sa/10-soft.webp",
+   "haze": "/loadscreens/sa/10-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#570119",
+    "r": "#570119",
+    "t": "#540018"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/11.webp",
+   "glow": "/loadscreens/sa/11-glow.webp",
+   "soft": "/loadscreens/sa/11-soft.webp",
+   "haze": "/loadscreens/sa/11-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#e4d9b8",
+    "t": "#e2d8b7"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/12.webp",
+   "glow": "/loadscreens/sa/12-glow.webp",
+   "soft": "/loadscreens/sa/12-soft.webp",
+   "haze": "/loadscreens/sa/12-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#3f322c",
+    "r": "#acac9e"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/13.webp",
+   "glow": "/loadscreens/sa/13-glow.webp",
+   "soft": "/loadscreens/sa/13-soft.webp",
+   "haze": "/loadscreens/sa/13-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#fef9bc"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/14.webp",
+   "glow": "/loadscreens/sa/14-glow.webp",
+   "soft": "/loadscreens/sa/14-soft.webp",
+   "haze": "/loadscreens/sa/14-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/sa/15.webp",
+   "glow": "/loadscreens/sa/15-glow.webp",
+   "soft": "/loadscreens/sa/15-soft.webp",
+   "haze": "/loadscreens/sa/15-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/sa/16.webp",
+   "glow": "/loadscreens/sa/16-glow.webp",
+   "soft": "/loadscreens/sa/16-soft.webp",
+   "haze": "/loadscreens/sa/16-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/sa/17.webp",
+   "glow": "/loadscreens/sa/17-glow.webp",
+   "soft": "/loadscreens/sa/17-soft.webp",
+   "haze": "/loadscreens/sa/17-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#b1a08b"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/18.webp",
+   "glow": "/loadscreens/sa/18-glow.webp",
+   "soft": "/loadscreens/sa/18-soft.webp",
+   "haze": "/loadscreens/sa/18-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/sa/19.webp",
+   "glow": "/loadscreens/sa/19-glow.webp",
+   "soft": "/loadscreens/sa/19-soft.webp",
+   "haze": "/loadscreens/sa/19-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#eedac8"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/20.webp",
+   "glow": "/loadscreens/sa/20-glow.webp",
+   "soft": "/loadscreens/sa/20-soft.webp",
+   "haze": "/loadscreens/sa/20-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "b": "#d6d9d2"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/21.webp",
+   "glow": "/loadscreens/sa/21-glow.webp",
+   "soft": "/loadscreens/sa/21-soft.webp",
+   "haze": "/loadscreens/sa/21-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "l": "#a5b8c3"
+   }
+  },
+  {
+   "src": "/loadscreens/sa/22.webp",
+   "glow": "/loadscreens/sa/22-glow.webp",
+   "soft": "/loadscreens/sa/22-soft.webp",
+   "haze": "/loadscreens/sa/22-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#aeac9f"
+   }
+  }
+ ],
+ "iv": [
+  {
+   "src": "/loadscreens/iv/01.webp",
+   "glow": "/loadscreens/iv/01-glow.webp",
+   "soft": "/loadscreens/iv/01-soft.webp",
+   "haze": "/loadscreens/iv/01-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/02.webp",
+   "glow": "/loadscreens/iv/02-glow.webp",
+   "soft": "/loadscreens/iv/02-soft.webp",
+   "haze": "/loadscreens/iv/02-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/03.webp",
+   "glow": "/loadscreens/iv/03-glow.webp",
+   "soft": "/loadscreens/iv/03-soft.webp",
+   "haze": "/loadscreens/iv/03-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/04.webp",
+   "glow": "/loadscreens/iv/04-glow.webp",
+   "soft": "/loadscreens/iv/04-soft.webp",
+   "haze": "/loadscreens/iv/04-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/05.webp",
+   "glow": "/loadscreens/iv/05-glow.webp",
+   "soft": "/loadscreens/iv/05-soft.webp",
+   "haze": "/loadscreens/iv/05-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "t": "#fdfdfd"
+   }
+  },
+  {
+   "src": "/loadscreens/iv/06.webp",
+   "glow": "/loadscreens/iv/06-glow.webp",
+   "soft": "/loadscreens/iv/06-soft.webp",
+   "haze": "/loadscreens/iv/06-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/07.webp",
+   "glow": "/loadscreens/iv/07-glow.webp",
+   "soft": "/loadscreens/iv/07-soft.webp",
+   "haze": "/loadscreens/iv/07-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/08.webp",
+   "glow": "/loadscreens/iv/08-glow.webp",
+   "soft": "/loadscreens/iv/08-soft.webp",
+   "haze": "/loadscreens/iv/08-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/iv/09.webp",
+   "glow": "/loadscreens/iv/09-glow.webp",
+   "soft": "/loadscreens/iv/09-soft.webp",
+   "haze": "/loadscreens/iv/09-haze.webp",
+   "w": 1920,
+   "h": 1080
+  }
+ ],
+ "ctw": [
+  {
+   "src": "/loadscreens/ctw/01.webp",
+   "glow": "/loadscreens/ctw/01-glow.webp",
+   "soft": "/loadscreens/ctw/01-soft.webp",
+   "haze": "/loadscreens/ctw/01-haze.webp",
+   "w": 1920,
+   "h": 840
+  },
+  {
+   "src": "/loadscreens/ctw/02.webp",
+   "glow": "/loadscreens/ctw/02-glow.webp",
+   "soft": "/loadscreens/ctw/02-soft.webp",
+   "haze": "/loadscreens/ctw/02-haze.webp",
+   "w": 1920,
+   "h": 840
+  },
+  {
+   "src": "/loadscreens/ctw/03.webp",
+   "glow": "/loadscreens/ctw/03-glow.webp",
+   "soft": "/loadscreens/ctw/03-soft.webp",
+   "haze": "/loadscreens/ctw/03-haze.webp",
+   "w": 1920,
+   "h": 840,
+   "edge": {
+    "t": "#d4e5ad"
+   }
+  },
+  {
+   "src": "/loadscreens/ctw/04.webp",
+   "glow": "/loadscreens/ctw/04-glow.webp",
+   "soft": "/loadscreens/ctw/04-soft.webp",
+   "haze": "/loadscreens/ctw/04-haze.webp",
+   "w": 1920,
+   "h": 1156,
+   "edge": {
+    "t": "#44899a"
+   }
+  },
+  {
+   "src": "/loadscreens/ctw/05.webp",
+   "glow": "/loadscreens/ctw/05-glow.webp",
+   "soft": "/loadscreens/ctw/05-soft.webp",
+   "haze": "/loadscreens/ctw/05-haze.webp",
+   "w": 1920,
+   "h": 840,
+   "edge": {
+    "r": "#3e637d"
+   }
+  },
+  {
+   "src": "/loadscreens/ctw/06.webp",
+   "glow": "/loadscreens/ctw/06-glow.webp",
+   "soft": "/loadscreens/ctw/06-soft.webp",
+   "haze": "/loadscreens/ctw/06-haze.webp",
+   "w": 1920,
+   "h": 840
+  },
+  {
+   "src": "/loadscreens/ctw/07.webp",
+   "glow": "/loadscreens/ctw/07-glow.webp",
+   "soft": "/loadscreens/ctw/07-soft.webp",
+   "haze": "/loadscreens/ctw/07-haze.webp",
+   "w": 1920,
+   "h": 840
+  },
+  {
+   "src": "/loadscreens/ctw/08.webp",
+   "glow": "/loadscreens/ctw/08-glow.webp",
+   "soft": "/loadscreens/ctw/08-soft.webp",
+   "haze": "/loadscreens/ctw/08-haze.webp",
+   "w": 1920,
+   "h": 840,
+   "edge": {
+    "r": "#6e7e36",
+    "t": "#6c7d36"
+   }
+  },
+  {
+   "src": "/loadscreens/ctw/09.webp",
+   "glow": "/loadscreens/ctw/09-glow.webp",
+   "soft": "/loadscreens/ctw/09-soft.webp",
+   "haze": "/loadscreens/ctw/09-haze.webp",
+   "w": 1920,
+   "h": 840,
+   "edge": {
+    "l": "#a5a78b",
+    "r": "#a5a78b"
+   }
+  }
+ ],
+ "v": [
+  {
+   "src": "/loadscreens/v/01.webp",
+   "glow": "/loadscreens/v/01-glow.webp",
+   "soft": "/loadscreens/v/01-soft.webp",
+   "haze": "/loadscreens/v/01-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/02.webp",
+   "glow": "/loadscreens/v/02-glow.webp",
+   "soft": "/loadscreens/v/02-soft.webp",
+   "haze": "/loadscreens/v/02-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/03.webp",
+   "glow": "/loadscreens/v/03-glow.webp",
+   "soft": "/loadscreens/v/03-soft.webp",
+   "haze": "/loadscreens/v/03-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/04.webp",
+   "glow": "/loadscreens/v/04-glow.webp",
+   "soft": "/loadscreens/v/04-soft.webp",
+   "haze": "/loadscreens/v/04-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/05.webp",
+   "glow": "/loadscreens/v/05-glow.webp",
+   "soft": "/loadscreens/v/05-soft.webp",
+   "haze": "/loadscreens/v/05-haze.webp",
+   "w": 1920,
+   "h": 960
+  },
+  {
+   "src": "/loadscreens/v/06.webp",
+   "glow": "/loadscreens/v/06-glow.webp",
+   "soft": "/loadscreens/v/06-soft.webp",
+   "haze": "/loadscreens/v/06-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/07.webp",
+   "glow": "/loadscreens/v/07-glow.webp",
+   "soft": "/loadscreens/v/07-soft.webp",
+   "haze": "/loadscreens/v/07-haze.webp",
+   "w": 1920,
+   "h": 960
+  },
+  {
+   "src": "/loadscreens/v/08.webp",
+   "glow": "/loadscreens/v/08-glow.webp",
+   "soft": "/loadscreens/v/08-soft.webp",
+   "haze": "/loadscreens/v/08-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/09.webp",
+   "glow": "/loadscreens/v/09-glow.webp",
+   "soft": "/loadscreens/v/09-soft.webp",
+   "haze": "/loadscreens/v/09-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/10.webp",
+   "glow": "/loadscreens/v/10-glow.webp",
+   "soft": "/loadscreens/v/10-soft.webp",
+   "haze": "/loadscreens/v/10-haze.webp",
+   "w": 1820,
+   "h": 1024,
+   "edge": {
+    "t": "#7fcfd5"
+   }
+  },
+  {
+   "src": "/loadscreens/v/11.webp",
+   "glow": "/loadscreens/v/11-glow.webp",
+   "soft": "/loadscreens/v/11-soft.webp",
+   "haze": "/loadscreens/v/11-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/12.webp",
+   "glow": "/loadscreens/v/12-glow.webp",
+   "soft": "/loadscreens/v/12-soft.webp",
+   "haze": "/loadscreens/v/12-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/13.webp",
+   "glow": "/loadscreens/v/13-glow.webp",
+   "soft": "/loadscreens/v/13-soft.webp",
+   "haze": "/loadscreens/v/13-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/14.webp",
+   "glow": "/loadscreens/v/14-glow.webp",
+   "soft": "/loadscreens/v/14-soft.webp",
+   "haze": "/loadscreens/v/14-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/15.webp",
+   "glow": "/loadscreens/v/15-glow.webp",
+   "soft": "/loadscreens/v/15-soft.webp",
+   "haze": "/loadscreens/v/15-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/16.webp",
+   "glow": "/loadscreens/v/16-glow.webp",
+   "soft": "/loadscreens/v/16-soft.webp",
+   "haze": "/loadscreens/v/16-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/17.webp",
+   "glow": "/loadscreens/v/17-glow.webp",
+   "soft": "/loadscreens/v/17-soft.webp",
+   "haze": "/loadscreens/v/17-haze.webp",
+   "w": 1920,
+   "h": 960
+  },
+  {
+   "src": "/loadscreens/v/18.webp",
+   "glow": "/loadscreens/v/18-glow.webp",
+   "soft": "/loadscreens/v/18-soft.webp",
+   "haze": "/loadscreens/v/18-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/19.webp",
+   "glow": "/loadscreens/v/19-glow.webp",
+   "soft": "/loadscreens/v/19-soft.webp",
+   "haze": "/loadscreens/v/19-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/20.webp",
+   "glow": "/loadscreens/v/20-glow.webp",
+   "soft": "/loadscreens/v/20-soft.webp",
+   "haze": "/loadscreens/v/20-haze.webp",
+   "w": 1820,
+   "h": 1024
+  },
+  {
+   "src": "/loadscreens/v/21.webp",
+   "glow": "/loadscreens/v/21-glow.webp",
+   "soft": "/loadscreens/v/21-soft.webp",
+   "haze": "/loadscreens/v/21-haze.webp",
+   "w": 1820,
+   "h": 1024
+  }
+ ],
+ "vi": [
+  {
+   "src": "/loadscreens/vi/01.webp",
+   "glow": "/loadscreens/vi/01-glow.webp",
+   "soft": "/loadscreens/vi/01-soft.webp",
+   "haze": "/loadscreens/vi/01-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/02.webp",
+   "glow": "/loadscreens/vi/02-glow.webp",
+   "soft": "/loadscreens/vi/02-soft.webp",
+   "haze": "/loadscreens/vi/02-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/03.webp",
+   "glow": "/loadscreens/vi/03-glow.webp",
+   "soft": "/loadscreens/vi/03-soft.webp",
+   "haze": "/loadscreens/vi/03-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/04.webp",
+   "glow": "/loadscreens/vi/04-glow.webp",
+   "soft": "/loadscreens/vi/04-soft.webp",
+   "haze": "/loadscreens/vi/04-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/05.webp",
+   "glow": "/loadscreens/vi/05-glow.webp",
+   "soft": "/loadscreens/vi/05-soft.webp",
+   "haze": "/loadscreens/vi/05-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/06.webp",
+   "glow": "/loadscreens/vi/06-glow.webp",
+   "soft": "/loadscreens/vi/06-soft.webp",
+   "haze": "/loadscreens/vi/06-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/07.webp",
+   "glow": "/loadscreens/vi/07-glow.webp",
+   "soft": "/loadscreens/vi/07-soft.webp",
+   "haze": "/loadscreens/vi/07-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/08.webp",
+   "glow": "/loadscreens/vi/08-glow.webp",
+   "soft": "/loadscreens/vi/08-soft.webp",
+   "haze": "/loadscreens/vi/08-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/09.webp",
+   "glow": "/loadscreens/vi/09-glow.webp",
+   "soft": "/loadscreens/vi/09-soft.webp",
+   "haze": "/loadscreens/vi/09-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/10.webp",
+   "glow": "/loadscreens/vi/10-glow.webp",
+   "soft": "/loadscreens/vi/10-soft.webp",
+   "haze": "/loadscreens/vi/10-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/11.webp",
+   "glow": "/loadscreens/vi/11-glow.webp",
+   "soft": "/loadscreens/vi/11-soft.webp",
+   "haze": "/loadscreens/vi/11-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/12.webp",
+   "glow": "/loadscreens/vi/12-glow.webp",
+   "soft": "/loadscreens/vi/12-soft.webp",
+   "haze": "/loadscreens/vi/12-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/13.webp",
+   "glow": "/loadscreens/vi/13-glow.webp",
+   "soft": "/loadscreens/vi/13-soft.webp",
+   "haze": "/loadscreens/vi/13-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/14.webp",
+   "glow": "/loadscreens/vi/14-glow.webp",
+   "soft": "/loadscreens/vi/14-soft.webp",
+   "haze": "/loadscreens/vi/14-haze.webp",
+   "w": 1920,
+   "h": 1080,
+   "edge": {
+    "b": "#120601"
+   }
+  },
+  {
+   "src": "/loadscreens/vi/15.webp",
+   "glow": "/loadscreens/vi/15-glow.webp",
+   "soft": "/loadscreens/vi/15-soft.webp",
+   "haze": "/loadscreens/vi/15-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/16.webp",
+   "glow": "/loadscreens/vi/16-glow.webp",
+   "soft": "/loadscreens/vi/16-soft.webp",
+   "haze": "/loadscreens/vi/16-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/17.webp",
+   "glow": "/loadscreens/vi/17-glow.webp",
+   "soft": "/loadscreens/vi/17-soft.webp",
+   "haze": "/loadscreens/vi/17-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/18.webp",
+   "glow": "/loadscreens/vi/18-glow.webp",
+   "soft": "/loadscreens/vi/18-soft.webp",
+   "haze": "/loadscreens/vi/18-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/19.webp",
+   "glow": "/loadscreens/vi/19-glow.webp",
+   "soft": "/loadscreens/vi/19-soft.webp",
+   "haze": "/loadscreens/vi/19-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/20.webp",
+   "glow": "/loadscreens/vi/20-glow.webp",
+   "soft": "/loadscreens/vi/20-soft.webp",
+   "haze": "/loadscreens/vi/20-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/21.webp",
+   "glow": "/loadscreens/vi/21-glow.webp",
+   "soft": "/loadscreens/vi/21-soft.webp",
+   "haze": "/loadscreens/vi/21-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/22.webp",
+   "glow": "/loadscreens/vi/22-glow.webp",
+   "soft": "/loadscreens/vi/22-soft.webp",
+   "haze": "/loadscreens/vi/22-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/23.webp",
+   "glow": "/loadscreens/vi/23-glow.webp",
+   "soft": "/loadscreens/vi/23-soft.webp",
+   "haze": "/loadscreens/vi/23-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/24.webp",
+   "glow": "/loadscreens/vi/24-glow.webp",
+   "soft": "/loadscreens/vi/24-soft.webp",
+   "haze": "/loadscreens/vi/24-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/25.webp",
+   "glow": "/loadscreens/vi/25-glow.webp",
+   "soft": "/loadscreens/vi/25-soft.webp",
+   "haze": "/loadscreens/vi/25-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/26.webp",
+   "glow": "/loadscreens/vi/26-glow.webp",
+   "soft": "/loadscreens/vi/26-soft.webp",
+   "haze": "/loadscreens/vi/26-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/27.webp",
+   "glow": "/loadscreens/vi/27-glow.webp",
+   "soft": "/loadscreens/vi/27-soft.webp",
+   "haze": "/loadscreens/vi/27-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/28.webp",
+   "glow": "/loadscreens/vi/28-glow.webp",
+   "soft": "/loadscreens/vi/28-soft.webp",
+   "haze": "/loadscreens/vi/28-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/29.webp",
+   "glow": "/loadscreens/vi/29-glow.webp",
+   "soft": "/loadscreens/vi/29-soft.webp",
+   "haze": "/loadscreens/vi/29-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/30.webp",
+   "glow": "/loadscreens/vi/30-glow.webp",
+   "soft": "/loadscreens/vi/30-soft.webp",
+   "haze": "/loadscreens/vi/30-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/31.webp",
+   "glow": "/loadscreens/vi/31-glow.webp",
+   "soft": "/loadscreens/vi/31-soft.webp",
+   "haze": "/loadscreens/vi/31-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/32.webp",
+   "glow": "/loadscreens/vi/32-glow.webp",
+   "soft": "/loadscreens/vi/32-soft.webp",
+   "haze": "/loadscreens/vi/32-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/33.webp",
+   "glow": "/loadscreens/vi/33-glow.webp",
+   "soft": "/loadscreens/vi/33-soft.webp",
+   "haze": "/loadscreens/vi/33-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/34.webp",
+   "glow": "/loadscreens/vi/34-glow.webp",
+   "soft": "/loadscreens/vi/34-soft.webp",
+   "haze": "/loadscreens/vi/34-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/35.webp",
+   "glow": "/loadscreens/vi/35-glow.webp",
+   "soft": "/loadscreens/vi/35-soft.webp",
+   "haze": "/loadscreens/vi/35-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/36.webp",
+   "glow": "/loadscreens/vi/36-glow.webp",
+   "soft": "/loadscreens/vi/36-soft.webp",
+   "haze": "/loadscreens/vi/36-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/37.webp",
+   "glow": "/loadscreens/vi/37-glow.webp",
+   "soft": "/loadscreens/vi/37-soft.webp",
+   "haze": "/loadscreens/vi/37-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/38.webp",
+   "glow": "/loadscreens/vi/38-glow.webp",
+   "soft": "/loadscreens/vi/38-soft.webp",
+   "haze": "/loadscreens/vi/38-haze.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "/loadscreens/vi/39.webp",
+   "glow": "/loadscreens/vi/39-glow.webp",
+   "soft": "/loadscreens/vi/39-soft.webp",
+   "haze": "/loadscreens/vi/39-haze.webp",
+   "w": 1920,
+   "h": 1080
+  }
+ ]
+}
