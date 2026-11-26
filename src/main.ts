@@ -1,10 +1,10 @@
 import './style.css';
 import { gameById, games, type Game, type GameId, type Station } from './data/stations';
 import { mountBackground, showBackground, warmBackground } from './background';
-import { initPlayer, tune, stop, pause, currentTime, seek, setMuted, setVolume, retry, isPlaying, source } from './player';
+import { initPlayer, tune, stop, pause, currentTime, seek, setMuted, setVolume, retry, isPlaying, source, whenVolumeIgnored } from './player';
 import { AUDIO_BASE, stationFileUrl } from './audio-files';
 import { stepStation } from './audio-math';
-import { mountStaticCanvas, startStatic, stopStatic, unlockStatic } from './static';
+import { mountStaticCanvas, setStaticVolume, startStatic, stopStatic, unlockStatic } from './static';
 import { loadTracklists, trackAt, tracksFor } from './tracks';
 import { Wheel } from './wheel';
 import { liveTime, skipTarget } from './skip';
@@ -43,6 +43,10 @@ let game: Game = gameById(saved.game);
 let station: Station | null = null;
 let started = false;
 let muted = false;
+/** The volume slider's level, 0-100 (stays 100 where the browser ignores volume). */
+let volumeLevel = 100;
+/** Static follows the music: the same volume, silent when muted. */
+const syncStaticVolume = (): void => setStaticVolume(muted ? 0 : volumeLevel);
 /** Paused from the lock screen or notification. */
 let paused = false;
 
@@ -610,6 +614,7 @@ window.addEventListener('keydown', (e) => {
   if (e.key.toLowerCase() === 'm' && started) {
     muted = !muted;
     void setMuted(muted);
+    syncStaticVolume();
     renderNow();
     return;
   }
@@ -731,18 +736,22 @@ prepareWheelSoon();
 
 // ---- volume ----------------------------------------------------------------
 // iOS ignores audio.volume (the hardware buttons own it), so the slider only shows where
-// setting the volume actually sticks.
+// setting the volume actually sticks. Every browser on iOS and iPadOS is WebKit, and some
+// versions read back the value they were given while still ignoring it, so iOS is ruled out by
+// name as well; elsewhere a read-back that disagrees while playing hides the slider too.
 
 const VOLUME_STORE = 'gta-radio:volume';
-const volumeWorks = (() => {
-  try {
-    const a = new Audio();
-    a.volume = 0.5;
-    return Math.abs(a.volume - 0.5) < 0.01;
-  } catch {
-    return false;
-  }
-})();
+const volumeWorks =
+  !ios &&
+  (() => {
+    try {
+      const a = new Audio();
+      a.volume = 0.5;
+      return Math.abs(a.volume - 0.5) < 0.01;
+    } catch {
+      return false;
+    }
+  })();
 
 if (volumeWorks) {
   const slider = $('volume');
@@ -752,15 +761,23 @@ if (volumeWorks) {
 
   const apply = (v: number, persist: boolean): void => {
     level = Math.max(0, Math.min(100, Math.round(v)));
+    volumeLevel = level;
     slider.style.setProperty('--v', String(level / 100));
     slider.setAttribute('aria-valuenow', String(level));
     slider.setAttribute('aria-valuetext', `${level}%`);
     slider.classList.toggle('zero', level === 0);
     setVolume(level);
+    syncStaticVolume();
     if (persist) writeStore(VOLUME_STORE, String(level));
   };
   apply(level, false);
   slider.hidden = false;
+  // The browser said yes but ignores it once playing: no slider that does nothing.
+  whenVolumeIgnored(() => {
+    slider.hidden = true;
+    volumeLevel = 100;
+    syncStaticVolume();
+  });
 
   const fromPointer = (e: PointerEvent): void => {
     const r = track.getBoundingClientRect();

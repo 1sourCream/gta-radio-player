@@ -47,7 +47,7 @@ const NOTE: Partial<Record<GameId, string>> = {
  * GTA VI hosts as Rockstar's in-game credits name them (real name, then on-air name), via
  * Output Lag's GTA 6 radio guide, which quotes the credits. Other games: none listed yet.
  */
-const HOSTS: Record<string, string> = {
+export const HOSTS: Record<string, string> = {
   'vi/afrobank-fm': 'Burna Boy as Burna and Jay Donaldson as Palmsy',
   'vi/back-country-radio': 'Morgan Wallen as MW and Lana Del Rey as Delta Dawne',
   'vi/circoloco-records-radio': 'Seth Troxler as DJ Seth and Antonio Carbonaro as DJ Antonio',
@@ -72,6 +72,8 @@ const HOSTS: Record<string, string> = {
   'vi/wktt': 'The Richard Bastion Show (Jason Sudeikis as Richard Bastion) and Hit the Bricks (Stavros Emmanuel Halkias as Dominic "The Brick" Brizzolato)',
   'vi/the-wipe': 'Ask Dr. Nita (Anitta as Dr. Nita), El Otro Lado (John Leguizamo as Enrique "El Enigma" Romero) and She Got Assets (Janelle James as Tish)',
 };
+/** The hosts credited for a station, keyed by game and station, so a same-named station in another game gets none. */
+export const hostsOf = (g: GameId, s: string): string | undefined => HOSTS[`${g}/${s}`];
 const esc = (s: string): string => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const gameOf = (id: GameId): Game => games.find((g) => g.id === id)!;
 const label = (g: GameId): string => GAME_SEO[g].label;
@@ -219,9 +221,10 @@ function stationPage(g: Game, s: Station): Page {
       : info.source === 'confirmed'
         ? 'The songs confirmed for this station so far; the full list may be longer.'
         : 'Songs heard on the station recording.';
+  const hosts = hostsOf(g.id, s.id);
   const siblings = g.stations.filter((x) => x.id !== s.id);
   const guide =
-    `<p>${esc(s.name)} is ${info.talk ? 'a talk radio station' : 'a radio station'} in ${esc(g.title)} (${g.year}).${HOSTS[`/${s.id}`] ? `  ${info.talk ? 'Shows' : 'Hosted by'}: ${esc(HOSTS[`/${s.id}`])}.` : ''}</p>` +
+    `<p>${esc(s.name)} is ${info.talk ? 'a talk radio station' : 'a radio station'} in ${esc(g.title)} (${g.year}).${hosts ? ` ${info.talk ? 'Shows' : 'Hosted by'}: ${esc(hosts)}.` : ''}</p>` +
     (songs.length
       ? `<h2>${esc(s.name)} tracklist</h2><p class="guide-source">${source}</p><ol class="guide-songs">${songs
           .map((x) => {

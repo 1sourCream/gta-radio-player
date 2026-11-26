@@ -75,25 +75,38 @@ entry lists when each song starts in that station's recording. The start of the 
 `src/data/songs.json` is the tracklist shown on each station's page, keyed the same way, with songs
 as `Artist — Title` strings. `npm test` checks the format of `tracklists.json`.
 
-## Known bug: long press on iOS
+## Long press on iOS: please test on a real iPhone
 
 On phones the station wheel opens on a long press anywhere on the page. The code is in `src/main.ts`:
 `LONG_PRESS_MS` (how long a finger must stay down), `SLOP` (how far it may move before the press is
 cancelled), and the `pointerdown`, `pointermove`, `pointerup` and `pointercancel` handlers under
-`if (touch)`. The page also blocks `contextmenu`, and `src/style.css` turns off text selection and the
-touch callout on touch devices (`.touch body`).
+`if (touch)`.
 
-On iOS Safari this long press is unreliable. It can show up as text selection or a callout menu
-instead of the wheel, or as the finger lifting being taken as a station pick. The cause is not known yet.
+iOS Safari can turn a long press into text selection, the callout menu (save image, copy), the
+magnifier, or a click on release that lands on a station. The site now guards against each of these:
 
-If you work on this:
+- `src/style.css` sets `-webkit-touch-callout: none` and `user-select: none` (with the `-webkit-`
+  prefix) on the page on touch devices (`.touch body`) and on the wheel and its images (`.wheel`,
+  `.wheel img`).
+- The page uses `touch-action: none` on touch devices, and the wheel has `touch-action: none` too.
+- `src/main.ts` cancels `contextmenu` on touch devices.
+- Station logos in the wheel are created with `draggable = false`, and `.wheel img` has
+  `-webkit-user-drag: none`.
+- A click that arrives within 250 ms of lifting the finger that opened the wheel is ignored, so
+  lifting does not pick a station; the wheel stays open to tap one.
 
-- Reproduce it on a real iPhone. The iOS simulator and desktop browser emulation may not behave the
-  same.
-- In the issue or pull request, give the iOS version, the browser (Safari, or which in-app browser)
-  and the exact steps: where you pressed, how long, and what happened.
-- Check that the fix does not break Android, and that `npm run smoke` still passes (it includes
-  touch checks in Edge's mobile emulation).
+These were checked in Edge (Chromium) and Playwright's WebKit on Windows, both emulating an iPhone 13.
+They have not been checked on a real iPhone, and desktop engines do not show iOS's callout menu or
+magnifier, so that part is untested.
+
+If you have an iPhone, please try it and report back in an issue, whether it works or not:
+
+- Your iOS version (Settings > General > About) and the browser (Safari, or which in-app browser).
+- The exact steps: where you pressed, how long, and what happened (wheel opened, text was selected,
+  a menu or magnifier appeared, or a station was picked when you lifted your finger).
+
+If you change this code, check that Android still works and that `npm run smoke` still passes (it
+includes touch checks in Edge's mobile emulation).
 
 ## Reporting a problem
 

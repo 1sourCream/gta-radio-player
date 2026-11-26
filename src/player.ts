@@ -15,8 +15,13 @@ import { catchUp } from './audio-math';
 
 /** How long a station may take to start before we call it blocked by the browser. */
 const BLOCKED_MS = 7000;
-/** Waiting for data this long mid-play means the connection is stuck: reload at the live moment. */
+/**
+ * Waiting this long with no data arriving means the connection is stuck: reload at the live moment.
+ * Data still coming in (a slow connection fetching a long recording's 3 MB header) is not stuck.
+ */
 const STALL_MS = 10000;
+/** A first load still going after this long (without the browser saying it stalled) is given up on. */
+const LOAD_MS = 45000;
 
 export interface PlayerEvents {
   onPlaying: () => void;
@@ -61,36 +66,76 @@ let fadeTimer = 0;
 let watchdog = 0;
 let stallTimer = 0;
 let retryTimer = 0;
+/** The stall timer is armed. */
+let stalling = false;
+/** Files whose first load failed on the network: tried once more before calling them missing. */
+const retried = new Set<string>();
+/** The next tune loads on the current element instead of the spare (it was refused there). */
+let inPlace = false;
+/** The browser ignores the volume (iOS): set once a read-back disagrees. */
+let volumeIgnored = false;
+let onVolumeIgnored: (() => void) | null = null;
 
 const setPlaybackState = (s: MediaSessionPlaybackState): void => {
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = s;
 };
 
 /** iOS ignores volume (it is read-only there); setting it must never throw. */
-function setElementVolume(v: number): void {
-  if (!audio) return;
+function setElementVolume(v: number, el: HTMLAudioElement | null = audio): void {
+  if (!el) return;
+  const want = Math.max(0, Math.min(1, v / 100));
   try {
-    audio.volume = Math.max(0, Math.min(1, v / 100));
+    el.volume = want;
   } catch {
     /* read-only */
   }
+  if (!volumeIgnored && Math.abs(el.volume - want) > 0.01) {
+    volumeIgnored = true;
+    onVolumeIgnored?.();
+  }
+}
+
+/** Called once if the browser turns out to ignore the volume (main.ts then hides the slider). */
+export function whenVolumeIgnored(cb: () => void): void {
+  onVolumeIgnored = cb;
+  if (volumeIgnored) cb();
+}
+
+/** The element the running fade is for. */
+let fading: HTMLAudioElement | null = null;
+
+/** Stop the fade where it is and go to full volume. */
+function endFade(): void {
+  window.clearInterval(fadeTimer);
+  if (fading && fading === audio) setElementVolume(volume, fading);
+  fading = null;
 }
 
 function fadeIn(): void {
   window.clearInterval(fadeTimer);
+  const el = audio;
+  if (!el) return;
   // In the background (screen locked, another app) the browser runs timers once a second or
   // less, so a 40 ms fade would leave the new station silent for seconds or minutes. Go straight
   // to full volume there.
   if (document.hidden) {
-    setElementVolume(volume);
+    fading = null;
+    setElementVolume(volume, el);
     return;
   }
+  fading = el;
   let v = 0;
-  setElementVolume(0);
+  setElementVolume(0, el);
   fadeTimer = window.setInterval(() => {
+    // Only ever fade the element it started on: after a switch the new one gets its own fade.
+    if (el !== audio) {
+      window.clearInterval(fadeTimer);
+      fading = null;
+      return;
+    }
     v = Math.min(volume, v + volume / 8);
-    setElementVolume(v);
-    if (v >= volume) window.clearInterval(fadeTimer);
+    setElementVolume(v, el);
+    if (v >= volume) endFade();
   }, 40);
 }
 
@@ -98,6 +143,7 @@ function clearTimers(): void {
   window.clearTimeout(watchdog);
   window.clearTimeout(stallTimer);
   window.clearTimeout(retryTimer);
+  stalling = false;
 }
 
 /** Ask main.ts for the live moment again, loading the file afresh. */
@@ -143,6 +189,8 @@ export function initPlayer(ev: PlayerEvents, audioBase: string): void {
   // The system paused us while the page was away (a call, another app's audio, a long lock on
   // some phones): coming back resumes at the live moment, like a real radio.
   document.addEventListener('visibilitychange', () => {
+    // Going to the background mid-fade: timers crawl there, so finish it now.
+    if (document.hidden) endFade();
     const a = audio;
     if (!a || document.visibilityState !== 'visible' || !current || missing || userPaused) return;
     if (a.paused || a.error) reload();
@@ -201,12 +249,47 @@ function listen(a: HTMLAudioElement, ev: PlayerEvents): void {
     ev.onPlaying();
   });
 
+  // Waiting for data: reload only when the connection is really stuck. After the header, 'progress'
+  // says bytes are still arriving. Before it, Chrome sends no 'progress' at all while the header of
+  // a long recording (about 3 MB) downloads, only 'stalled' when bytes stop, so a slow connection
+  // must not be cut off at STALL_MS: reloading throws the download away and starts it again, and
+  // the station never starts.
+  let lastProgress = 0;
+  let waitingSince = 0;
+  let starved = false;
+  const armStall = (): void => {
+    window.clearTimeout(stallTimer);
+    stalling = true;
+    stallTimer = window.setTimeout(() => {
+      stalling = false;
+      if (!mine() || !current || a.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) return;
+      const now = performance.now();
+      const stuck =
+        a.readyState >= HTMLMediaElement.HAVE_METADATA
+          ? now - lastProgress >= STALL_MS - 100
+          : starved || now - waitingSince >= LOAD_MS;
+      if (stuck) reload();
+      else armStall();
+    }, STALL_MS);
+  };
   a.addEventListener('waiting', () => {
     if (!mine() || !current) return;
-    window.clearTimeout(stallTimer);
-    stallTimer = window.setTimeout(() => {
-      if (mine() && current && a.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) reload();
-    }, STALL_MS);
+    if (!stalling) {
+      waitingSince = performance.now();
+      lastProgress = waitingSince;
+      starved = false;
+    }
+    armStall();
+  });
+  a.addEventListener('progress', () => {
+    lastProgress = performance.now();
+    starved = false;
+  });
+  a.addEventListener('stalled', () => {
+    starved = true;
+  });
+  a.addEventListener('loadstart', () => {
+    starved = false;
   });
 
   a.addEventListener('pause', () => {
@@ -220,6 +303,14 @@ function listen(a: HTMLAudioElement, ev: PlayerEvents): void {
     // Never got as far as the file's header: it is missing, forbidden or not playable.
     // Offline is different: the file may be fine, so wait for the network to come back.
     if (!metadata && (code === MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED || navigator.onLine)) {
+      // A network error on the first request (a connection dropped during a quick switch) gets one
+      // more try before the file is called missing.
+      if (code !== MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED && !retried.has(current.url)) {
+        retried.add(current.url);
+        window.clearTimeout(retryTimer);
+        retryTimer = window.setTimeout(reload, 1500);
+        return;
+      }
       missing = true;
       clearTimers();
       finishHandoff();
@@ -248,10 +339,12 @@ export function tune(url: string, startSeconds: number): void {
   let a = audio;
   const same = !forceReload && a.dataset.url === url && !a.error && a.readyState >= HTMLMediaElement.HAVE_METADATA;
   forceReload = false;
+  const keepElement = inPlace;
+  inPlace = false;
   // Another station is sounding: load the new one on the spare element and let the old one play on
   // until the new one starts (finishHandoff). A second switch while one is still loading loads the
   // newer station on that same spare element.
-  if (!same && wasPlaying && !a.paused && a.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) {
+  if (!same && wasPlaying && !keepElement && !a.paused && a.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) {
     if (outgoing) release(outgoing);
     outgoing = a;
     const spare = elements.find((el) => el !== a);
@@ -301,6 +394,9 @@ function play(): void {
       setCurrentElement(o);
       o.muted = muted;
       forceReload = true;
+      // Load the station on that element itself: handing over to the spare again would be refused
+      // again, round and round.
+      inPlace = true;
       events?.onStale();
       return;
     }

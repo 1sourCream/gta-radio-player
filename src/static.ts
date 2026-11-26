@@ -2,11 +2,21 @@
  * Radio static for station switches. The sound is synthesised with Web Audio
  * (band-passed white noise with a little crackle), so nothing is downloaded.
  * The picture is a faint canvas noise flash over the background.
+ *
+ * One AudioContext for the whole visit. It is suspended whenever no static plays, and static never
+ * plays while the page is hidden, so in the background (screen locked) only the <audio> element
+ * makes sound and Web Audio never competes with it for the audio session.
  */
+
+/** Level at full volume. Half of what it was: static is a cue, not a blast. */
+const BASE = 0.08;
 
 let ctx: AudioContext | null = null;
 let noise: AudioBuffer | null = null;
 let active: { src: AudioBufferSourceNode; gain: GainNode } | null = null;
+/** The user's volume, 0-100: static follows it with the same curve as the music (linear). */
+let userVolume = 100;
+let suspendTimer = 0;
 
 function audio(): AudioContext | null {
   if (!ctx) {
@@ -14,8 +24,17 @@ function audio(): AudioContext | null {
     if (!Ctor) return null;
     ctx = new Ctor();
   }
-  if (ctx.state === 'suspended') void ctx.resume();
+  window.clearTimeout(suspendTimer);
+  if (ctx.state === 'suspended') void ctx.resume().catch(() => {});
   return ctx;
+}
+
+/** Let the audio hardware go once the static has faded out. */
+function suspendSoon(ms: number): void {
+  window.clearTimeout(suspendTimer);
+  suspendTimer = window.setTimeout(() => {
+    if (!active && ctx?.state === 'running') void ctx.suspend().catch(() => {});
+  }, ms);
 }
 
 function noiseBuffer(ac: AudioContext): AudioBuffer {
@@ -32,14 +51,32 @@ function noiseBuffer(ac: AudioContext): AudioBuffer {
 
 /** Call inside a user gesture once so later static can play. */
 export function unlockStatic(): void {
+  if (document.hidden) return;
   audio();
+  suspendSoon(400);
 }
 
-/** Start static. It holds until stopStatic() or `maxMs`, whichever comes first. */
-export function startStatic(volume = 0.16, maxMs = 2600): void {
+/** The music's volume (0-100), or 100 where the browser ignores it (iOS): BASE is then the level. */
+export function setStaticVolume(v: number): void {
+  userVolume = Math.max(0, Math.min(100, v));
+  if (active && ctx) {
+    const level = BASE * (userVolume / 100);
+    active.gain.gain.cancelScheduledValues(ctx.currentTime);
+    active.gain.gain.setTargetAtTime(level * 0.55, ctx.currentTime, 0.05);
+  }
+}
+
+/** Start static. It holds until stopStatic() or `maxMs`, whichever comes first. Never in the background. */
+export function startStatic(maxMs = 2600): void {
+  if (document.hidden) return;
+  const volume = BASE * (userVolume / 100);
+  stopStatic(0);
+  if (volume <= 0) {
+    flash();
+    return;
+  }
   const ac = audio();
   if (!ac) return;
-  stopStatic(0);
   const src = ac.createBufferSource();
   src.buffer = noiseBuffer(ac);
   src.loop = true;
@@ -71,7 +108,16 @@ export function stopStatic(fadeMs = 220): void {
   gain.gain.setValueAtTime(gain.gain.value, now);
   gain.gain.linearRampToValueAtTime(0, now + fadeMs / 1000);
   src.stop(now + fadeMs / 1000 + 0.02);
+  suspendSoon(fadeMs + 200);
 }
+
+// Leaving the page (screen locked, another app) cuts any static at once and lets Web Audio go.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden || !ctx) return;
+  stopStatic(0);
+  window.clearTimeout(suspendTimer);
+  if (ctx.state === 'running') void ctx.suspend().catch(() => {});
+});
 
 let canvas: HTMLCanvasElement | null = null;
 let raf = 0;
